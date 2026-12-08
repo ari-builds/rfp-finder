@@ -55,7 +55,7 @@ TEXT:
 %s'''
 QUERIES_US=['site:commbuys.com website', 'Massachusetts town "website redesign" request for proposals 2026', 'New Hampshire town website redesign RFP 2026', 'site:.gov "website redesign" "request for proposals" 2026', 'site:.gov "website design" RFP proposals due 2027', 'site:.org "website redesign" "request for proposals" 2026', 'site:.edu "website redesign" RFP 2026', 'site:govspend.com website redesign', 'site:rfpmart.com website design USA', 'site:publicpurchase.com website redesign', 'site:ionwave.net website redesign', 'site:periscopeholdings.com website', '"chamber of commerce" "website RFP" 2026 United States', 'nonprofit "website RFP" due January 2027', '"housing authority" website redesign RFP 2026', '"parks and recreation" website redesign RFP 2026', '"economic development" website redesign RFP 2026', '"water district" OR "utility district" website redesign RFP 2026', 'Connecticut OR Rhode Island OR Maine town website redesign RFP 2026', 'New York OR New Jersey OR Pennsylvania website redesign RFP 2026']
 QUERIES_BASE=['"request for proposals" "website redesign" 2026','"RFP" "website redesign" proposals due January 2027','"request for proposals" website development nonprofit 2026','"request for qualifications" website redesign city 2026','town "website redesign" RFP 2026 proposals due','county website redesign request for proposals 2026','school district website redesign RFP 2026','"website redesign" RFP chamber of commerce 2026','association website redesign RFP 2026','"request for proposals" "website" foundation 2026 deadline','site:bidnetdirect.com website redesign','site:bonfirehub.com website redesign','site:procurement.opengov.com website redesign','site:demandstar.com website redesign','"RFP" website redesign Canada 2026','"request for proposals" "Squarespace" OR "WordPress" website 2026','tourism website redesign RFP 2026','library website redesign RFP 2026','transit website redesign RFP 2026','museum website redesign request for proposals 2026']
-QUERIES=QUERIES_US+QUERIES_BASE
+QUERIES=[]  # search engine returned junk; portals.py reads bid portals directly
 def canadabuys():
     out=[]
     try:
@@ -73,7 +73,9 @@ def main():
     if os.path.exists('data/rfps.json'):
         for r in json.load(open('data/rfps.json'))['rfps']: old[r['id']]=r
     seen_urls=set(json.load(open('data/seen.json'))) if os.path.exists('data/seen.json') else set()
-    found=canadabuys();print('canadabuys',len(found))
+    import portals
+    found=portals.all_portals();print('portals',len(found))
+    found+=canadabuys();print('with canadabuys',len(found))
     for q in QUERIES:
         urls=bing(q);print(q,len(urls),flush=True)
         for u in urls:
