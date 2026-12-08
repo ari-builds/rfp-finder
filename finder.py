@@ -1,4 +1,5 @@
 """NetClicks RFP Finder: free version of Bigger Budget Projects.
+import retry_patch
 Sources: US state/town/nonprofit portals + CanadaBuys open tender CSV + Bing (via Scrapling) over procurement portals, bid boards and org sites.
 NVIDIA reads each page and extracts website RFPs. Output: data/rfps.json"""
 import os,re,json,csv,io,datetime,hashlib,subprocess,tempfile,urllib.parse,requests,time
