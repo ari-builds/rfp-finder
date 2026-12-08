@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>RFP Finder · NetClicks by Ari</title>
+<style>
+:root{--bg:#f6f2ea;--ink:#1d1a16;--mut:#6d655a;--card:#fff;--line:#e6ded0;--acc:#c2410c;--ok:#15803d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:28px 20px 10px;max-width:1100px;margin:auto}h1{font:600 30px/1.1 Georgia,serif;margin:0}h1 i{color:var(--acc)}
+.sub{color:var(--mut);margin-top:6px}
+.bar{max-width:1100px;margin:10px auto;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px}
+.bar input,.bar select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;min-height:44px}
+.bar input{flex:1 1 220px}
+.stats{max-width:1100px;margin:6px auto;padding:0 20px;color:var(--mut);font-size:13px}
+main{max-width:1100px;margin:auto;padding:10px 20px 60px;display:grid;gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.org{color:var(--mut);font-size:13px}.t{font-weight:650;font-size:16px;margin:2px 0 6px}
+.fit{flex:none;min-width:48px;text-align:center;border-radius:10px;padding:6px 8px;font-weight:700;background:#fde7d9;color:var(--acc)}
+.fit.hi{background:#dcfce7;color:var(--ok)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--mut)}
+.tag.due{border-color:var(--acc);color:var(--acc)}
+.why{font-size:14px;margin:6px 0}.req{font-size:13px;color:var(--mut)}
+.acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.acts a,.acts button{min-height:40px;padding:8px 14px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;font:inherit;font-size:14px;cursor:pointer}
+.acts button{background:#fff;color:var(--ink)}.acts button.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.new{background:var(--acc);color:#fff;border-radius:6px;font-size:11px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+@media(max-width:600px){h1{font-size:24px}}
+</style></head><body>
+<header><h1>RFP Finder <i>for bigger projects</i></h1><div class="sub">Open website RFPs from procurement portals, bid boards, org sites and CanadaBuys. Scored for NetClicks fit. Updated daily.</div></header>
+<div class="bar"><input id="q" placeholder="Search org, title, place, platform"><select id="sec"><option value="">All sectors</option><option>government</option><option>nonprofit</option><option>education</option><option>healthcare</option><option>association</option><option>other</option></select><select id="ctry"><option value="">US + Canada</option><option value="us">US only</option><option value="ca">Canada only</option></select><select id="view"><option value="all">All open</option><option value="fit">Good fit (60+)</option><option value="saved">My pipeline</option><option value="new">New this week</option></select></div>
+<div class="stats" id="stats"></div><main id="list"></main>
+<script>
+let D=[],P=JSON.parse(localStorage.rfpPipe||'{}');const $=s=>document.querySelector(s);
+const days=d=>d?Math.ceil((new Date(d+'T23:59')-new Date())/864e5):null;
+function isCA(r){return /canada|, (ab|bc|on|qc|mb|sk|ns|nb|nl|pe)\b|alberta|ontario|british columbia|quebec|manitoba/i.test(r.location||'')}
+function draw(){const q=$('#q').value.toLowerCase(),s=$('#sec').value,c=$('#ctry').value,v=$('#view').value;const wk=new Date(Date.now()-7*864e5).toISOString().slice(0,10);
+let L=D.filter(r=>(!q||JSON.stringify(r).toLowerCase().includes(q))&&(!s||r.sector==s)&&(!c||(c=='ca'?isCA(r):!isCA(r)))&&(v!='fit'||(r.fit||0)>=60)&&(v!='saved'||P[r.id])&&(v!='new'||(r.added||'')>=wk));
+$('#stats').textContent=L.length+' of '+D.length+' open projects · updated '+(window.U||'');
+$('#list').innerHTML=L.map(r=>{const d=days(r.due);return `<div class="c"><div class="top"><div><div class="org">${esc(r.org)} · ${esc(r.location||'')}${(r.added||'')>=wk?'<span class="new">NEW</span>':''}</div><div class="t">${esc(r.title)}</div></div><div class="fit ${(r.fit||0)>=60?'hi':''}" title="NetClicks fit">${r.fit??'–'}</div></div>
+<div class="tags">${r.budget?`<span class="tag">${esc(r.budget)}</span>`:r.budget_est?`<span class="tag">${esc(r.budget_est)}</span>`:''}${r.due?`<span class="tag due">Due ${r.due}${d!=null?' · '+d+'d':''}</span>`:''}<span class="tag">${esc(r.sector||'')}</span>${r.platform?`<span class="tag">${esc(r.platform)}</span>`:''}<span class="tag">${esc(r.source||'')}</span></div>
+${r.scope?`<div class="why">${esc(r.scope)}</div>`:''}${r.why?`<div class="why"><b>Fit:</b> ${esc(r.why)}</div>`:''}${r.requirements?`<div class="req">Requirements: ${esc(r.requirements)}</div>`:''}${r.contact?`<div class="req">Contact: ${esc(r.contact)}</div>`:''}
+<div class="acts"><a href="${esc(r.url)}" target="_blank" rel="noopener">Open RFP</a><button class="${P[r.id]?'on':''}" onclick="pipe('${r.id}')">${P[r.id]?P[r.id]:'Save to pipeline'}</button></div></div>`}).join('')||'<div class="c">Nothing matches yet.</div>'}
+const ST=['Evaluating','Preparing','Submitted','Won','Lost'];
+function pipe(id){const cur=P[id];const i=cur?ST.indexOf(cur)+1:0;if(i>=ST.length)delete P[id];else P[id]=ST[i];localStorage.rfpPipe=JSON.stringify(P);draw()}
+function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+fetch('data/rfps.json?'+Date.now()).then(r=>r.json()).then(j=>{D=j.rfps;window.U=new Date(j.updated).toLocaleString();draw()});
+['#q','#sec','#ctry','#view'].forEach(s=>$(s).addEventListener('input',draw));
+</script></body></html>
