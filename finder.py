@@ -17,8 +17,15 @@ def nv(prompt,maxtok=3000):
     return ''
 def jparse(t):
     m=re.search(r'(?s)\[.*\]',t)
-    try: return json.loads(m.group(0)) if m else []
-    except Exception: return []
+    if not m: return []
+    try: return json.loads(m.group(0))
+    except Exception:
+        try:
+            import json_repair
+        except ImportError:
+            import subprocess,sys;subprocess.run([sys.executable,'-m','pip','install','-q','json_repair']);import json_repair
+        try: r=json_repair.loads(m.group(0));return r if isinstance(r,list) else []
+        except Exception: return []
 def bing(q,n=8):
     try: p=StealthyFetcher.fetch('https://www.bing.com/search?setlang=en&cc=US&count=20&q='+urllib.parse.quote(q),headless=True,network_idle=True,timeout=60000)
     except Exception as e: print('bing err',e);return []
