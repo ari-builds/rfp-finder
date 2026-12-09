@@ -1,0 +1,1458 @@
+{
+ "Clarita's Filipino Cusine": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Clarita's Filipino Cusine",
+   "type": "restaurant",
+   "address": "905B East Duane Avenue",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Fil-Am Cuisine 2": {
+  "query": "Fil-Am Cuisine 2  Bay Area Filipino",
+  "urls": [
+   "https://www.filamcuisine.com/",
+   "https://www.filamcuisine.com/menu",
+   "https://www.allbiz.com/business/fil-am-cuisine_2C-650-871-5010",
+   "https://www.chamberofcommerce.com/business-directory/california/south-san-francisco/filipino-restaurant/2004806362-fil-am-cuisine-2"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Fil-Am Cuisine 2",
+   "type": "fast_food",
+   "address": "321 Grand Avenue South San Francisco",
+   "phone": "+1 650 871 5010",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Fili-taste": {
+  "query": "Fili-taste  Bay Area Filipino",
+  "urls": [
+   "https://www.pinoyfoodfinder.com/listing/fili-taste-grill-restaurant-san-francisco-california",
+   "https://www.facebook.com/p/Fili-Taste-Grill-Restaurant-61560548511905/",
+   "https://restaurantguru.com/Fili-Taste-Grill-and-Restaurant-San-Francisco",
+   "https://www.yelp.com/biz/fili-taste-grill-and-restaurant-san-francisco?start=20&msockid=3d46c906d0826bc835b6d12cd1c76a90"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Fili-taste",
+   "type": "restaurant",
+   "address": "4441 Mission Street",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Gabrielle's Food To Go": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Gabrielle's Food To Go",
+   "type": "convenience",
+   "address": "1190 North Capitol Avenue San Jose 95132",
+   "phone": "+1 408-926-4412",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Gerry's Grill and Bar": {
+  "query": "Gerry's Grill and Bar Courthouse Drive Union City Bay Area Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/gerrys-grill-and-bar-union-city?msockid=3d6f6df07e5a6111319175da7f6a60c0",
+   "https://www.opentable.com/r/gerrys-grill-and-bar-union-city",
+   "https://www.yelp.ca/waitlist/gerrys-grill-and-bar-union-city",
+   "https://www.yelp.com/biz/gerrys-grill-and-bar-union-city?start=750&msockid=3d6f6df07e5a6111319175da7f6a60c0"
+  ],
+  "answer": "{\n  \"own_website\": \"NONE\",\n  \"open\": \"true \u2014 Yelp waitlist page is active for the business: \\\"Check-in with the host upon arrival\\\", \\\"Live Wait time: 0 mins\\\", \\\"No one is on the list.\\\" (https://www.yelp.ca/waitlist/gerrys-grill-and-bar-union-city)\",\n  \"phone\": \"NONE\",\n  \"hours\": \"NONE\",\n  \"owner\": \"NONE\",\n  \"offerings\": \"Filipino, Bars, American ($$); waitlist/check-in with host service (https://www.yelp.ca/waitlist/gerrys-grill-and-bar-union-city)\",\n  \"social\": \"NONE\",\n  \"rating\": \"1,604 reviews; star rating value not shown in source (https://www.yelp.ca/waitlist/gerrys-grill-and-bar-union-city)\",\n  \"quotes\": \"NONE\",\n  \"sources\": [\n    {\n      \"url\": \"https://www.yelp.ca/waitlist/gerrys-grill-and-bar-union-city\",\n      \"used_for\": \"Name, address (31005 Courthouse Dr Union City, CA 94587), cuisine/category (Filipino, Bars, American), price ($$), review count (1,604), waitlist/open status\"\n    },\n    {\n      \"url\": \"https://www.opentable.com/r/gerrys-grill-and-bar-union-city\",\n      \"used_for\": \"NONE \u2014 page returned \\\"Access Denied\\\", no usable content\"\n    }\n  ]\n}",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Gerry's Grill and Bar",
+   "type": "restaurant",
+   "address": "31005 Courthouse Drive Union City 94587",
+   "phone": "+1-510-441-9900",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "International Hotel Manilatown Center": {
+  "query": "International Hotel Manilatown Center  Bay Area Filipino",
+  "urls": [
+   "https://en.wikipedia.org/wiki/International_Hotel_(San_Francisco)",
+   "https://www.ihotel-sf.org/",
+   "https://www.manilatown.org/international-hotel-manilatown-center",
+   "https://www.ihotel-sf.org/history/"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "International Hotel Manilatown Center",
+   "type": "yes",
+   "address": "868 Kearny Street San Francisco",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Irma's Pampagna Restaurant": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Irma's Pampagna Restaurant",
+   "type": "restaurant",
+   "address": "2901 16th Street",
+   "phone": "+1 415-626-6688",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Jojoli Bakeshop & Restaurant": {
+  "query": "Jojoli Bakeshop & Restaurant Alvarado Boulevard Union City Bay Area Filipino",
+  "urls": [
+   "https://jojoli-bakeshop-restaurant.hey-restaurants.com/",
+   "https://www.facebook.com/jojolirestaurant/",
+   "https://jojolibakeshoprestaurant.blogspot.com/",
+   "https://www.superpages.com/union-city-ca/bpp/jojoli-bakeshop-restaurant-22310422"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Jojoli Bakeshop & Restaurant",
+   "type": "bakery",
+   "address": "31866 Alvarado Boulevard Union City 94587",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Kain Na": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Kain Na",
+   "type": "social_facility",
+   "address": "1340 4th Street",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Kuya Randy": {
+  "query": "Kuya Randy Visitacion Avenue Brisbane Bay Area Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/takeoff-by-kuya-randy-brisbane?msockid=3589648392fd68d43d0b7ca9931d69ca",
+   "https://local.yahoo.com/info-242318116-takeoff-by-kuya-randy-brisbane/",
+   "https://www.mapquest.com/us/california/takeoff-by-kuya-randy-836010988",
+   "https://findit.city/en/usa/san-francisco/places/restaurants/kuya-randy-8861982508"
+  ],
+  "answer": "{\n  \"own_website\": \"NONE\",\n  \"open\": \"Yes \u2014 MapQuest lists the business as \\\"Open\\\" (https://www.mapquest.com/us/california/takeoff-by-kuya-randy-836010988); Yahoo Local shows \\\"Closing soon \u00b7 6 PM\\\" (https://local.yahoo.com/info-242",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Kuya Randy",
+   "type": "restaurant",
+   "address": "33 Visitacion Avenue Brisbane 94005",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Lavanderia Arturo": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Lavanderia Arturo",
+   "type": "laundry",
+   "address": "5158 Monterey Road San Jose 95111",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Lechon Manila": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Lechon Manila",
+   "type": "restaurant",
+   "address": "32104 Alvarado Boulevard Union City 94587",
+   "phone": "+1-510-429-8911",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Lutong Bahay Restaurant": {
+  "query": "Lutong Bahay Restaurant Railroad Avenue Pittsburg Bay Area Filipino",
+  "urls": [
+   "https://lutongbahaypittsburg.net/",
+   "https://www.restaurantji.com/ca/pittsburg/lutong-bahay-restaurant-/",
+   "https://www.yelp.com/biz/lutong-bahay-pittsburg-3?msockid=2edac77e450761fd2e78df54446060b9",
+   "https://restaurantguru.com/Lutong-Bahay-Pittsburg"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Lutong Bahay Restaurant",
+   "type": "restaurant",
+   "address": "3811 Railroad Avenue Pittsburg 94565",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Macs By Icky": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Macs By Icky",
+   "type": "cafe",
+   "address": "3900 Smith Street Union City 94587",
+   "phone": "+1-510-899-3900",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Manila Dental Center": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Manila Dental Center",
+   "type": "dentist",
+   "address": "1613 North Capitol Avenue San Jose 95132",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "New Luk Yuen Restaurant": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "New Luk Yuen Restaurant",
+   "type": "restaurant",
+   "address": "31802 Alvarado Boulevard Union City 94587",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Patio Filipino": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Patio Filipino",
+   "type": "restaurant",
+   "address": "1770 El Camino Real",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Pinoy Lechon BBQ and Grill": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Pinoy Lechon BBQ and Grill",
+   "type": "restaurant",
+   "address": "2011 Tully Road San Jose 95122",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Salon de Manila USA": {
+  "query": "Salon de Manila USA Corning Avenue Milpitas Bay Area Filipino",
+  "urls": [
+   "https://www.yelp.ca/biz/salon-de-manila-usa-milpitas",
+   "https://www.chamberofcommerce.com/business-directory/california/milpitas/beauty-salon/3990372-salon-de-manila-usa",
+   "https://www.allbiz.com/business/salon-de-manila-usa-408-941-9765",
+   "https://www.facebook.com/p/Salon-de-Manila-USA-100069143059252/"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Salon de Manila USA",
+   "type": "hairdresser",
+   "address": "16 Corning Avenue Milpitas 95035",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Sisig": {
+  "query": "Sisig Lawler Center Drive Suisun City Bay Area Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/sisig-suisun-city-3?msockid=150ff6b9969266021446ee9397106771",
+   "https://www.restaurantji.com/ca/suisun-city/sisig-restaurant-/",
+   "https://sisig-restaurant.wheree.com/",
+   "https://www.yelp.com/biz/sisig-suisun-city-3?start=30&msockid=150ff6b9969266021446ee9397106771"
+  ],
+  "answer": "{\n  \"own_website\": {\n    \"value\": \"NONE\",\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"open\": {\n    \"value\": true,\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"phone\": {\n    \"value\": \"(707) 399-9439\",\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"hours\": {\n    \"value\": {\n      \"Monday\": \"9AM - 6PM\",\n      \"Tuesday\": \"9AM - 6PM\",\n      \"Wednesday\": \"9AM - 6PM\",\n      \"Thursday\": \"9AM - 6PM\",\n      \"Friday\": \"9AM - 6PM\",\n      \"Saturday\": \"9AM - 6PM\",\n      \"Sunday\": \"9AM - 6PM\"\n    },\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"owner\": {\n    \"value\": \"NONE\",\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"offerings\": {\n    \"value\": [\n      \"Filipino cuisine\",\n      \"Signature sisig and other types of sisig (fish, chicken, lechon)\",\n      \"Laing\",\n      \"Goat and beef dishes\",\n      \"Pancit (bihon and Canton noodles)\",\n      \"Combo B (half pancit and half rice)\",\n      \"Lechon\",\n      \"Kare-kare\",\n      \"Chicken adobo\",\n      \"Pinakbet\",\n      \"Filipino menudo\",\n      \"Fried talapia (salted and extra crispy)\",\n      \"Desserts including ube bibingka and avocado cream dessert\",\n      \"Take-out and delivery options\"\n    ],\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"social\": {\n    \"value\": {\n      \"facebook\": \"NONE\",\n      \"instagram\": \"NONE\"\n    },\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"rating\": {\n    \"value\": {\n      \"rating\": \"4.1\",\n      \"review_count\": 143\n    },\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"quotes\": {\n    \"value\": [\n      \"Of course, it\u2019s the sissig! Fish, chicken, Lechon\u2026\u2026there are other types of sissig,also. Delicious food and great experience. Their fried talapia (salted and extra crispy) is amazing! Then I'll go next door and get a large pancit which is also so delicious!\"\n    ],\n    \"source\": \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"\n  },\n  \"sources\": [\n    \"https://www.restaurantji.com/ca/suisun-city/sisig-restaurant/\"",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Sisig",
+   "type": "restaurant",
+   "address": "303 Lawler Center Drive Suisun City 94585",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Tapsilog Cantina": {
+  "query": "Tapsilog Cantina Homestead Road Santa Clara Bay Area Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/tapsilog-cantina-santa-clara-3?msockid=3ba103644e816efc2ae91b4e4fed6f79",
+   "https://www.opentable.com/r/tapsilog-cantina-santa-clara",
+   "https://www.yelp.com/biz/tapsilog-cantina-santa-clara-3?start=70&msockid=3ba103644e816efc2ae91b4e4fed6f79",
+   "https://www.mapquest.com/us/california/tapsilog-cantina-427025688"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Tapsilog Cantina",
+   "type": "restaurant",
+   "address": "1998 Homestead Road Santa Clara 95050",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Toppings Too": {
+  "query": "Toppings Too Smith Street Union City Bay Area Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/toppings-too-restaurant-union-city?msockid=309b681fed73651a2a3f7035ecb564e3",
+   "https://www.restaurantji.com/ca/union-city/toppings-too-restaurant-/",
+   "https://www.yelp.com/biz/toppings-too-restaurant-union-city?start=320&msockid=309b681fed73651a2a3f7035ecb564e3",
+   "https://toppings-too-restaurant.hey-restaurants.com/"
+  ],
+  "answer": "{\n  \"own_website\": {\n    \"url\": \"https://toppings-too-restaurant.hey-restaurants.com/\",\n    \"title\": \"Toppings Too Restaurant - Authentic Filipino Dining in Union City, CA\",\n    \"source\": \"https://toppings-too-restaurant.hey-restaurants.com/\"\n  },\n  \"open\": {\n    \"status\": true,\n    \"evidence\": \"Official site invites guests ('Join us today!'), lists current work hours for all seven days, and states 'This is the update menu for 2025'; Restaurantji lists daily hours and recent customer reviews.\",\n    \"source\": [\n      \"https://toppings-too-restaurant.hey-restaurants.com/\",\n      \"https://www.restaurantji.com/ca/union-city/toppings-too-restaurant/\"\n    ]\n  },\n  \"phone\": {\n    \"value\": \"(510) 429-1058\",\n    \"source\": \"https://www.restaurantji.com/ca/union-city/toppings-too-restaurant/\"\n  },\n  \"hours\": {\n    \"monday\": \"11:00 AM - 8:00 PM\",\n    \"tuesday\": \"11:00 AM - 8:00 PM\",\n    \"wednesday\": \"11:00 AM - 8:00 PM\",\n    \"thursday\": \"11:00 AM - 8:00 PM\",\n    \"friday\": \"11:00 AM - 8:00 PM\",\n    \"saturday\": \"11:00 AM - 8:00 PM\",\n    \"sunday",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Toppings Too",
+   "type": "restaurant",
+   "address": "3910 Smith Street Union City 94587",
+   "phone": "+1-510-429-1058",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Tribu Grill": {
+  "query": "Tribu Grill Union Landing Boulevard Union City Bay Area Filipino",
+  "urls": [
+   "https://www.tribugrill.com/",
+   "https://www.tribugrill.com/menu",
+   "https://www.yelp.com/biz/tribu-grill-union-city?msockid=3427828204f26d9f05499aa805086ca1",
+   "https://unionlanding.com/index.php/portfolio-items/tribu-grill/"
+  ],
+  "answer": "{\n  \"own_website\": \"https://www.tribugrill.com/\",\n  \"open\": {\n    \"status\": \"Appears open\",\n    \"basis\": \"The official website provides a menu, online ordering, catering, private parties, and VIP sign-up.\",\n    \"source\": \"https://www.tribugrill.com/ ; https://www.tribugrill.com/menu\"\n  },\n  \"phone\": \"NONE\",\n  \"hours\": \"NONE\",\n  \"owner\": \"NONE\",\n  \"offerings\": [\n    {\n      \"item\": \"Laing\",\n      \"source\": \"https://www.tribugrill.com/ ; https://www.tribugrill.com/menu\"\n    },\n    {\n      \"item\": \"Lechon\",\n      \"source\": \"https://www.tribugrill.com/ ; https://www.tribugrill.com/menu\"\n    },\n    {\n      \"item\": \"Bagoong rice\",\n      \"source\": \"https://www.tribugrill.com/ ; https://www.tribugrill.com/menu\"\n    },\n    {\n      \"item\": \"Salpicao\",\n      \"source\": \"https://www.tribugrill.com/menu\"\n    },\n    {\n      \"item\": \"Complimentary chicharon\",\n      \"source\": \"https://www.tribugrill.com/\"\n    },\n    {\n      \"item\": \"Filipino cuisine with vegetarian options\",\n      \"source\": \"https://www.tribugrill.com/menu\"\n    },\n    {\n      \"item\": \"Online ordering\",\n      \"source\": \"https://www.tribugrill.com/ ; https://www.tribugrill.com/menu\"\n    },\n    {\n      \"item\": \"Catering\",\n      \"source\": \"https://www.tribugrill.com/\"\n    },\n    {\n      \"item\": \"Private parties\",\n      \"source\": \"https://www.tribugrill.com/\"\n    },\n    {\n      \"item\": \"VIP sign-up\",\n      \"source\": \"https://www.tribugrill.com/\"\n    },\n    {\n      \"item\": \"Outdoor seating, waiter service, and free Wi-Fi\",\n      \"source\": \"https://www.tribugrill.com/menu\"\n    }\n  ],\n  \"social\": \"NONE\",\n  \"rating\":",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Tribu Grill",
+   "type": "restaurant",
+   "address": "32208 Union Landing Boulevard Union City 94587",
+   "phone": "+1-510-675-0101",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Tselogs": {
+  "query": "Tselogs San Pedro Road Daly City Bay Area Filipino",
+  "urls": [
+   "http://www.tselogs.com/",
+   "https://www.yellowpages.com/daly-city-ca/mip/tselogs-533412848",
+   "http://www.tselogs.com/home.html",
+   "https://www.mapquest.com/us/california/tselogs-262433767"
+  ],
+  "answer": "{\n  \"own_website\": {\n    \"url\": \"http://www.tselogs.com/\",\n    \"source\": \"http://www.tselogs.com/\"\n  },\n  \"open\": {\n    \"status\": true,\n    \"note\": \"Listed as 'open now' on Yellow Pages; MapQuest lists hours with Sunday and Monday closed.\",\n    \"source\": \"https://www.yellowpages.com/daly-city-ca/mip/tselogs-533412848\"\n  },\n  \"phone\": {\n    \"primary\": \"(415) 769-5200\",\n    \"additional\": \"(415) 337-4670\",\n    \"source\": \"https://www.yellowpages.com/daly-city-ca/mip/tselogs-533412848\"\n  },\n  \"hours\": {\n    \"details\": [\n      \"Tue - Wed: 9:00 am - 9:00 pm\",\n      \"Thu - Sat: 9:00 am - 12:00 am\",\n      \"Sun: Closed\",\n      \"Mon: Closed\"\n    ],\n    \"source\": [\n      \"https://www.yellowpages.com/daly-city-ca/mip/tselogs-533412848\",\n      \"https://www.mapquest.com/us/california/tselogs-262433767\"\n    ]\n  },\n  \"owner\": \"NONE\",\n  \"offerings\": {\n    \"items\": [\n      \"Filipino cuisine (heart and soul of Filipino cuisine)\",\n      \"Dining menu\",\n      \"Catering (including Events Catering 2026)\",\n      \"Plant-based menu\",\n      \"Events space\",\n      \"C.H.E.L. Program\",\n      \"School of Leadership / Tselogs Leadership Session\",\n      \"Silog meals: garlic rice paired with eggs with protein options such as tocino and longganisa\",\n      \"Catering for events and gatherings\"\n    ],\n    \"source\": [\n      \"http://www.tselogs.com/\",\n      \"http://",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Tselogs",
+   "type": "cafe",
+   "address": "11b San Pedro Road Daly City 94014",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Western Pacific Filipino Grocery": {
+  "query": "Western Pacific Filipino Grocery  Bay Area Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/western-pacific-filipino-grocery-sunnyvale?msockid=0f37b4c974636cae057dace3757c6dc5",
+   "https://www.chamberofcommerce.com/business-directory/california/sunnyvale/asian-grocery-store/32296969-western-pacific-filipino-grocery",
+   "https://www.cybo.com/US-biz/western-pacific-filipino-grocery",
+   "https://www.facebook.com/westernpacificfilipinogrocery/"
+  ],
+  "answer": "no pages fetched",
+  "row": {
+   "pick": "",
+   "region": "Bay Area",
+   "name": "Western Pacific Filipino Grocery",
+   "type": "supermarket",
+   "address": "905A East Duane Avenue",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Manila BBQ": {
+  "query": "Manila BBQ East Sunset Road Henderson Las Vegas Filipino",
+  "urls": [
+   "https://www.restaurantji.com/nv/henderson/manila-bbq-/",
+   "https://www.yelp.com/biz/manila-bbq-and-seafood-grill-henderson?msockid=24fc796e1f486bef207c61441e576a40",
+   "https://www.yelp.com/biz/manila-bbq-and-seafood-grill-henderson?start=260&msockid=24fc796e1f486bef207c61441e576a40",
+   "https://www.findglocal.com/US/Henderson/105181218841511/Manila-BBQ-%26-Seafood-Grill"
+  ],
+  "answer": "{\n  \"own_website\": {\n    \"url\": \"NONE\",\n    \"note\": \"No official restaurant website URL appears in the sources; the only 'Website' listed is facebook.com (see social).\",\n    \"source\": \"https://www.findglocal.com/US/Henderson/105181218841511/Manila-BBQ-%26-Seafood-Grill\"\n  },\n  \"open\": {\n    \"status\": true,\n    \"note\": \"Listing shows current opening hours and reservation times; FindGlocal listing shows active posts dated through 11/25/2026 (e.g., 'Cebuchon buffet 11am-3pm', 'Now Accepting orders for Super bowl Sunday').\",\n    \"source\": \"https://www.restaurantji.com/nv/henderson/manila-bbq-/ ; https://www.findglocal.com/US/Henderson/105181218841511/Manila-BBQ-%26-Seafood-Grill\"\n  },\n  \"phone\": {\n    \"number\": \"(702) 909-5621\",\n    \"source\": \"https://www.restaurantji.com/nv/henderson/manila-bbq-/ ; https://www.findglocal.com/US/Henderson/105181218841511/Manila-BBQ-%26-Seafood-Grill\"\n  },\n  \"hours\": {\n    \"restaurantji\": {\n      \"Monday\": \"9AM - 7PM\",\n      \"Tuesday\": \"9AM - 7PM\",\n      \"Wednesday\": \"9AM",
+  "row": {
+   "pick": "",
+   "region": "Las Vegas",
+   "name": "Manila BBQ",
+   "type": "restaurant",
+   "address": "4500 East Sunset Road Henderson 89014",
+   "phone": "+1 702-909-5621",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Nanay Gloria Filipino Fast Food": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Las Vegas",
+   "name": "Nanay Gloria Filipino Fast Food",
+   "type": "restaurant",
+   "address": "5980 West Spring Mountain Road Las Vegas 89146-8833",
+   "phone": "+1 702-252-3255",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Pinoy 1968": {
+  "query": "Pinoy 1968 Boulder Highway Henderson Las Vegas Filipino",
+  "urls": [
+   "https://www.restaurantji.com/nv/henderson/pinoy-1968-restaurant-and-buffet-/",
+   "https://www.facebook.com/pinoy1968buffet/",
+   "https://www.openingtimes.co/pinoy-1968-restaurant-and-buffet-henderson-nv",
+   "https://www.findglocal.com/US/Henderson/113241105164797/Pinoy-1968-Buffet-and-Restaurant"
+  ],
+  "answer": "{\n  \"own_website\": {\n    \"url\": \"http://www.pinoy1968.com/\",\n    \"source\": \"https://www.findglocal.com/US/Henderson/113241105164797/Pinoy-1968-Buffet-and-Restaurant\"\n  },\n  \"open\": {\n    \"status\": \"Temporarily closed\",\n    \"source\": \"https://www.restaurantji.com/nv/henderson/pinoy-1968-restaurant-and-buffet/\"\n  },\n  \"phone\": {\n    \"value\": \"(702) 564-2541\",\n    \"source\": \"https://www.restaurantji.com/nv/henderson/pinoy-1968-restaurant-and-buffet/\"\n  },\n  \"hours\": {\n    \"value\": \"Monday-Friday 10am-6pm; Saturday-Sunday 8am-6pm\",\n    \"source\": \"https://www.findglocal.com/US/Henderson/113241105164797/Pinoy-1968-Buffet-and-Restaurant\"\n  },\n  \"owner\": \"NONE\",\n  \"offerings\": [\n    {\n      \"item\": \"Filipino food buffet (all-you-can-eat); buffet price reported as $15 to $19.99 plus tax\",\n      \"source\": \"https://www.restaurantji.com/nv/henderson/p",
+  "row": {
+   "pick": "",
+   "region": "Las Vegas",
+   "name": "Pinoy 1968",
+   "type": "fast_food",
+   "address": "340 N Boulder Highway Henderson 89015",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Cavitena": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "Cavitena",
+   "type": "restaurant",
+   "address": "1931 Pacific Coast Highway",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "D'New Aristocrat": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "D'New Aristocrat",
+   "type": "restaurant",
+   "address": "13752 Roscoe Boulevard Panorama City 91402",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Filipino Baptist Fellowship of Long Beach": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "Filipino Baptist Fellowship of Long Beach",
+   "type": "social_facility",
+   "address": "2155 Atlantic Avenue Long Beach 90806",
+   "phone": "+1-310-212-5175",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Goto King n' Toppings": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "Goto King n' Toppings",
+   "type": "restaurant",
+   "address": "8221 Woodman Avenue Panorama City 91402",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Johnny's Filipino Restaurant": {
+  "query": "Johnny's Filipino Restaurant Rosecrans Avenue Bellflower Los Angeles Filipino",
+  "urls": [
+   "https://www.restaurantji.com/ca/bellflower/johnnys-filipino-restaurant-/",
+   "https://www.yelp.com/biz/johnnys-kambingan-filipino-restaurant-bellflower?msockid=30771633917d65da15c90e19904d644e",
+   "https://www.yellowpages.com/bellflower-ca/mip/johnnys-filipino-restaurant-453571456",
+   "https://johnnyspilipinorestaurant.gotoeat.net/"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "Johnny's Filipino Restaurant",
+   "type": "restaurant",
+   "address": "10125 Rosecrans Avenue Bellflower 90706",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Mabuhay Kitchenette": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "Mabuhay Kitchenette",
+   "type": "restaurant",
+   "address": "12233 Artesia Boulevard",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Noypiz Bar and Grill": {
+  "query": "Noypiz Bar and Grill South Alameda Street Los Angeles Los Angeles Filipino",
+  "urls": [
+   "https://www.restaurantji.com/ca/los-angeles/the-noypitz-bar-and-grill-/",
+   "https://downtownla.com/go/noypitz-bar-grill",
+   "https://www.mapquest.com/us/california/the-noypitz-bar-and-grill-424092720",
+   "https://www.facebook.com/noypitzdtla/"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "Noypiz Bar and Grill",
+   "type": "restaurant",
+   "address": "333 South Alameda Street Los Angeles 90013",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Pinoy Pinay Filipino Restaurant": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "Pinoy Pinay Filipino Restaurant",
+   "type": "restaurant",
+   "address": "2532 South Azusa Avenue West Covina 91792",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "The Noypitz": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "The Noypitz",
+   "type": "restaurant",
+   "address": "1230 Lakes Drive West Covina 91790",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "The Original Barrio Fiesta of Manila": {
+  "query": "The Original Barrio Fiesta of Manila Nordhoff Street North Hills Los Angeles Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles?msockid=1ec9820a970c6ce432a59a20967c6d56",
+   "https://www.restaurantji.com/ca/north-hills/the-original-barrio-fiesta-of-manila-/",
+   "https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles?start=30&msockid=1ec9820a970c6ce432a59a20967c6d56",
+   "https://restaurantguru.com/Barrio-Fiesta-Los-Angeles-2"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "The Original Barrio Fiesta of Manila",
+   "type": "restaurant",
+   "address": "16105 Nordhoff Street North Hills 91343",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Tony's Barbecue & Bibingkinitan": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "Tony's Barbecue & Bibingkinitan",
+   "type": "restaurant",
+   "address": "13754 Roscoe Boulevard Panorama City 91402",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "United Bread & Pastry": {
+  "query": "United Bread & Pastry Griffith Park Boulevard Los Angeles Los Angeles Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/united-bread-and-pastry-los-angeles?msockid=01fd682cd9926d5a39d67006d8d76cea",
+   "https://www.restaurantji.com/ca/los-angeles/united-bread-and-pastry-/",
+   "https://www.allbiz.com/business/united-bread-pastry-323-661-0037",
+   "https://www.chamberofcommerce.com/business-directory/california/los-angeles/bakery/2000664701-united-bread-pastry"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "Los Angeles",
+   "name": "United Bread & Pastry",
+   "type": "bakery",
+   "address": "1515 Griffith Park Boulevard Los Angeles 90026",
+   "phone": "+1-323-661-0037",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "El Mango Manila": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "San Diego",
+   "name": "El Mango Manila",
+   "type": "fast_food",
+   "address": "2036 Dairy Mart Road San Ysidro 92173",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Lumpia House": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "San Diego",
+   "name": "Lumpia House",
+   "type": "restaurant",
+   "address": "13160 Poway Road Poway",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Manila Fastfood and Desserts": {
+  "query": "Manila Fastfood and Desserts Mira Mesa Boulevard San Diego San Diego Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/manila-fast-food-and-desserts-san-diego?msockid=26d242903bd464be3c345aba3a1265bb",
+   "https://www.allmenus.com/ca/san-diego/721123-manila-fast-food-desserts/menu/",
+   "https://www.restaurantji.com/ca/san-diego/manila-fast-food-restaurant-/",
+   "https://www.yelp.com/biz/manila-fast-food-and-desserts-san-diego?start=200&msockid=26d242903bd464be3c345aba3a1265bb"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "San Diego",
+   "name": "Manila Fastfood and Desserts",
+   "type": "fast_food",
+   "address": "8979 Mira Mesa Boulevard San Diego 92126",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Manila Seafood Oriental Market": {
+  "query": "Manila Seafood Oriental Market  San Diego Filipino",
+  "urls": [
+   "https://manila-seafood-oriental-market.wheree.com/",
+   "https://www.yelp.com/search?find_desc=manila+oriental+market&find_loc=San+Diego%2C+CA&msockid=173327dee2f76b8237963ff4e32d6a7a",
+   "https://www.yelp.com/search?find_desc=manila+seafood&find_loc=San+Diego%2C+CA&msockid=173327dee2f76b8237963ff4e32d6a7a",
+   "https://mapcarta.com/W761304444"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "San Diego",
+   "name": "Manila Seafood Oriental Market",
+   "type": "supermarket",
+   "address": "2220 East Plaza Boulevard",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Manila Sunset": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "San Diego",
+   "name": "Manila Sunset",
+   "type": "restaurant",
+   "address": "924 East Plaza Boulevard National City 91950",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Olga's Food Place": {
+  "query": "Olga's Food Place Morley Street San Diego San Diego Filipino",
+  "urls": [
+   "https://www.zmenu.com/olgas-food-place-san-diego-online-menu/",
+   "https://www.yelp.com/biz/olga-food-place-catering-san-diego?msockid=19a06cbbb6646ddc20667491b70d6c33",
+   "https://www.restaurantji.com/ca/san-diego/olga-s-food-place-/",
+   "https://www.mapquest.com/us/california/olga-food-place-261803399"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "San Diego",
+   "name": "Olga's Food Place",
+   "type": "fast_food",
+   "address": "2314 Morley Street San Diego 92111",
+   "phone": "+1-858-571-3356",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "R&B Filipino Cuisine": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "San Diego",
+   "name": "R&B Filipino Cuisine",
+   "type": "restaurant",
+   "address": "11257 Camino Ruiz San Diego 92126-4601",
+   "phone": "+1-858-695-8455",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Atomy - Lydia Soriano": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Atomy - Lydia Soriano",
+   "type": "",
+   "address": "18701 Bechard  Pl",
+   "phone": "5624898330",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Elena Azucenas": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Elena Azucenas",
+   "type": "",
+   "address": "6 Centerpointe Dr., Ste 700",
+   "phone": "5626774140",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "FAC3 Member": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "FAC3 Member",
+   "type": "",
+   "address": "12630 Lucas Street",
+   "phone": "562-344-5854",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Faith Hicks": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Faith Hicks",
+   "type": "",
+   "address": "2500 Red Hill Ave Suite 240",
+   "phone": "9514140149",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "GLED Riman Company": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "GLED Riman Company",
+   "type": "",
+   "address": "16449 Filbert St",
+   "phone": "714-746-3088",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Irah Gene Sajor": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Irah Gene Sajor",
+   "type": "",
+   "address": "19229 Kay St",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Jane Rockstar Salon": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Jane Rockstar Salon",
+   "type": "",
+   "address": "12146 South St",
+   "phone": "+1 (760) 960-2222",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Los Cerritos Center/Macerich": {
+  "query": "Los Cerritos Center/Macerich  FACC Cerritos Filipino",
+  "urls": [
+   "https://facccerritos.org/member-directory/#!biz/id/694480031d55ba9c2e01622d",
+   "https://www.macerich.com/leasing/los-cerritos-center",
+   "https://facccerritos.org/",
+   "https://www.shoploscerritos.com/"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Los Cerritos Center/Macerich",
+   "type": "",
+   "address": "239 Los Cerritos Center",
+   "phone": "5626032603",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Lynda Johnson": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Lynda Johnson",
+   "type": "",
+   "address": "13141 Droxford St",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Mishel Rufino": {
+  "query": "Mishel Rufino  FACC Cerritos Filipino",
+  "urls": [
+   "https://facccerritos.org/member-directory/#!biz/id/69447449263c53ae790b50d4",
+   "https://facccerritos.org/category/officer/",
+   "https://facccerritos.org/category/board-member/",
+   "https://facccerritos.org/"
+  ],
+  "answer": "{\n  \"own_website\": \"NONE\",\n  \"open\": \"Listed as a current member of the FACC Cerritos member directory (site \u00a9 2025); no explicit open/closed status is stated. Source: https://facccerritos.org/member-directory/#!biz/id/69447449263c53ae790b50d4\",\n  \"phone\": \"NONE\",\n  \"hours\": \"NONE\",\n  \"owner\": \"Mishel Rufino \u2014 name listed in the FACC Cerritos member directory (owner not explicitly identified in the source). Source: https://facccerritos.org/member-directory/#!biz/id/69447449263c53ae790b50d4\",\n  \"offerings\": \"NONE\",\n  \"social\": \"NONE\",\n  \"rating\": \"NONE\",\n  \"quotes\": \"NONE\",\n  \"sources\": [\n    \"https://facccerritos.org/member-directory/#!biz/id/69447449263c53ae790b50d4\",\n    \"https://facccerritos",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Mishel Rufino",
+   "type": "",
+   "address": "16715 Chapparal Ave",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Movessential": {
+  "query": "Movessential  FACC Cerritos Filipino",
+  "urls": [
+   "https://facccerritos.org/member-directory/#!biz/id/64debdabc74fb5d89e0f2f54",
+   "https://facccerritos.org/",
+   "https://facccerritos.org/event-list/#!event-list",
+   "https://facccerritos.org/about/"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Movessential",
+   "type": "",
+   "address": "111 E Main St",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Philippine Post": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Philippine Post",
+   "type": "",
+   "address": "13424 Droxford St",
+   "phone": "562-469-8030",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Pinoy Pinay Fast Food Restaurant": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Pinoy Pinay Fast Food Restaurant",
+   "type": "",
+   "address": "11900 South St. #10",
+   "phone": "562-569-2407",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Rowena Quiatchon": {
+  "query": "Rowena Quiatchon  FACC Cerritos Filipino",
+  "urls": [
+   "https://facccerritos.org/member-directory/#!biz/id/694474d3bb4d75b4af087715",
+   "https://facccerritos.org/",
+   "https://healthy.kaiserpermanente.org/southern-california/physicians/Rowena-Javier-3852354",
+   "https://www.facebook.com/facccerritos/about/"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Rowena Quiatchon",
+   "type": "",
+   "address": "13607 Rose St",
+   "phone": "7142999902",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Shepherds Home": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Shepherds Home",
+   "type": "",
+   "address": "13056 Caravel St",
+   "phone": "5626853886",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Tanya Linayao": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "FACC Cerritos",
+   "name": "Tanya Linayao",
+   "type": "",
+   "address": "5164 Meadow Wood Ave",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Arturo's Tavern": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "CT",
+   "name": "Arturo's Tavern",
+   "type": "restaurant",
+   "address": "878 US-6 Mahopac 10541",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Arturo's Coal Oven Pizza": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Arturo's Coal Oven Pizza",
+   "type": "restaurant",
+   "address": "106 West Houston Street",
+   "phone": "+1 212-677-3820",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Casa Manila": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Casa Manila",
+   "type": "restaurant",
+   "address": "1921 Morris Avenue",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Futuro Deli & Grocery": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Futuro Deli & Grocery",
+   "type": "convenience",
+   "address": "2375 2nd Avenue New York 10035",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Grill 21": {
+  "query": "Grill 21 Street NYC/NJ Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/grill-21-new-york?msockid=009bf1f8e3d56f663dffe9d2e25c6e19",
+   "https://grill21nyc.com/",
+   "https://www.seamless.com/menu/grill-21-346-e-21st-st-new-york/2197822",
+   "https://www.yellowpages.com/new-york-ny/mip/grill-21-466254971"
+  ],
+  "answer": "{\n  \"own_website\": {\n    \"value\": \"https://grill21nyc.com/\",\n    \"source\": \"https://grill21nyc.com/\"\n  },\n  \"open\": {\n    \"value\": \"Yes \u2014 listed as open now\",\n    \"source\": \"https://www.yellowpages.com/new-york-ny/mip/grill-21-466254971\"\n  },\n  \"phone\": {\n    \"value\": \"212-473-5950 (CALL ONLY); 646-588-8343 (TEXT OR CALL)\",\n    \"source\": \"https://grill21nyc.com/\"\n  },\n  \"hours\": {\n    \"value\": \"Mon - Sun: 10:00 am - 10:00 pm\",\n    \"source\": \"https://www.yellowpages.com/new-york-ny/mip/grill-21-466254971\"\n  },\n  \"owner\": {\n    \"value\": \"NONE\",\n    \"note\": \"No owner name listed in the provided sources\",\n    \"sources\": [\n      \"https://grill21nyc.com/\",\n      \"https://www.yellowpages.com/new-york-ny/mip/grill-21-466254971\"\n    ]\n  },\n  \"offerings\": {\n    \"value\": \"Cheerful little eatery featuring mostly Filipino dishes; cuisines listed as Filipino, Barbecue, and Asian; order directly, via DoorDash, or via Uber Eats\",\n    \"sources\": [\n      \"https://grill21nyc.com/\",\n      \"https://www.yellowpages.com/new-york-ny/mip/grill-21-466254971\"\n    ]\n  },\n  \"social\": {\n    \"value\": \"NONE\",\n    \"note\": \"No Facebook or Instagram links provided in the sources\",\n    \"sources\": [\n      \"https://grill21nyc.com/\",\n      \"https://www.yellowpages.com/new-york-ny/mip/grill-21-466254971\"\n    ]\n  },\n  \"rating\": {\n    \"value\": \"",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Grill 21",
+   "type": "restaurant",
+   "address": "346 East 21st Street 10010",
+   "phone": "+1-212-473-5950",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "K'glen Deli & Sari Sari Store": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "K'glen Deli & Sari Sari Store",
+   "type": "convenience",
+   "address": "39-16 65th Street",
+   "phone": "+1-929-522-0514",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Kabayan": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Kabayan",
+   "type": "restaurant",
+   "address": "161-18 Union Turnpike Fresh Meadows 11366",
+   "phone": "+1-718-380-0802",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Kabayan Authentic": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Kabayan Authentic",
+   "type": "restaurant",
+   "address": "49-12 Queens Boulevard 11377",
+   "phone": "+1 718-639-3113",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Kubo": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Kubo",
+   "type": "bar",
+   "address": "1013 Bedford Avenue Brooklyn 11205",
+   "phone": "+1-571-320-9546",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Lechonera Dominicana": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Lechonera Dominicana",
+   "type": "restaurant",
+   "address": "105 East Mount Eden Avenue",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Lechonera Pollo Sabroso Del Valle": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Lechonera Pollo Sabroso Del Valle",
+   "type": "restaurant",
+   "address": "920 East 174th Street",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Lechonera Tropical & Grill": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Lechonera Tropical & Grill",
+   "type": "restaurant",
+   "address": "172 East 103rd Street 10029",
+   "phone": "+1 212-722-1344",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Little Quiapo": {
+  "query": "Little Quiapo Newark Avenue Jersey City NYC/NJ Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/little-quiapo-jersey-city?msockid=24c16f37df9e601f21ce771dde8d61ed",
+   "https://www.restaurantji.com/nj/jersey-city/little-quiapo-/",
+   "https://www.chamberofcommerce.com/business-directory/new-jersey/jersey-city/filipino-restaurant/43204114-little-quiapo",
+   "https://www.filipinonetworks.com/directory/new-jersey/little-quiapo-jersey-city"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Little Quiapo",
+   "type": "restaurant",
+   "address": "530C Newark Avenue Jersey City 07306",
+   "phone": "+1-201-656-0384",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Meryendang Pinoy": {
+  "query": "Meryendang Pinoy Newark Avenue Jersey City NYC/NJ Filipino",
+  "urls": [
+   "https://www.restaurantji.com/nj/jersey-city/meryendang-pinoy-/",
+   "https://meryendang-pinoy.wheree.com/",
+   "https://filipinofoodnearme.org/new-jersey/jersey-city/restaurants/meryendang-pinoy-jersey-city-nj/",
+   "https://www.mapquest.com/us/new-jersey/meryendang-pinoy-697163677"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Meryendang Pinoy",
+   "type": "restaurant",
+   "address": "283 Newark Avenue Jersey City 07302",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Mina's Kitchenette": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Mina's Kitchenette",
+   "type": "restaurant",
+   "address": "90-49 Springfield Boulevard Queens Village 11428",
+   "phone": "+1-718-465-2777",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Noypi Filipino-Asian Grocery": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Noypi Filipino-Asian Grocery",
+   "type": "supermarket",
+   "address": "231 Wanaque Avenue Pompton Lakes 07442",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Phil-Am Kusina": {
+  "query": "Phil-Am Kusina Tompkins Avenue Staten Island NYC/NJ Filipino",
+  "urls": [
+   "https://www.opentable.com/r/philam-kusina-staten-island",
+   "https://www.yelp.com/biz/phil-am-kusina-staten-island?start=20&msockid=1a70892c2b196afa14fb91062af36b54",
+   "https://www.yellowpages.com/staten-island-ny/mip/phil-am-kusina-506513167",
+   "https://www.restaurantji.com/ny/staten-island/phil-am-kusina-/"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Phil-Am Kusina",
+   "type": "restaurant",
+   "address": "556 Tompkins Avenue Staten Island 10305",
+   "phone": "+1-718-727-3663",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Pilipino Grill & BBQ": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Pilipino Grill & BBQ",
+   "type": "restaurant",
+   "address": "4500 Bordentown Avenue Sayreville 08872",
+   "phone": "+1 732-651-8556",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Pinoy Auto Repair": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Pinoy Auto Repair",
+   "type": "car_repair",
+   "address": "321 Paterson-Hamburg Turnpike Pompton Lakes 07442",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Tam\u00e1": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Tam\u00e1",
+   "type": "restaurant",
+   "address": "147 Lewis Avenue",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Twin Filipino Food Mart": {
+  "query": "Twin Filipino Food Mart  NYC/NJ Filipino",
+  "urls": [
+   "https://www.findglocal.com/US/New-York/461718697575669/Twin-Filipino-Store",
+   "https://cebugle.com/twin-filipino-food-mart-new-york-ny",
+   "https://www.facebook.com/people/Twin-Filipino-Store/100046825556707/",
+   "https://stayrunners.com/en/country/united-states/city/new-york/store/twin-filipino-food-mart-40-7689692--73-9255096"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Twin Filipino Food Mart",
+   "type": "convenience",
+   "address": "23-25 30th Avenue",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Tyang Gelay's Grill": {
+  "query": "Tyang Gelay's Grill  NYC/NJ Filipino",
+  "urls": [
+   "https://www.yelp.com/biz/tyang-gelay-s-grill-woodside?msockid=25f4aae9689463d72255b2c36958624d",
+   "https://www.restaurantji.com/ny/queens/tyang-gelays-grill-/",
+   "https://www.facebook.com/100091554922438/",
+   "https://www.yelp.com/biz/tyang-gelay-s-grill-woodside?start=30&msockid=25f4aae9689463d72255b2c36958624d"
+  ],
+  "answer": "",
+  "row": {
+   "pick": "",
+   "region": "NYC/NJ",
+   "name": "Tyang Gelay's Grill",
+   "type": "restaurant",
+   "address": "68-28 Roosevelt Avenue",
+   "phone": "+1 929-623-1539",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "El Sarape": {
+  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "row": {
+   "pick": "",
+   "region": "Philadelphia",
+   "name": "El Sarape",
+   "type": "restaurant",
+   "address": "1304 South 9th Street Philadelphia 19147",
+   "phone": "",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ },
+ "Pinoy Lane Food Mart": {
+  "query": "Pinoy Lane Food Mart  RI Filipino",
+  "urls": [
+   "https://www.facebook.com/pinoylane/",
+   "https://www.mapquest.com/us/rhode-island/pinoy-lane-food-mart-369480366",
+   "https://www.findglocal.com/US/Warwick/1470857159884372/Pinoy-Lane-Food-Mart",
+   "https://www.yelp.com/biz/pinoy-lane-to-go-authentic-filipino-cuisine-warwick?msockid=03941d1967ce616017950533668a6000"
+  ],
+  "answer": "{\n  \"own_website\": \"NONE\",\n  \"open\": \"Yes \u2014 appears to be operating, with current listings showing hours Wednesday\u2013Sunday 11am\u20135pm and closed Monday\u2013Tuesday (https://www.findglocal.com/US/Warwick/1470857159884372/Pinoy-Lane-Food-Mart; https://www.mapquest.com/us/rhode-island/pinoy-lane-food-mart-369480366)\",\n  \"phone\": \"NONE\",\n  \"hours\": \"Wednesday 11am\u20135pm; Thursday 11am\u20135pm; Friday 11am\u20135pm; Saturday 11am\u20135pm; Sunday 11am\u20135pm; Monday and Tuesday closed (https://www.findglocal.com/US/Warwick/1470857159884372/Pinoy-Lane-Food-Mart; https://www.mapquest.com/us/rhode-island/pinoy-lane-food-mart-369480366)\",\n  \"owner\": \"NONE\",\n  \"offerings\": [\n    \"Authentic Filipino/Asian food and products, including hot food and dried/frozen items (https://www.findglocal.com/US/Warwick/1470857159884372/Pinoy-Lane-Food-Mart)\",\n    \"Convenience store with a wide selection of Filipino food and grocery items (https://www.mapquest.com/us/rhode-island/pinoy-lane-food-mart",
+  "row": {
+   "pick": "",
+   "region": "RI",
+   "name": "Pinoy Lane Food Mart",
+   "type": "restaurant",
+   "address": "24 Quaker Lane",
+   "phone": "+1-401-821-3000",
+   "problem": "No website found",
+   "offer": "Free site",
+   "mail_ok": "yes"
+  }
+ }
+}
