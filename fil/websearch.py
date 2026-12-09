@@ -2,7 +2,7 @@
 usage: python3 websearch.py "search query" "what to extract" [n_pages]"""
 import sys,os,json,re,urllib.parse,requests
 from scrapling.fetchers import Fetcher, StealthyFetcher
-MODEL=os.environ.get('NV_MODEL','minimaxai/minimax-m3.1-flash')
+MODEL=os.environ.get('NV_MODEL','nvidia/nemotron-3.5-super-vl-120b-a12b')
 def _bing_url(h):
     import base64
     m=re.search(r'[?&]u=a1([^&]+)',h)
@@ -46,7 +46,7 @@ def fetch(u,limit=6000):
     return t[:limit]
 def ask(prompt,maxtok=1500):
     r=requests.post('https://integrate.api.nvidia.com/v1/chat/completions',headers={'Authorization':'Bearer '+os.environ['NVIDIA_API_KEY']},
-      json={'model':MODEL,'messages':[{'role':'user','content':prompt}],'temperature':0.1,'max_tokens':maxtok},timeout=180)
+      json={'model':MODEL,'messages':[{'role':'user','content':prompt}],'temperature':0.1,'max_tokens':maxtok,'chat_template_kwargs':{'enable_thinking':False}},timeout=180)
     r.raise_for_status();c=r.json()['choices'][0]['message']['content'] or '';return re.sub(r'(?s)<think>.*?</think>','',c).strip()
 def research(q,task,n=6):
     urls=search(q,n);docs=[]
