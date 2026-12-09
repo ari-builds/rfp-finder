@@ -109,6 +109,18 @@ def main():
     json.dump({'updated':datetime.datetime.utcnow().isoformat(timespec='minutes')+'Z','count':len(keep),'rfps':keep},open('data/rfps.json','w'),indent=1)
     json.dump(sorted(seen_urls)[-4000:],open('data/seen.json','w'))
     print('DONE',len(keep))
+    try:
+        def git(*a): return subprocess.run(['git',*a],capture_output=True,text=True)
+        git('config','user.name','jarvis-bot')
+        git('config','user.email','netclicksbyari@gmail.com')
+        git('add','data/rfps.json','data/seen.json')
+        git('commit','-m','RFP refresh')
+        for attempt in range(1,7):
+            git('pull','--rebase','-X','theirs')
+            pushed=git('push')
+            if pushed.returncode==0: break
+            if attempt<6: time.sleep(10*attempt)
+    except Exception as e: print('git commit/push err',e)
 if __name__=='__main__':
     try: main()
     finally:

@@ -42,7 +42,11 @@ def run(task,limit):
     stop.set(); pack('out_'+task,outs); push(f'overnight {task}: {"done" if ok else "partial"}')
 if __name__=='__main__':
     names=list(TASKS)
-    if len(sys.argv)>1 and sys.argv[1]=='all':  # resume everything still unfinished, in parallel
+    Q=H+'/queue.txt'
+    if os.path.exists(Q) and (len(sys.argv)==1 or sys.argv[1]=='all'):  # run only the queued tasks, in parallel
+        names=[n for n in open(Q).read().split() if n in TASKS]
+        ps=[subprocess.Popen([sys.executable,'-u',__file__,n]) for n in names]; [p.wait() for p in ps]
+    elif len(sys.argv)>1 and sys.argv[1]=='all':  # resume everything still unfinished, in parallel
         ps=[subprocess.Popen([sys.executable,'-u',__file__,n]) for n in names]; [p.wait() for p in ps]
     else:
         task=sys.argv[1] if len(sys.argv)>1 else names[int(os.environ.get('GITHUB_RUN_NUMBER','0'))%len(names)]

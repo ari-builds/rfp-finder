@@ -11,17 +11,25 @@ def _bing_url(h):
     try: return base64.urlsafe_b64decode(b).decode()
     except Exception: return h
 STOP=set('the and for with of in on at to a an by from sponsors sponsor site official website near me reviews llc inc co'.split())
+GENERIC=set('filipino filipina pinoy cuisine restaurant food kitchen bay area grill cafe bakery store market services sponsors youth the and'.split())
 BAD=('bing.com','yahoo.com','brave.com','google.com','duckduckgo.com','microsoft.com','msn.com','chatgpt.com','openai.com','bestbuy.com','weather.com','accuweather.com','wunderground.com','slickdeals.net','classlink.com')
 def _tokens(q): return [t for t in re.findall(r'[a-z0-9]+',q.lower()) if len(t)>2 and t not in STOP]
 def _clean(pairs,q,n):
-    toks=_tokens(q);out=[]
+    toks=_tokens(q);dist=[t for t in toks if t not in GENERIC];need=min(2,len(dist));out=[]
     for u,title in pairs:
         if not u.startswith('http'): continue
         host=urllib.parse.urlparse(u).netloc.lower()
         if any(b in host for b in BAD) or u in [x for x,_ in out]: continue
-        hay=(u+' '+title).lower().replace('-','').replace('_','')
-        hits=sum(1 for t in toks if t in hay)
-        if toks and hits==0: continue
+        if dist:
+            path=(urllib.parse.urlparse(u).path or '').lower().replace('-','')
+            uhost=host.replace('-','');tl=title.lower();hits=0
+            for t in dist:
+                if re.search(r'\b'+re.escape(t)+r'\b',tl) or t in uhost or t in path: hits+=1
+            if hits<need: continue
+        else:
+            hay=(u+' '+title).lower().replace('-','').replace('_','')
+            hits=sum(1 for t in toks if t in hay)
+            if toks and hits==0: continue
         out.append((u,hits))
     out.sort(key=lambda x:-x[1]); return [u for u,_ in out][:n]
 def bing(q,n=8):
