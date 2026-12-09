@@ -41,11 +41,14 @@ def bidnet():
             u=f'https://www.bidnetdirect.com/{st}/solicitations/open-bids?keywords='+requests.utils.quote(k)
             try: p=StealthyFetcher.fetch(u,headless=True,network_idle=True,timeout=60000);h=p.html_content
             except Exception as e: print('bidnet err',st,k,e);continue
-            for m in re.finditer(r'(?s)<a[^>]+href="([^"]*/solicitations/[^"]+)"[^>]*>(.*?)</a>(.{0,1500}?)Closing\s*(?:<[^>]+>\s*)*(\d\d/\d\d/\d{4})',h):
-                href,title,mid,close=m.groups();title=txt(title)
-                if len(title)<8 or title.lower() in('open solicitations','closed solicitations'): continue
+            for row in re.split(r'<tr data-index=',h)[1:]:
+                a=re.search(r'href="([^"]*/solicitations/[^"]*abstract[^"]*)"[^>]*>(.*?)</a>',row,re.S)
+                if not a: continue
+                href,title=H.unescape(a.group(1)),txt(a.group(2))
+                close=re.search(r'Closing\s*(\d\d/\d\d/\d{4})',txt(re.sub(r'(?s)<svg.*?</svg>','',row)))
+                reg=re.search(r'sol-region-item">([^<]+)<',row)
                 url=href if href.startswith('http') else 'https://www.bidnetdirect.com'+href
-                out[url]={'org':None,'title':title,'location':st.replace('-',' ').title()+', USA','due':_usdate(close),'url':url,'source':'BidNet Direct'}
+                out[url]={'org':None,'title':title,'location':(reg.group(1).strip() if reg else st.replace('-',' ').title())+', USA','due':_usdate(close.group(1)) if close else None,'url':url,'source':'BidNet Direct'}
             time.sleep(1)
         print('bidnet',st,len(out),flush=True)
     return list(out.values())
