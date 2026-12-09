@@ -1,0 +1,21 @@
+name: Filipino lead check
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install "scrapling[fetchers]" requests && scrapling install
+      - run: python -u fil/verify.py
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      - if: always()
+        run: |
+          git config user.name "jarvis-bot"; git config user.email "netclicksbyari@gmail.com"
+          git add fil/verified.json; git commit -m "Filipino lead check" || echo "no changes"; git pull --rebase; git push
