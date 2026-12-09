@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T01:56Z",
- "count": 19,
+ "updated": "2026-12-09T15:24Z",
+ "count": 56,
  "rfps": [
   {
    "org": null,
@@ -28,6 +28,90 @@
   },
   {
    "org": null,
+   "title": "HPHA ADA Website Accessibility",
+   "location": "Hawaii, USA",
+   "due": "2026-12-17",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444259335266/abstract?purchasingGroupId=845225251&origin=1",
+   "source": "BidNet Direct",
+   "id": "395132a09362",
+   "added": "2026-12-09",
+   "fit": 68,
+   "why": "ADA website accessibility remediation for a health association fits the studio's skill set."
+  },
+  {
+   "org": null,
+   "title": "Living Healthy Website Refresh",
+   "location": "Hawaii, USA",
+   "due": "2026-12-16",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444260552811/abstract?purchasingGroupId=845225251&origin=1",
+   "source": "BidNet Direct",
+   "id": "8650d42ae666",
+   "added": "2026-12-09",
+   "fit": 65,
+   "why": "A nonprofit-style website refresh is a strong match if remote work is accepted from Hawaii."
+  },
+  {
+   "org": null,
+   "title": "Website RFP 2026",
+   "location": "Virginia, USA",
+   "due": "2027-02-03",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444232674497/abstract?purchasingGroupId=182878751&origin=1",
+   "source": "BidNet Direct",
+   "id": "0245230475f1",
+   "added": "2026-12-09",
+   "fit": 62,
+   "why": "A general website RFP is a good match for the studio's WordPress-style work, with only the Virginia location as a concern."
+  },
+  {
+   "org": null,
+   "title": "Website Design Development & Hosting services",
+   "location": "Indiana, USA",
+   "due": null,
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444240671462/abstract?purchasingGroupId=388533201&origin=1",
+   "source": "BidNet Direct",
+   "id": "527ebc7dd66e",
+   "added": "2026-12-09",
+   "fit": 62,
+   "why": "Website design, development, and hosting is core scope, with only out-of-state vendor preference a risk."
+  },
+  {
+   "org": null,
+   "title": "WEBSITE DEVELOPMENT AND SUPPORT",
+   "location": "Texas, USA",
+   "due": "2026-12-21",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444243028557/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "5441b209bfb5",
+   "added": "2026-12-09",
+   "fit": 60,
+   "why": "Website development and support matches the studio's core strengths, though the Texas location may favour local vendors."
+  },
+  {
+   "org": null,
+   "title": "Economic Development and Tourism Website Redesign, Support, and Maintenance",
+   "location": "Arizona, USA",
+   "due": "2026-12-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444223157195/abstract?purchasingGroupId=700132901&origin=1",
+   "source": "BidNet Direct",
+   "id": "17037d1006a8",
+   "added": "2026-12-09",
+   "fit": 58,
+   "why": "Website redesign and maintenance fits the studio, though the Arizona buyer may require local vendors."
+  },
+  {
+   "org": null,
+   "title": "WEBSITE SERVICES FOR THE DEL RIO ECONOMIC DEVELOPMENT CORPORATION",
+   "location": "Texas, USA",
+   "due": "2027-01-07",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444253057439/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "e1af99bfedc1",
+   "added": "2026-12-09",
+   "fit": 58,
+   "why": "Website work for a small-town economic development group fits the studio's skills, but Texas location and unknown budget add risk."
+  },
+  {
+   "org": null,
    "title": "Website Redesign",
    "location": "California, USA",
    "due": "2026-12-11",
@@ -37,6 +121,18 @@
    "added": "2026-12-09",
    "fit": 48,
    "why": "A straightforward website redesign matches the studio's core work, though California may impose local-vendor rules."
+  },
+  {
+   "org": null,
+   "title": "Weidner Center Marketing Services",
+   "location": "Wisconsin, USA",
+   "due": "2027-01-14",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444255899176/abstract?purchasingGroupId=700140101&origin=1",
+   "source": "BidNet Direct",
+   "id": "1f9e8a4fc883",
+   "added": "2026-12-09",
+   "fit": 48,
+   "why": "Wisconsin-based marketing work may suit a small web project, but the budget, scope, and remote-vendor eligibility are unknown."
   },
   {
    "org": null,
@@ -61,6 +157,30 @@
    "added": "2026-12-09",
    "fit": 44,
    "why": "Website update services fit the studio's skills but the California location may restrict remote bidding."
+  },
+  {
+   "org": null,
+   "title": "Athletics Digital Platform and Website Solution",
+   "location": "Kentucky, USA",
+   "due": "2026-12-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444221723359/abstract?purchasingGroupId=388535751&origin=1",
+   "source": "BidNet Direct",
+   "id": "340941a966db",
+   "added": "2026-12-09",
+   "fit": 42,
+   "why": "Website and platform work for an athletic organization is plausible, but the platform scope and unknown budget add risk."
+  },
+  {
+   "org": null,
+   "title": "ADA External Website Compliance",
+   "location": "Nebraska, USA",
+   "due": "2026-12-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444223548633/abstract?purchasingGroupId=388538251&origin=1",
+   "source": "BidNet Direct",
+   "id": "defb7dc08df5",
+   "added": "2026-12-09",
+   "fit": 38,
+   "why": "Website compliance work is relevant, but accessibility remediation may require specialist credentials."
   },
   {
    "org": null,
@@ -100,6 +220,18 @@
    "why": "A Maine city bid could suit a small studio but the scope is unknown and local preference may apply."
   },
   {
+   "org": null,
+   "title": "Website and Intranet Redesign and Deployment",
+   "location": "Ohio, USA",
+   "due": "2026-12-11",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444197554482/abstract?purchasingGroupId=12555501&origin=1",
+   "source": "BidNet Direct",
+   "id": "21b0a112def6",
+   "added": "2026-12-09",
+   "fit": 32,
+   "why": "Website work fits, but intranet deployment and government procurement are poor fits for a small studio."
+  },
+  {
    "org": "Bridgewater State University",
    "title": "RFP-0052-2027 \u00c3?\u00c2\u00a2\u00c3?\u00c2?\u00c3?\u00c2? Website Hosting",
    "location": "Massachusetts, USA",
@@ -111,6 +243,18 @@
    "added": "2026-12-09",
    "fit": 32,
    "why": "Website-related work in Massachusetts, but hosting-only scope and a state university buyer needing government track record."
+  },
+  {
+   "org": null,
+   "title": "Website and Intranet Redesign",
+   "location": "Iowa, USA",
+   "due": null,
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444177828000/abstract?purchasingGroupId=700141301&origin=1",
+   "source": "BidNet Direct",
+   "id": "89356a14aa13",
+   "added": "2026-12-09",
+   "fit": 32,
+   "why": "Website work fits, but the intranet and likely government procurement make it a weak match for a two-person studio."
   },
   {
    "org": "Department of Early Education and Care",
@@ -152,6 +296,78 @@
   },
   {
    "org": null,
+   "title": "Marketing and Media Services",
+   "location": "Texas, USA",
+   "due": "2026-12-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444246224535/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "69b3989ddde1",
+   "added": "2026-12-09",
+   "fit": 20,
+   "why": "Broad marketing and media services are outside a small web studio's core website focus."
+  },
+  {
+   "org": null,
+   "title": "TOURISM MARKETING SERVICES",
+   "location": "Virginia, USA",
+   "due": "2026-12-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444240483582/abstract?purchasingGroupId=182878751&origin=1",
+   "source": "BidNet Direct",
+   "id": "95f05cd734c0",
+   "added": "2026-12-09",
+   "fit": 20,
+   "why": "Tourism marketing is non-website scope and Virginia-based work may require local vendors."
+  },
+  {
+   "org": null,
+   "title": "Annual Contract for Marketing Services",
+   "location": "Texas, USA",
+   "due": "2026-12-14",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245689232/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "37dd014b2d8a",
+   "added": "2026-12-09",
+   "fit": 18,
+   "why": "Ongoing marketing services are not the studio's website specialty and may require local presence."
+  },
+  {
+   "org": null,
+   "title": "Virginia Seafood Integrated Marketing and Communications Services",
+   "location": "Virginia, USA",
+   "due": "2026-12-18",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444237449461/abstract?purchasingGroupId=182878751&origin=1",
+   "source": "BidNet Direct",
+   "id": "455b62cf81aa",
+   "added": "2026-12-09",
+   "fit": 18,
+   "why": "Integrated marketing and communications is non-website scope outside the studio's strengths."
+  },
+  {
+   "org": null,
+   "title": "Comprehensive Marketing Services & Products",
+   "location": "Texas, USA",
+   "due": "2027-01-07",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444260225041/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "29cf59afc08a",
+   "added": "2026-12-09",
+   "fit": 18,
+   "why": "Comprehensive marketing and products is a non-website scope beyond a two-person studio."
+  },
+  {
+   "org": null,
+   "title": "Communications, Creative and Marketing Services",
+   "location": "Texas, USA",
+   "due": "2027-11-30",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/42999006320/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "359383b50032",
+   "added": "2026-12-09",
+   "fit": 18,
+   "why": "Communications, creative and marketing work is non-website scope and likely too broad for a two-person studio."
+  },
+  {
+   "org": null,
    "title": "Flexible Rental Assistance Pool (Flex Pool) Marketing Services",
    "location": "California, USA",
    "due": "2026-12-14",
@@ -188,6 +404,30 @@
   },
   {
    "org": null,
+   "title": "Marketing and Daily Events Calendar Software",
+   "location": "Virginia, USA",
+   "due": "2026-12-17",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444231075557/abstract?purchasingGroupId=182878751&origin=1",
+   "source": "BidNet Direct",
+   "id": "d36931829f71",
+   "added": "2026-12-09",
+   "fit": 12,
+   "why": "Calendar software and marketing is a product build rather than a small-business website project."
+  },
+  {
+   "org": null,
+   "title": "Outsourced Comprehensive Marketing and Communication Services",
+   "location": "Kansas, USA",
+   "due": "2026-12-24",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444238701659/abstract?purchasingGroupId=388534401&origin=1",
+   "source": "BidNet Direct",
+   "id": "8c2d3cbbc377",
+   "added": "2026-12-09",
+   "fit": 12,
+   "why": "Broad marketing and communications work is outside a web-focused studio's scope."
+  },
+  {
+   "org": null,
    "title": "Strategic Communications and Marketing",
    "location": "California, USA",
    "due": "2026-12-29",
@@ -212,6 +452,90 @@
   },
   {
    "org": null,
+   "title": "Student Recruitment Marketing Strategy Assessment",
+   "location": "Illinois, USA",
+   "due": "2027-01-08",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444199272965/abstract?purchasingGroupId=88021351&origin=1",
+   "source": "BidNet Direct",
+   "id": "c9a76bb82938",
+   "added": "2026-12-09",
+   "fit": 12,
+   "why": "Recruitment marketing strategy assessment is not website development work."
+  },
+  {
+   "org": null,
+   "title": "Marketing Services",
+   "location": "Ohio, USA",
+   "due": "2027-01-20",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444238703136/abstract?purchasingGroupId=12555501&origin=1",
+   "source": "BidNet Direct",
+   "id": "67b6c27e0d63",
+   "added": "2026-12-09",
+   "fit": 12,
+   "why": "General marketing services are outside a website-focused studio's core scope."
+  },
+  {
+   "org": null,
+   "title": "Social Media Influencer Marketing Services",
+   "location": "Texas, USA",
+   "due": "2026-12-09",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444204191648/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "1a8184ad779b",
+   "added": "2026-12-09",
+   "fit": 10,
+   "why": "Influencer marketing is a non-website specialty a small web studio cannot deliver."
+  },
+  {
+   "org": null,
+   "title": "Destination Media and Marketing Strategy",
+   "location": "Georgia, USA",
+   "due": "2026-12-16",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245356085/abstract?purchasingGroupId=58111501&origin=1",
+   "source": "BidNet Direct",
+   "id": "f426404b0e36",
+   "added": "2026-12-09",
+   "fit": 10,
+   "why": "Media and marketing strategy work is outside the studio's website focus."
+  },
+  {
+   "org": null,
+   "title": "Digital Advertising & Marketing Services",
+   "location": "South Carolina, USA",
+   "due": "2026-12-17",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444238961274/abstract?purchasingGroupId=182877551&origin=1",
+   "source": "BidNet Direct",
+   "id": "eccbeb9ad93b",
+   "added": "2026-12-09",
+   "fit": 10,
+   "why": "Digital advertising and marketing services are not website build work."
+  },
+  {
+   "org": null,
+   "title": "Strategic Marketing & Graphic Design Services for the Water Conservation Division",
+   "location": "Montana, USA",
+   "due": "2026-12-21",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444256934263/abstract?purchasingGroupId=845227701&origin=1",
+   "source": "BidNet Direct",
+   "id": "46ad894686d8",
+   "added": "2026-12-09",
+   "fit": 10,
+   "why": "Marketing and graphic design for a state water division is not website work."
+  },
+  {
+   "org": null,
+   "title": "City-Wide Printing, Graphic Design, and Mailing Services",
+   "location": "Arizona, USA",
+   "due": "2027-01-08",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444255597604/abstract?purchasingGroupId=700132901&origin=1",
+   "source": "BidNet Direct",
+   "id": "ef0ca8094a4a",
+   "added": "2026-12-09",
+   "fit": 10,
+   "why": "Printing, graphic design, and mailing services are largely non-website scope."
+  },
+  {
+   "org": null,
    "title": "On-Call Cultural Artists, Event Production & Marketing Services",
    "location": "Connecticut, USA",
    "due": "2026-12-17",
@@ -221,6 +545,54 @@
    "added": "2026-12-09",
    "fit": 8,
    "why": "On-call artists, event production and marketing is outside the studio's website-focused scope."
+  },
+  {
+   "org": null,
+   "title": "France Travel Industry Marketing and Media Relations Representation Services",
+   "location": "Arizona, USA",
+   "due": "2026-12-21",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444257090590/abstract?purchasingGroupId=700132901&origin=1",
+   "source": "BidNet Direct",
+   "id": "b35861f69d79",
+   "added": "2026-12-09",
+   "fit": 8,
+   "why": "Media relations and marketing representation is not website work."
+  },
+  {
+   "org": null,
+   "title": "Social Media Customer Service and After-Hours Coverage",
+   "location": "Texas, USA",
+   "due": "2027-01-08",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444259029706/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "6291f85559a7",
+   "added": "2026-12-09",
+   "fit": 8,
+   "why": "After-hours social media coverage needs staffing and scale a two-person studio lacks."
+  },
+  {
+   "org": null,
+   "title": "Real Estate Residential and Commercial Brokerage and Marketing Services",
+   "location": "Arkansas, USA",
+   "due": "2026-12-14",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245385149/abstract?purchasingGroupId=388529351&origin=1",
+   "source": "BidNet Direct",
+   "id": "3c9b258d433d",
+   "added": "2026-12-09",
+   "fit": 5,
+   "why": "Real estate brokerage and marketing services do not match a web studio."
+  },
+  {
+   "org": null,
+   "title": "Digital Billboard and Marketing Services - Cartersville Athletic Complex",
+   "location": "Georgia, USA",
+   "due": "2027-01-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444257265399/abstract?purchasingGroupId=58111501&origin=1",
+   "source": "BidNet Direct",
+   "id": "936595770053",
+   "added": "2026-12-09",
+   "fit": 5,
+   "why": "Billboard and marketing services are non-website scope."
   },
   {
    "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
@@ -235,6 +607,82 @@
    "added": "2026-12-09",
    "fit": 5,
    "why": "Federal embassy telecom solicitation in Guyana with no website work and no realistic remote path for a small US studio."
+  },
+  {
+   "org": null,
+   "title": "Video Production Services",
+   "location": "Ohio, USA",
+   "due": "2026-12-11",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444251823960/abstract?purchasingGroupId=12555501&origin=1",
+   "source": "BidNet Direct",
+   "id": "349dc8f64e2b",
+   "added": "2026-12-09",
+   "fit": 4,
+   "why": "Video production is outside the studio's website focus."
+  },
+  {
+   "org": null,
+   "title": "Health Department Promotions Campaigns, Graphic Design, PSA/Commercial filming, script development",
+   "location": "Oregon, USA",
+   "due": "2026-12-16",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444210869519/abstract?purchasingGroupId=700131701&origin=1",
+   "source": "BidNet Direct",
+   "id": "ac273c5ed01c",
+   "added": "2026-12-09",
+   "fit": 4,
+   "why": "Campaigns, graphic design, and filming are outside web design scope."
+  },
+  {
+   "org": null,
+   "title": "Family Arena Video Production Control Room",
+   "location": "Missouri, USA",
+   "due": "2027-01-08",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444242804387/abstract?purchasingGroupId=5611001&origin=1",
+   "source": "BidNet Direct",
+   "id": "aba1aeb72ae1",
+   "added": "2026-12-09",
+   "fit": 4,
+   "why": "Video control room production is outside web design and build services."
+  },
+  {
+   "org": "DEPT OF DEFENSE / DEFENSE LOGISTICS AGENCY",
+   "title": "CUTTER/GRINDER MACHINE",
+   "location": "Federal, USA",
+   "due": "2026-12-10",
+   "url": "https://sam.gov/opp/ad4b058ca122417c83de8dfcd609d743/view",
+   "source": "SAM.gov",
+   "scope": "THIS SOLICITATION AND ANY SUBSEQUENT AMENDMENTS WILL BE POSTED TO THE SAM WEBSITE: SAM.GOV ELECTRONIC SUBMISSION OF QUOTES IS AVAILABLE THROUGH THE SAM WEBSITE. To be considered for award, if the contractor (awardee) is required to",
+   "type": "Solicitation",
+   "id": "f98f95fa9b56",
+   "added": "2026-12-09",
+   "fit": 2,
+   "why": "Federal machinery solicitation with SAM.gov registration and no website work."
+  },
+  {
+   "org": null,
+   "title": "Aiken County Detention Center Inmate Communications Services",
+   "location": "South Carolina, USA",
+   "due": "2027-02-02",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444234541403/abstract?purchasingGroupId=182877551&origin=1",
+   "source": "BidNet Direct",
+   "id": "6905f9bfa961",
+   "added": "2026-12-09",
+   "fit": 2,
+   "why": "Specialized inmate communications is out of scope and likely restricted to local vendors."
+  },
+  {
+   "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
+   "title": "Health Insurance Services for Locally Employed Staff",
+   "location": "Federal, USA",
+   "due": "2027-01-28",
+   "url": "https://sam.gov/opp/b55616ad7a6b49c795f239efd7c03ca1/view",
+   "source": "SAM.gov",
+   "scope": "Please note this solicitation is not ready to be issued as of this date. The Embassy of the United States in Bahrain will launch the solicitation on the System for Award Management (SAM.gov) website when it is available. The US Embassy in",
+   "type": "Presolicitation",
+   "id": "c9a3ed077e63",
+   "added": "2026-12-09",
+   "fit": 1,
+   "why": "Overseas embassy health insurance services are outside web studio scope."
   }
  ]
 }
