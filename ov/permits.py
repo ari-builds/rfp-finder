@@ -92,7 +92,7 @@ import requests as rq
 names='\n'.join(f"{i}|{o['source']}|{o['dataset']}" for i,o in enumerate(OUT))
 loc={}
 for chunk in [names.split('\n')[i:i+60] for i in range(0,len(OUT),60)]:
-    r=rq.post('https://integrate.api.nvidia.com/v1/chat/completions',headers={'Authorization':'Bearer '+os.environ['NVIDIA_API_KEY']},json={'model':'minimaxai/minimax-m3.1-flash','messages':[{'role':'user','content':'For each line (index|domain|dataset name) give the city/county and US state or Canadian province code. Return ONLY JSON object {"index":{"place":"...","region":"MA"}}. Use "?" if unknown.\n'+'\n'.join(chunk)}],'temperature':0,'max_tokens':6000},timeout=300)
+    r=rq.post('https://integrate.api.nvidia.com/v1/chat/completions',headers={'Authorization':'Bearer '+os.environ['NVIDIA_API_KEY']},json={'model':'nvidia/nemotron-3.5-super-vl-120b-a12b','messages':[{'role':'user','content':'For each line (index|domain|dataset name) give the city/county and US state or Canadian province code. Return ONLY JSON object {"index":{"place":"...","region":"MA"}}. Use "?" if unknown.\n'+'\n'.join(chunk)}],'temperature':0,'max_tokens':6000,'chat_template_kwargs':{'enable_thinking':False}},timeout=300)
     try:
         c=re.sub(r'(?s)<think>.*?</think>','',r.json()['choices'][0]['message']['content'] or '')
         import json_repair;loc.update(json_repair.loads(re.search(r'(?s)\{.*\}',c).group(0)))
