@@ -1,0 +1,22 @@
+name: Daily RFP refresh
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 5 AM Eastern
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install "scrapling[fetchers]" requests && scrapling install
+      - run: python -u finder.py
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      - run: |
+          git config user.name "jarvis-bot"; git config user.email "netclicksbyari@gmail.com"
+          git add data/; git commit -m "Daily RFP refresh" || echo "no changes"; git push
