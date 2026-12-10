@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T01:54Z",
- "count": 56,
+ "updated": "2026-12-10T19:11Z",
+ "count": 58,
  "rfps": [
   {
    "org": null,
@@ -100,6 +100,18 @@
   },
   {
    "org": null,
+   "title": "Twogether in Texas Website Maintenance and Support",
+   "location": "Texas, USA",
+   "due": "2026-12-22",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444261527648/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "9a08a92c9c67",
+   "added": "2026-12-10",
+   "fit": 58,
+   "why": "Nonprofit website maintenance suits a small studio, though the Texas location and unknown budget limit the fit."
+  },
+  {
+   "org": null,
    "title": "WEBSITE SERVICES FOR THE DEL RIO ECONOMIC DEVELOPMENT CORPORATION",
    "location": "Texas, USA",
    "due": "2027-01-07",
@@ -169,6 +181,18 @@
    "added": "2026-12-09",
    "fit": 42,
    "why": "Website and platform work for an athletic organization is plausible, but the platform scope and unknown budget add risk."
+  },
+  {
+   "org": null,
+   "title": "Redesign and Implementation of the Delaware County Economic Development Website",
+   "location": "Ohio, USA",
+   "due": "2027-01-08",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444262557019/abstract?purchasingGroupId=12555501&origin=1",
+   "source": "BidNet Direct",
+   "id": "9f4b3ddf19f5",
+   "added": "2026-12-10",
+   "fit": 42,
+   "why": "Website redesign fits, but an Ohio county government project likely brings procurement hurdles and no budget is stated."
   },
   {
    "org": null,
