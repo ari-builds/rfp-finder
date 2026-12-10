@@ -1,6 +1,15 @@
 {
  "Clarita's Filipino Cusine": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Clarita's Filipino Cusine\" Bay Area",
+  "urls": [
+   "https://www.yelp.com/biz/claritas-filipino-cuisine-sunnyvale",
+   "https://www.yelp.com/biz/claritas-filipino-cuisine-sunnyvale?start=10",
+   "https://www.restaurantji.com/ca/sunnyvale/claritas-filipino-cuisine-/",
+   "https://claritas-filipino-cuisine.placejoys.com/",
+   "https://timesbayarea.com/food/restaurant/clarita-s-filipino-cusine-sunnyvale",
+   "https://sagemenu.com/newark/claritas-filipino-cuisine-sunnyvale/"
+  ],
+  "answer": "OPEN: Yes \u2014 hours listed Mon\u2013Fri 11:00 AM\u20137:00 PM, Sat 10:30 AM\u20133:00 PM, Sun Closed https://www.yelp.com/biz/claritas-filipino-cuisine-sunnyvale\nFILIPINO: Yes \u2014 Filipino cuisine/restaurant https://www.yelp.com/biz/claritas-filipino-cuisine-sunnyvale\nWEBSITE: NONE \u2014 no own website URL found in sources\nCONTACT: (408) 735-1721, 905 E Duane Ave, Sunnyvale, CA 94085 https://www.yelp.com/biz/claritas-filipino-cuisine-sunnyvale",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -14,14 +23,16 @@
   }
  },
  "Fil-Am Cuisine 2": {
-  "query": "Fil-Am Cuisine 2  Bay Area Filipino",
+  "query": "\"Fil-Am Cuisine 2\" South San Francisco",
   "urls": [
+   "https://www.restaurantji.com/ca/south-san-francisco/fil-am-cuisine-2-/",
+   "https://www.yellowpages.com/south-san-francisco-ca/mip/fil-am-cuisine-2-483302635",
+   "https://www.chamberofcommerce.com/business-directory/california/south-san-francisco/filipino-restaurant/2004806362-fil-am-cuisine-2",
+   "https://www.facebook.com/FilAmCuisine2/",
    "https://www.filamcuisine.com/",
-   "https://www.filamcuisine.com/menu",
-   "https://www.allbiz.com/business/fil-am-cuisine_2C-650-871-5010",
-   "https://www.chamberofcommerce.com/business-directory/california/south-san-francisco/filipino-restaurant/2004806362-fil-am-cuisine-2"
+   "https://www.allbiz.com/business/fil-am-cuisine_2C"
   ],
-  "answer": "",
+  "answer": "OPEN: CLOSED (marked closed since 2025-07-17; reviews say out of business) https://www.allbiz.com/business/fil-am-cuisine_2C https://www.restaurantji.com/ca/south-san-francisco/fil-am-cuisine-2-/\nFILIPINO: Yes \u2014 Filipino Restaurant / Filipino-American food https://www.allbiz.com/business/fil-am-cuisine_2C https://www.restaurantji.com/ca/south-san-francisco/fil-am-cuisine-2-/\nWEBSITE: filamcuisine2.business.site https://www.allbiz.com/business/fil-am-cuisine_2C\nCONTACT: (650) 871-5010, 321 Grand Ave, South San Francisco, CA 94080 https://www.allbiz.com/business/fil-am-cuisine_2C",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -35,14 +46,16 @@
   }
  },
  "Fili-taste": {
-  "query": "Fili-taste  Bay Area Filipino",
+  "query": "\"Fili-taste\" Bay Area",
   "urls": [
    "https://www.pinoyfoodfinder.com/listing/fili-taste-grill-restaurant-san-francisco-california",
    "https://www.facebook.com/p/Fili-Taste-Grill-Restaurant-61560548511905/",
-   "https://restaurantguru.com/Fili-Taste-Grill-and-Restaurant-San-Francisco",
-   "https://www.yelp.com/biz/fili-taste-grill-and-restaurant-san-francisco?start=20&msockid=3d46c906d0826bc835b6d12cd1c76a90"
+   "https://www.yelp.com/biz/fili-taste-grill-and-restaurant-san-francisco?start=20",
+   "https://www.atly.com/location/Fili-Taste-Grill-Restaurant",
+   "https://filipinorestaurants.net/filipino-restaurants/san-francisco/california/united-states/fili-taste-grill-restaurant/",
+   "https://www.yelp.com/biz/fili-taste-grill-and-restaurant-san-francisco?start=30"
   ],
-  "answer": "",
+  "answer": "OPEN: CLOSED (Yelp title states \u201cCLOSED\u201d; PinoyFoodFinder hours show \u201cClosed\u201d)\nFILIPINO: YES \u2014 Filipino cuisine/restaurant (PinoyFoodFinder, Yelp, Atly, Filipino Restaurants Network)\nWEBSITE: NONE \u2014 no own website URL found in sources\nCONTACT: +1 415-859-9393, 4441 Mission St, San Francisco, CA 94112 (PinoyFoodFinder; Yelp; Filipino Restaurants Network)",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -56,7 +69,16 @@
   }
  },
  "Gabrielle's Food To Go": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Gabrielle's Food To Go\" San Jose",
+  "urls": [
+   "https://en.m.wikipedia.org/wiki/Gabrielle_(singer)",
+   "https://www.youtube.com/channel/UCso844ng6sR2QUnWgorReTw",
+   "https://m.imdb.com/name/nm1171216/",
+   "https://www.youtube.com/playlist?list=PL-09eFjrTd06GE54VtkBQ9Yh8pCngmceJ",
+   "https://en.m.wikipedia.org/wiki/Gabrielle",
+   "https://www.smoothradio.com/news/music/gabrielle-eye-patch-singer-age-songs/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -91,14 +113,16 @@
   }
  },
  "International Hotel Manilatown Center": {
-  "query": "International Hotel Manilatown Center  Bay Area Filipino",
+  "query": "\"International Hotel Manilatown Center\" San Francisco",
   "urls": [
-   "https://en.wikipedia.org/wiki/International_Hotel_(San_Francisco)",
-   "https://www.ihotel-sf.org/",
-   "https://www.manilatown.org/international-hotel-manilatown-center",
-   "https://www.ihotel-sf.org/history/"
+   "https://www.international.com/",
+   "https://www.international.com/products/trucks",
+   "https://www.merriam-webster.com/dictionary/international",
+   "https://dictionary.cambridge.org/dictionary/english/international",
+   "https://en.wikipedia.org/wiki/International",
+   "https://careers.international.com/"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -112,7 +136,16 @@
   }
  },
  "Irma's Pampagna Restaurant": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Irma's Pampagna Restaurant\" Bay Area",
+  "urls": [
+   "https://www.nerdwallet.com/insurance/medicare/learn/what-is-the-medicare-irmaa?msockid=1daa6ae82656625e1ed472c227766364",
+   "https://irma.nps.gov/Portal/",
+   "https://65medicare.org/what-is-irmaa/",
+   "https://www.irmaofficial.com/",
+   "https://www.irmarisk.org/",
+   "https://responsiblemining.net/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -126,14 +159,16 @@
   }
  },
  "Jojoli Bakeshop & Restaurant": {
-  "query": "Jojoli Bakeshop & Restaurant Alvarado Boulevard Union City Bay Area Filipino",
+  "query": "\"Jojoli Bakeshop & Restaurant\" Union City",
   "urls": [
+   "https://www.restaurantji.com/ca/union-city/jojoli-bakeshop-and-restaurant-/",
+   "https://www.chamberofcommerce.com/business-directory/california/union-city/restaurant/2000307028-jojoli-bakeshop-restaurant",
    "https://jojoli-bakeshop-restaurant.hey-restaurants.com/",
-   "https://www.facebook.com/jojolirestaurant/",
+   "https://www.yellowpages.com/union-city-ca/mip/jojoli-bakeshop-restaurant-22310422",
    "https://jojolibakeshoprestaurant.blogspot.com/",
-   "https://www.superpages.com/union-city-ca/bpp/jojoli-bakeshop-restaurant-22310422"
+   "https://www.yelp.com/search?find_desc=Jojoli+Bakeshop&find_loc=Union+City%2C+CA+94587"
   ],
-  "answer": "",
+  "answer": "OPEN: Yes, open Wed\u2013Sat 9:00 am\u20137:00 pm, Sun 9:00 am\u20135:00 pm, closed Mon\u2013Tue (Yellowpages)\nFILIPINO: Yes, family-run Filipino bakeshop and restaurant (Restaurantji; Blogger)\nWEBSITE: https://www.jojolirestaurant.com/ (Blogger)\nCONTACT: (510) 489-8366, 31866 Alvarado Blvd, Union City, CA 94587 (Yellowpages; Blogger)",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -147,7 +182,16 @@
   }
  },
  "Kain Na": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Kain Na\" Bay Area",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Kain_(Legacy_of_Kain)",
+   "https://legacyofkain.fandom.com/wiki/Kain",
+   "https://www.merriam-webster.com/dictionary/kain",
+   "https://characters.fandom.com/wiki/Kain",
+   "https://www.youtube.com/@kainmusique",
+   "https://villains.fandom.com/wiki/Kain_(Legacy_of_Kain)"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -182,7 +226,16 @@
   }
  },
  "Lavanderia Arturo": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Lavanderia Arturo\" San Jose",
+  "urls": [
+   "https://casalavanderia.com/",
+   "https://dictionary.cambridge.org/dictionary/spanish-english/lavanderia",
+   "https://laundromat.com.br/",
+   "https://www.laundryconcepts.com/other_locations/su-primera-lavanderia-2",
+   "https://classiclavanderia.com/",
+   "https://laundromat-map.com/en/laundromat-san-jose-lavanderia-arturo"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: No\nWEBSITE: https://casalavanderia.com/\nCONTACT: 15033 Roscoe Blvd, Panorama City; phone not listed",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -196,7 +249,16 @@
   }
  },
  "Lechon Manila": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Lechon Manila\" Union City",
+  "urls": [
+   "https://www.gamintraveler.com/2025/10/23/how-to-make-lechon-roast-pig/",
+   "https://www.seriouseats.com/lechon-liempo-filipino-roast-pork",
+   "https://www.tasteatlas.com/lechon",
+   "https://travelfoodatlas.com/traditional-lechon-pork-recipe",
+   "https://ninongslechon.com/",
+   "https://asassyspoon.com/cuban-roast-pork-lechon-asado/"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: Yes\nWEBSITE: https://ninongslechon.com/\nCONTACT: 732-532-5080; address not provided in source",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -210,14 +272,16 @@
   }
  },
  "Lutong Bahay Restaurant": {
-  "query": "Lutong Bahay Restaurant Railroad Avenue Pittsburg Bay Area Filipino",
+  "query": "\"Lutong Bahay Restaurant\" Pittsburg",
   "urls": [
-   "https://lutongbahaypittsburg.net/",
-   "https://www.restaurantji.com/ca/pittsburg/lutong-bahay-restaurant-/",
-   "https://www.yelp.com/biz/lutong-bahay-pittsburg-3?msockid=2edac77e450761fd2e78df54446060b9",
-   "https://restaurantguru.com/Lutong-Bahay-Pittsburg"
+   "https://en.wikipedia.org/wiki/Lutong",
+   "http://www.china-lutong.com/",
+   "https://www.lylutong.com.cn/all-product/tractor/",
+   "https://droolrecipes.com/lutong-pinoy-recipe-list/",
+   "https://senshilabs.itch.io/lutongbahay",
+   "https://www.lylutong.com.cn/"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -231,7 +295,16 @@
   }
  },
  "Macs By Icky": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Macs By Icky\" Union City",
+  "urls": [
+   "https://macsbeerandwine.com/",
+   "https://macsmobileairclimate.org/",
+   "https://marymacs.com/",
+   "https://www.macschophouse.com/",
+   "https://marymacs.com/menu/",
+   "https://www.opentable.com/r/macs-chophouse-marietta"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: No\nWEBSITE: https://www.macschophouse.com/\nCONTACT: 770-238-1202, 19 N. Park Square Marietta, GA 30060",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -245,7 +318,16 @@
   }
  },
  "Manila Dental Center": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Manila Dental Center\" San Jose",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Manila",
+   "https://www.britannica.com/place/Manila",
+   "https://www.philippinestourism.org/manila-travel-guide/",
+   "https://www.tripadvisor.com/Tourism-g298573-Manila_Metro_Manila_Luzon-Vacations.html",
+   "https://en.wikipedia.org/wiki/Metro_Manila",
+   "https://www.britannica.com/place/Manila/History"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -259,7 +341,16 @@
   }
  },
  "New Luk Yuen Restaurant": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"New Luk Yuen Restaurant\" Union City",
+  "urls": [
+   "https://news.google.com/",
+   "https://www.cnn.com/",
+   "https://www.foxnews.com/?msockid=0b08b57b4b4f683e1a56ad514a43697c",
+   "https://www.nytimes.com/",
+   "https://apnews.com/",
+   "https://www.newschannel5.com/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -273,7 +364,16 @@
   }
  },
  "Patio Filipino": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Patio Filipino\" Bay Area",
+  "urls": [
+   "https://www.bhg.com/home-improvement/patio/designs/patio-ideas/",
+   "https://en.m.wikipedia.org/wiki/Patio",
+   "https://www.houzz.com/photos/patio-ideas-and-designs-phbr0-bp~t_725?msockid=31921d8c51ff6edf0cc805a650b76ff3",
+   "https://www.houzz.com/photos/backyard-patio-ideas-phbr1-bp~t_725~a_38-251?msockid=31921d8c51ff6edf0cc805a650b76ff3",
+   "https://www.homedepot.com/c/ai/backyard-patio-ideas/9ba683603be9fa5395fab90efd36a74",
+   "https://www.hgtv.com/decorating/outdoor-spaces/9-patio-design-ideas-pictures"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -287,7 +387,16 @@
   }
  },
  "Pinoy Lechon BBQ and Grill": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Pinoy Lechon BBQ and Grill\" San Jose",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Pinoy",
+   "https://pinay.pinoy.com/",
+   "https://www.reddit.com/r/Tagalog/comments/kx0hb1/im_being_told_pinoy_is_a_rascistderogatory_term/",
+   "https://pinoyjuander.org/culture/pinoy-culture/",
+   "https://www.tagaloglang.com/pinoy/",
+   "https://thepinoyofw.com/what-does-pinoy-mean/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -301,14 +410,16 @@
   }
  },
  "Salon de Manila USA": {
-  "query": "Salon de Manila USA Corning Avenue Milpitas Bay Area Filipino",
+  "query": "\"Salon de Manila USA\" Milpitas",
   "urls": [
-   "https://www.yelp.ca/biz/salon-de-manila-usa-milpitas",
-   "https://www.chamberofcommerce.com/business-directory/california/milpitas/beauty-salon/3990372-salon-de-manila-usa",
-   "https://www.allbiz.com/business/salon-de-manila-usa-408-941-9765",
-   "https://www.facebook.com/p/Salon-de-Manila-USA-100069143059252/"
+   "https://www.salon.com/",
+   "https://www.yelp.com/search?cflt=hair&find_loc=Radcliff%2C+KY+40160&msockid=24cd87b77ed3619912bb9f9d7f2460f8",
+   "https://www.yellowpages.com/radcliff-ky/beauty-salons",
+   "https://www.yelp.com/search?cflt=othersalons&find_loc=Radcliff%2C+KY+40160&msockid=24cd87b77ed3619912bb9f9d7f2460f8",
+   "https://booksy.com/en-us/s/hair-salon/20996_radcliff",
+   "https://salons.greatclips.com/us/ky/radcliff/2031-walmart-way"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -343,14 +454,16 @@
   }
  },
  "Tapsilog Cantina": {
-  "query": "Tapsilog Cantina Homestead Road Santa Clara Bay Area Filipino",
+  "query": "\"Tapsilog Cantina\" Santa Clara",
   "urls": [
-   "https://www.yelp.com/biz/tapsilog-cantina-santa-clara-3?msockid=3ba103644e816efc2ae91b4e4fed6f79",
+   "https://www.yelp.com/biz/tapsilog-cantina-santa-clara-3?msockid=319dc007a8fd62d70e4fd82da969638b",
+   "https://restaurantguru.com/Tapsilog-Cantina-Santa-Clara",
    "https://www.opentable.com/r/tapsilog-cantina-santa-clara",
-   "https://www.yelp.com/biz/tapsilog-cantina-santa-clara-3?start=70&msockid=3ba103644e816efc2ae91b4e4fed6f79",
-   "https://www.mapquest.com/us/california/tapsilog-cantina-427025688"
+   "https://tapsilog-cantina.wheree.com/menu",
+   "https://www.discoversantaclara.org/place/tapsilog-cantina/",
+   "https://www.restaurantji.com/ca/santa-clara/tapsilog-cantina-/"
   ],
-  "answer": "",
+  "answer": "OPEN: Yes\nFILIPINO: Yes\nWEBSITE: https://tapsilogbistro.com\nCONTACT: +1 408-326-2284, 1998 Homestead Rd #121, Santa Clara, California, USA\nSources: https://restaurantguru.com/Tapsilog-Cantina-Santa-Clara, https://www.restaurantji.com/ca/santa-clara/tapsilog-cantina-/",
   "row": {
    "pick": "",
    "region": "Bay Area",
@@ -469,7 +582,16 @@
   }
  },
  "Nanay Gloria Filipino Fast Food": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Nanay Gloria Filipino Fast Food\" Las Vegas -8833",
+  "urls": [
+   "https://www.tagaloglang.com/nanay/",
+   "https://en.m.wiktionary.org/wiki/nanay",
+   "https://genius.com/Bunii-nanay-lyrics",
+   "https://nanayaz.com/",
+   "https://m.youtube.com/watch?v=I6WK3JJpFsA",
+   "https://m.youtube.com/watch?v=ORBy7Z0n4tM"
+  ],
+  "answer": "OPEN: Yes (Tuesday\u2013Saturday 10:30am\u20135pm, Sunday 10:30am\u20132:30pm, Monday closed)\nFILIPINO: Yes \u2014 Authentic Filipino Homestyle Cuisine\nWEBSITE: https://nanayaz.com/\nCONTACT: 480-821-7906, 2390 N Alma School Rd Suite 103, Chandler, AZ 85224",
   "row": {
    "pick": "",
    "region": "Las Vegas",
@@ -504,7 +626,16 @@
   }
  },
  "Cavitena": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Cavitena\" Los Angeles",
+  "urls": [
+   "https://www.cavitenafilipinorestaurant.com/",
+   "https://cavitena-bistro-filipino-restaurant.wheree.com/",
+   "https://www.yelp.com/search?find_desc=cavitena&find_loc=Los+Angeles%2C+CA",
+   "https://www.cavitenafilipinorestaurant.com/jpo23d7s/cavitena-filipino-restaurant-lomita-90717/order-online",
+   "https://www.yelp.com/search?find_desc=cavitena&find_loc=Los+Angeles%2C+CA+90732",
+   "https://www.facebook.com/asmlegaspi/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: https://www.cavitenafilipinorestaurant.com/\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -518,7 +649,16 @@
   }
  },
  "D'New Aristocrat": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"D'New Aristocrat\" Panorama City",
+  "urls": [
+   "https://www.yelp.com/biz/d-new-aristocrat-panorama-city-2",
+   "https://www.yellowpages.com/panorama-city-ca/mip/d-new-aristocrat-458118070",
+   "https://www.restaurantji.com/ca/panorama-city/d-new-aristocrat-filipino-restaurant-/",
+   "https://www.zmenu.com/d-new-aristocrat-panorama-city-2-online-menu/",
+   "https://dnewaristocrat.twupro.com/",
+   "https://www.facebook.com/p/D-New-Aristocrat-100064022678597/"
+  ],
+  "answer": "OPEN: Yes \u2014 Yelp lists current hours and Yellowpages shows \u201copen now\u201d today. SOURCE: https://www.yelp.com/biz/d-new-aristocrat-panorama-city-2 ; https://www.yellowpages.com/panorama-city-ca/mip/d-new-aristocrat-458118070\nFILIPINO: Yes \u2014 Filipino cuisine/restaurant. SOURCE: https://www.yelp.com/biz/d-new-aristocrat-panorama-city-2 ; https://www.yellowpages.com/panorama-city-ca/mip/d-new-aristocrat-458118070\nWEBSITE: No own website; only a Facebook page listed. SOURCE: https://www.yellowpages.com/panorama-city-ca/mip/d-new-aristocrat-458118070\nCONTACT: (818) 672-8008, 13752 Roscoe Blvd, Panorama City, CA 91402. SOURCE: https://www.yelp.com/biz/d-new-aristocrat-panorama-city-2 ; https://www.yellowpages.com/panorama-city-ca/mip/d-new-aristocrat-458118070",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -532,7 +672,16 @@
   }
  },
  "Filipino Baptist Fellowship of Long Beach": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Filipino Baptist Fellowship of Long Beach\" Long Beach",
+  "urls": [
+   "https://www.allbiz.com/business/filipino-baptist-fellowship-of-long-310-212-5175",
+   "https://foodaidmap.com/listing/filipino-baptist-fellowship-of-long-beach-long-beach-ca",
+   "https://www.cybo.com/US-biz/filipino-baptist-fellowship-of-long",
+   "https://cebugle.com/filipino-baptist-fellowship-of-long-beach-ca",
+   "https://rentberry.com/condos/119563209-two-br-filipino-baptist-fellowship-of-long-beach-2155-atlantic-avenue-long-beach-ca-90806-usa",
+   "https://www.apartmentlist.com/medical/ca/long-beach/filipino-baptist-fellowship-of-long-beach/page-3"
+  ],
+  "answer": "OPEN: Yes (hours Sa 10:00-13:00) https://foodaidmap.com/listing/filipino-baptist-fellowship-of-long-beach-long-beach-ca\nFILIPINO: Yes https://www.allbiz.com/business/filipino-baptist-fellowship-of-long-310-212-5175\nWEBSITE: NONE\nCONTACT: (310) 212-5175, 2155 Atlantic Ave, Long Beach, CA 90806 https://foodaidmap.com/listing/filipino-baptist-fellowship-of-long-beach-long-beach-ca",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -546,7 +695,16 @@
   }
  },
  "Goto King n' Toppings": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Goto King n' Toppings\" Panorama City",
+  "urls": [
+   "https://app.goto.com/",
+   "https://www.goto.com/",
+   "https://www.goto.com/download",
+   "https://app.nightly.goto.com/",
+   "https://admin.goto.com/",
+   "https://app.staging.gtc.goto.com/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -560,14 +718,16 @@
   }
  },
  "Johnny's Filipino Restaurant": {
-  "query": "Johnny's Filipino Restaurant Rosecrans Avenue Bellflower Los Angeles Filipino",
+  "query": "\"Johnny's Filipino Restaurant\" Bellflower",
   "urls": [
-   "https://www.restaurantji.com/ca/bellflower/johnnys-filipino-restaurant-/",
-   "https://www.yelp.com/biz/johnnys-kambingan-filipino-restaurant-bellflower?msockid=30771633917d65da15c90e19904d644e",
-   "https://www.yellowpages.com/bellflower-ca/mip/johnnys-filipino-restaurant-453571456",
-   "https://johnnyspilipinorestaurant.gotoeat.net/"
+   "https://www.youtube.com/channel/UC8Z766VdGCg9sSySmeL-APQ",
+   "https://www.youtube.com/watch?v=Lt072Mzxy8M",
+   "https://en.wikipedia.org/wiki/Johnny",
+   "https://en.wikipedia.org/wiki/Johnny_Depp",
+   "https://www.johnnywas.com/",
+   "https://johnnytest.fandom.com/wiki/Johnny_Test_(Character)"
   ],
-  "answer": "",
+  "answer": "OPEN: YES\nFILIPINO: NO\nWEBSITE: https://www.johnnywas.com/\nCONTACT: Phone and address not provided in source; website https://www.johnnywas.com/",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -581,7 +741,16 @@
   }
  },
  "Mabuhay Kitchenette": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Mabuhay Kitchenette\" Los Angeles",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Mabuhay",
+   "https://www.philippineairlines.com/ph/en/about-us.html",
+   "https://www.tagaloglang.com/mabuhay/",
+   "https://mabuhayinc-md.org/",
+   "https://www.discoverthephilippines.com/meaning-of-mabuhay/",
+   "https://www.yelp.com/biz/mabuhay-filipino-and-soul-kitchen-hampton?msockid=3080419064b6617d13d259ba65f06005"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: YES\nWEBSITE: https://mabuhayinc-md.org/\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -595,14 +764,16 @@
   }
  },
  "Noypiz Bar and Grill": {
-  "query": "Noypiz Bar and Grill South Alameda Street Los Angeles Los Angeles Filipino",
+  "query": "\"Noypiz Bar and Grill\" Los Angeles",
   "urls": [
+   "https://noypitzholding.com/",
    "https://www.restaurantji.com/ca/los-angeles/the-noypitz-bar-and-grill-/",
+   "https://restaurantguru.com/The-Noypitz-Bar-and-Grill-Los-Angeles",
+   "https://noypitzholding.com/menu/",
    "https://downtownla.com/go/noypitz-bar-grill",
-   "https://www.mapquest.com/us/california/the-noypitz-bar-and-grill-424092720",
-   "https://www.facebook.com/noypitzdtla/"
+   "https://usarestaurants.info/explore/united-states/california/los-angeles-county/los-angeles/the-noypitz-bar-grill-213-988-7326.htm"
   ],
-  "answer": "",
+  "answer": "OPEN: Temporarily closed (Restaurantji and Restaurant Guru list it as temporarily closed; downtownla.com lists hours but no closure status)\nFILIPINO: Yes \u2014 Filipino cuisine and Filipino-focused restaurant (noypitzholding.com, restaurantji.com, restaurantguru.com, downtownla.com)\nWEBSITE: https://thenoypitzbar.com (listed on restaurantguru.com); https://noypitzholding.com (holding company site)\nCONTACT: (213) 265-7465 (restaurantji.com, restaurantguru.com) or (213) 988-7326 (downtownla.com); 333 S Alameda St Suite 115, Los Angeles, CA 90013 (restaurantji.com, restaurantguru.com, downtownla.com)",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -616,7 +787,16 @@
   }
  },
  "Pinoy Pinay Filipino Restaurant": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Pinoy Pinay Filipino Restaurant\" West Covina",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Pinoy",
+   "https://pinay.pinoy.com/",
+   "https://www.reddit.com/r/Tagalog/comments/kx0hb1/im_being_told_pinoy_is_a_rascistderogatory_term/",
+   "https://pinoyjuander.org/culture/pinoy-culture/",
+   "https://www.tagaloglang.com/pinoy/",
+   "https://thepinoyofw.com/what-does-pinoy-mean/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -630,7 +810,16 @@
   }
  },
  "The Noypitz": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"The Noypitz\" West Covina",
+  "urls": [
+   "https://noypitzholding.com/",
+   "https://www.restaurantji.com/ca/west-covina/the-noypitz-bar-and-grill-/",
+   "https://restaurantguru.com/The-Noypitz-Bar-and-Grill-West-Covina",
+   "https://noypitzholding.com/contact-us/",
+   "https://www.allmenus.com/ca/west-covina/590351-the-noypitz-bar-and-grill/menu/",
+   "https://p2bars.com/bars-near-me/the-noypitz-bar-and-grill/"
+  ],
+  "answer": "OPEN: Yes (West Covina hours listed; current status varies by day) [https://restaurantguru.com/The-Noypitz-Bar-and-Grill-West-Covina]\nFILIPINO: Yes \u2014 authentic Filipino restaurant/cuisine [https://noypitzholding.com/]\nWEBSITE: https://thenoypitz.com [https://restaurantguru.com/The-Noypitz-Bar-and-Grill-West-Covina]\nCONTACT: (626) 699-1999, 1230 Lakes Dr Ste 102, West Covina, CA 91790 [https://restaurantguru.com/The-Noypitz-Bar-and-Grill-West-Covina]",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -644,14 +833,16 @@
   }
  },
  "The Original Barrio Fiesta of Manila": {
-  "query": "The Original Barrio Fiesta of Manila Nordhoff Street North Hills Los Angeles Filipino",
+  "query": "\"The Original Barrio Fiesta of Manila\" North Hills",
   "urls": [
-   "https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles?msockid=1ec9820a970c6ce432a59a20967c6d56",
    "https://www.restaurantji.com/ca/north-hills/the-original-barrio-fiesta-of-manila-/",
-   "https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles?start=30&msockid=1ec9820a970c6ce432a59a20967c6d56",
-   "https://restaurantguru.com/Barrio-Fiesta-Los-Angeles-2"
+   "https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles",
+   "https://www.allbiz.com/business/the-original-barrio-fiesta-of-manila-818-920-3900",
+   "https://filipinorestaurants.net/filipino-restaurants/north-hills/california/united-states/the-original-barrio-fiesta-of-manila/",
+   "https://www.checkle.com/biz/the-original-barrio-fiesta-of-manila-north-hills/menu",
+   "https://www.checkle.com/biz/the-original-barrio-fiesta-of-manila-north-hills"
   ],
-  "answer": "",
+  "answer": "OPEN: Yes, open daily 11:00 AM \u2013 7:30 PM per Restaurantji, Yelp, and Filipino Restaurants Net (Allbiz lists later hours but confirms open status). SOURCE: https://www.restaurantji.com/ca/north-hills/the-original-barrio-fiesta-of-manila/ ; https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles ; https://filipinorestaurants.net/filipino-restaurants/north-hills/california/united-states/the-original-barrio-fiesta-of-manila/\nFILIPINO: Yes \u2014 Filipino cuisine and Filipino restaurant. SOURCE: https://www.restaurantji.com/ca/north-hills/the-original-barrio-fiesta-of-manila/ ; https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles ; https://filipinorestaurants.net/filipino-restaurants/north-hills/california/united-states/the-original-barrio-fiesta-of-manila/\nWEBSITE: No own website found; Yelp shows a truncated business website link (theoriginalbarriofiestaofmanil\u2026) and Allbiz lists only third-party directory URLs (Urbanspoon, BuzzFile, MapQuest, YellowPages, YellowBook, Yahoo Local). SOURCE: https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles ; https://www.allbiz.com/business/the-original-barrio-fiesta-of-manila-818-920-3900\nCONTACT: (818) 920-3900; 16150 Nordhoff Street, North Hills, CA 91343 (Yelp lists city as Los Angeles). SOURCE: https://www.restaurantji.com/ca/north-hills/the-original-barrio-fiesta-of-manila/ ; https://www.yelp.com/biz/the-original-barrio-fiesta-of-manila-los-angeles ; https://www.allbiz.com/business/the-original-barrio-fiesta-of-manila-818-920-3900",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -665,7 +856,16 @@
   }
  },
  "Tony's Barbecue & Bibingkinitan": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Tony's Barbecue & Bibingkinitan\" Panorama City",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Tony_(2026_film)",
+   "https://www.imdb.com/title/tt33095251",
+   "https://www.usatoday.com/story/entertainment/movies/2026/08/21/tony-movie-fact-check-true-story-anthony-bourdain/91216527007/",
+   "https://people.com/tony-fact-v-fiction-anthony-bourdain-12036490",
+   "https://www.rottentomatoes.com/m/tony_2026",
+   "https://www.merriam-webster.com/dictionary/tony"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -679,14 +879,16 @@
   }
  },
  "United Bread & Pastry": {
-  "query": "United Bread & Pastry Griffith Park Boulevard Los Angeles Los Angeles Filipino",
+  "query": "\"United Bread & Pastry\" Los Angeles",
   "urls": [
-   "https://www.yelp.com/biz/united-bread-and-pastry-los-angeles?msockid=01fd682cd9926d5a39d67006d8d76cea",
-   "https://www.restaurantji.com/ca/los-angeles/united-bread-and-pastry-/",
-   "https://www.allbiz.com/business/united-bread-pastry-323-661-0037",
-   "https://www.chamberofcommerce.com/business-directory/california/los-angeles/bakery/2000664701-united-bread-pastry"
+   "https://www.united.com/ual/en/us/",
+   "https://www.united.com/en/us/book-flight/",
+   "https://signon.ual.com/",
+   "https://newsroom.united.com/",
+   "https://jetstream.united.com/",
+   "https://jetstream.united.com/u4b/s/"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "Los Angeles",
@@ -700,7 +902,16 @@
   }
  },
  "El Mango Manila": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"El Mango Manila\" San Ysidro",
+  "urls": [
+   "https://www.yelp.com/biz/el-mango-manila-san-ysidro-2",
+   "https://www.yelp.com/menu/el-mango-manila-san-ysidro-2",
+   "https://www.facebook.com/elmangomanilaeloriginaldesanysidro/",
+   "https://www.zmenu.com/el-mango-manila-san-ysidro-2-online-menu/",
+   "https://www.restaurantji.com/ca/san-diego/el-mango-manila-/",
+   "https://fusionserve.app/menu/el-mango-manila"
+  ],
+  "answer": "OPEN: Yes \u2014 hours listed Mon\u2013Sat 8:00 AM\u20138:00 PM, Sun 10:00 AM\u20136:00 PM (https://www.yelp.com/biz/el-mango-manila-san-ysidro-2)\nFILIPINO: No \u2014 described as Mexican/Juice Bars & Smoothies/Fruter\u00eda; no Filipino ownership or cuisine indicated (https://www.yelp.com/biz/el-mango-manila-san-ysidro-2; https://www.restaurantji.com/ca/san-diego/el-mango-manila-/)\nWEBSITE: NONE \u2014 no own website found; only third-party menu/listing pages (https://fusionserve.app/menu/el-mango-manila)\nCONTACT: (619) 428-4330, 2036 Dairy Mart Rd Ste 124, San Ysidro, CA 92173 (https://www.yelp.com/biz/el-mango-manila-san-ysidro-2)",
   "row": {
    "pick": "",
    "region": "San Diego",
@@ -714,7 +925,16 @@
   }
  },
  "Lumpia House": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Lumpia House\" Poway",
+  "urls": [
+   "https://www.allrecipes.com/recipe/35151/traditional-filipino-lumpia/",
+   "https://panlasangpinoy.com/filipino-lumpia-recipe/",
+   "https://en.wikipedia.org/wiki/Lumpia",
+   "https://www.allrecipes.com/recipe/32010/filipino-lumpia/",
+   "https://rasamalaysia.com/lumpia-filipino-spring-rolls-recipe/",
+   "https://www.billyparisi.com/lumpia/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "San Diego",
@@ -728,14 +948,16 @@
   }
  },
  "Manila Fastfood and Desserts": {
-  "query": "Manila Fastfood and Desserts Mira Mesa Boulevard San Diego San Diego Filipino",
+  "query": "\"Manila Fastfood and Desserts\" San Diego",
   "urls": [
-   "https://www.yelp.com/biz/manila-fast-food-and-desserts-san-diego?msockid=26d242903bd464be3c345aba3a1265bb",
-   "https://www.allmenus.com/ca/san-diego/721123-manila-fast-food-desserts/menu/",
-   "https://www.restaurantji.com/ca/san-diego/manila-fast-food-restaurant-/",
-   "https://www.yelp.com/biz/manila-fast-food-and-desserts-san-diego?start=200&msockid=26d242903bd464be3c345aba3a1265bb"
+   "https://en.wikipedia.org/wiki/Manila",
+   "https://www.britannica.com/place/Manila",
+   "https://www.philippinestourism.org/manila-travel-guide/",
+   "https://www.tripadvisor.com/Tourism-g298573-Manila_Metro_Manila_Luzon-Vacations.html",
+   "https://en.wikipedia.org/wiki/Metro_Manila",
+   "https://www.britannica.com/place/Manila/History"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "San Diego",
@@ -749,14 +971,16 @@
   }
  },
  "Manila Seafood Oriental Market": {
-  "query": "Manila Seafood Oriental Market  San Diego Filipino",
+  "query": "\"Manila Seafood Oriental Market\" San Diego",
   "urls": [
-   "https://manila-seafood-oriental-market.wheree.com/",
-   "https://www.yelp.com/search?find_desc=manila+oriental+market&find_loc=San+Diego%2C+CA&msockid=173327dee2f76b8237963ff4e32d6a7a",
-   "https://www.yelp.com/search?find_desc=manila+seafood&find_loc=San+Diego%2C+CA&msockid=173327dee2f76b8237963ff4e32d6a7a",
-   "https://mapcarta.com/W761304444"
+   "https://en.wikipedia.org/wiki/Manila",
+   "https://www.britannica.com/place/Manila",
+   "https://www.philippinestourism.org/manila-travel-guide/",
+   "https://www.tripadvisor.com/Tourism-g298573-Manila_Metro_Manila_Luzon-Vacations.html",
+   "https://en.wikipedia.org/wiki/Metro_Manila",
+   "https://www.britannica.com/place/Manila/History"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "San Diego",
@@ -770,7 +994,16 @@
   }
  },
  "Manila Sunset": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Manila Sunset\" National City",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Manila",
+   "https://www.britannica.com/place/Manila",
+   "https://www.philippinestourism.org/manila-travel-guide/",
+   "https://www.tripadvisor.com/Tourism-g298573-Manila_Metro_Manila_Luzon-Vacations.html",
+   "https://en.wikipedia.org/wiki/Metro_Manila",
+   "https://www.britannica.com/place/Manila/History"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "San Diego",
@@ -784,14 +1017,16 @@
   }
  },
  "Olga's Food Place": {
-  "query": "Olga's Food Place Morley Street San Diego San Diego Filipino",
+  "query": "\"Olga's Food Place\" San Diego",
   "urls": [
-   "https://www.zmenu.com/olgas-food-place-san-diego-online-menu/",
-   "https://www.yelp.com/biz/olga-food-place-catering-san-diego?msockid=19a06cbbb6646ddc20667491b70d6c33",
-   "https://www.restaurantji.com/ca/san-diego/olga-s-food-place-/",
-   "https://www.mapquest.com/us/california/olga-food-place-261803399"
+   "https://www.youtube.com/@olgaenvivo_",
+   "https://en.wikipedia.org/wiki/Olga_(name)",
+   "https://www.mannyandolgas.com/",
+   "https://en.wikipedia.org/wiki/Olga",
+   "https://olga-underwear.com/",
+   "https://www.behindthename.com/name/olga"
   ],
-  "answer": "",
+  "answer": "OPEN: Yes\nFILIPINO: No\nWEBSITE: https://www.mannyandolgas.com/\nCONTACT: Phone not listed; 1841 14th Street, NW, Washington, DC 20009 (and eight other DC/Maryland locations)",
   "row": {
    "pick": "",
    "region": "San Diego",
@@ -805,7 +1040,16 @@
   }
  },
  "R&B Filipino Cuisine": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"R&B Filipino Cuisine\" San Diego",
+  "urls": [
+   "https://www.r-project.org/",
+   "https://www.roblox.com/",
+   "https://cran.r-project.org/bin/windows/base/",
+   "https://en.m.wikipedia.org/wiki/R_(programming_language)",
+   "https://www.reddit.com/",
+   "https://cran.r-project.org/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "San Diego",
@@ -819,7 +1063,16 @@
   }
  },
  "Atomy - Lydia Soriano": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Atomy - Lydia Soriano\" FACC Cerritos",
+  "urls": [
+   "https://us.atomy.com/main",
+   "https://us.atomy.com/login",
+   "https://global.atomy.com/en/",
+   "https://my.atomy.com/main",
+   "https://co.atomy.com/main",
+   "https://m-us.atomy.com/category?dispCtgNo=2408001825&sortType=POPULAR"
+  ],
+  "answer": "OPEN: YES\nFILIPINO: NO\nWEBSITE: https://us.atomy.com/main\nCONTACT: +1-253-946-2344, 33801 1st Way S # 301 Federal Way, WA 98003",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -833,7 +1086,16 @@
   }
  },
  "Elena Azucenas": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Elena Azucenas\" Ste 7",
+  "urls": [
+   "https://www.youtube.com/watch?v=cRpmMwQ0aR4",
+   "https://en.wikipedia.org/wiki/Elena_(given_name)",
+   "https://www.youtube.com/watch?v=BUi9vMqXxDo",
+   "https://disney.fandom.com/wiki/Elena",
+   "https://nameberry.com/name/elena",
+   "https://en.wikipedia.org/wiki/Elena_of_Avalor"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -847,7 +1109,16 @@
   }
  },
  "FAC3 Member": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"FAC3 Member\" FACC Cerritos",
+  "urls": [
+   "https://www.facebook.com/thefac3/",
+   "https://facccerritos.org/member-directory/",
+   "https://www.facebook.com/facccerritos/about/",
+   "https://cofaccbridge.com/space-profile-info/fac3-filipino-american-chamber-of",
+   "https://www.facebook.com/facccerritos/posts/-exciting-news-filipino-american-chamber-of-commerce-of-cerritos-fac3-is-honored/671152555121533/",
+   "https://www.findglocal.com/US/Cerritos/103812278262405/Filipino-American-Chamber-of-Commerce-of-Cerritos---FAC3"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: Filipino American Chamber of Commerce (organization), not Filipino-owned business or Filipino cuisine\nWEBSITE: http://facccerritos.org/\nCONTACT: 239 Los Cerritos Center, Cerritos, CA 90703; phone not listed in sources",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -861,7 +1132,16 @@
   }
  },
  "Faith Hicks": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Faith Hicks\" Suite 24",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Faith",
+   "https://www.christianity.com/jesus/following-jesus/repentance-faith-and-salvation/what-does-faith-mean.html",
+   "https://www.merriam-webster.com/dictionary/faith",
+   "https://www.powerofpositivity.com/what-is-faith/",
+   "https://www.faithus.org/",
+   "https://www.gotquestions.org/definition-of-faith.html"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -875,7 +1155,16 @@
   }
  },
  "GLED Riman Company": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"GLED Riman Company\" FACC Cerritos",
+  "urls": [
+   "https://www.merriam-webster.com/dictionary/gled",
+   "https://en.wiktionary.org/wiki/gled",
+   "https://www.gled.org/",
+   "https://www.cnbc.com/quotes/GLED?msockid=1c0684d51c806c9a26a89cff1dcd6d0c",
+   "https://stockanalysis.com/stocks/gled/",
+   "https://finance.yahoo.com/quote/GLED/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: https://www.gled.org/\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -889,7 +1178,16 @@
   }
  },
  "Irah Gene Sajor": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Irah Gene Sajor\" FACC Cerritos",
+  "urls": [
+   "https://x.com/irahtv_",
+   "https://x.com/loveyrintxt",
+   "https://x.com/imfootballmad",
+   "https://x.com/irahhzik",
+   "https://x.com/IrahYuki",
+   "https://x.com/irah43"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -903,7 +1201,16 @@
   }
  },
  "Jane Rockstar Salon": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Jane Rockstar Salon\" FACC Cerritos",
+  "urls": [
+   "https://jane.app/sign-in",
+   "https://dashboard.id.janeapp.com/",
+   "https://veryjane.com/",
+   "https://www.youtube.com/watch?v=_aKgAniBxY8",
+   "https://jane.app/",
+   "https://jane.biosemantics.org/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -917,14 +1224,16 @@
   }
  },
  "Los Cerritos Center/Macerich": {
-  "query": "Los Cerritos Center/Macerich  FACC Cerritos Filipino",
+  "query": "\"Los Cerritos Center/Macerich\" FACC Cerritos",
   "urls": [
-   "https://facccerritos.org/member-directory/#!biz/id/694480031d55ba9c2e01622d",
-   "https://www.macerich.com/leasing/los-cerritos-center",
-   "https://facccerritos.org/",
-   "https://www.shoploscerritos.com/"
+   "https://en.wikipedia.org/wiki/Los",
+   "https://www.merriam-webster.com/dictionary/LOS",
+   "https://en.wikipedia.org/wiki/Los_(rapper)",
+   "https://www.britannica.com/place/Los-Angeles-California",
+   "https://acronyms.thefreedictionary.com/LOS",
+   "https://www.definitions.net/definition/los"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -938,7 +1247,16 @@
   }
  },
  "Lynda Johnson": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Lynda Johnson\" FACC Cerritos",
+  "urls": [
+   "https://www.linkedin.com/learning/courses",
+   "https://lynda.port.ac.uk/using-lynda-com",
+   "https://lc.linkedin.com/learning/browse",
+   "https://lynda.port.ac.uk/",
+   "https://www.youtube.com/lynda",
+   "http://lynda.mit.edu/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -973,14 +1291,16 @@
   }
  },
  "Movessential": {
-  "query": "Movessential  FACC Cerritos Filipino",
+  "query": "\"Movessential\" FACC Cerritos",
   "urls": [
    "https://facccerritos.org/member-directory/#!biz/id/64debdabc74fb5d89e0f2f54",
-   "https://facccerritos.org/",
-   "https://facccerritos.org/event-list/#!event-list",
-   "https://facccerritos.org/about/"
+   "https://www.movessentialstudio.com/",
+   "https://www.facebook.com/MovEssentialStudio/photos/",
+   "https://www.facebook.com/MovEssentialStudio/reels/",
+   "https://movessential-studio.punchpass.com/calendar",
+   "https://movessential-studio.punchpass.com/instructors"
   ],
-  "answer": "",
+  "answer": "OPEN: Yes\nFILIPINO: No\nWEBSITE: https://www.movessentialstudio.com/\nCONTACT: (310) 782-5117, 111 E. Carson St. Carson, CA 90745",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -994,7 +1314,16 @@
   }
  },
  "Philippine Post": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Philippine Post\" FACC Cerritos",
+  "urls": [
+   "https://www.philippineairlines.com/ph/en/home.html",
+   "https://www.britannica.com/place/Philippines",
+   "https://www.philippineairlines.com/ph/en/online-booking.html",
+   "https://www.tourism.gov.ph/",
+   "https://newyorkpcg.org/pcgny/",
+   "https://www.inquirer.net/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -1008,7 +1337,16 @@
   }
  },
  "Pinoy Pinay Fast Food Restaurant": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Pinoy Pinay Fast Food Restaurant\" 1",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Pinoy",
+   "https://pinay.pinoy.com/",
+   "https://www.reddit.com/r/Tagalog/comments/kx0hb1/im_being_told_pinoy_is_a_rascistderogatory_term/",
+   "https://pinoyjuander.org/culture/pinoy-culture/",
+   "https://www.tagaloglang.com/pinoy/",
+   "https://thepinoyofw.com/what-does-pinoy-mean/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -1022,14 +1360,16 @@
   }
  },
  "Rowena Quiatchon": {
-  "query": "Rowena Quiatchon  FACC Cerritos Filipino",
+  "query": "\"Rowena Quiatchon\" FACC Cerritos",
   "urls": [
-   "https://facccerritos.org/member-directory/#!biz/id/694474d3bb4d75b4af087715",
-   "https://facccerritos.org/",
-   "https://healthy.kaiserpermanente.org/southern-california/physicians/Rowena-Javier-3852354",
-   "https://www.facebook.com/facccerritos/about/"
+   "https://en.m.wikipedia.org/wiki/Rowena",
+   "https://supernatural.fandom.com/wiki/Rowena_MacLeod",
+   "https://nameberry.com/name/rowena",
+   "https://supernaturalwiki.com/Rowena",
+   "https://www.harrypotter.com/fact-file/characters-and-pets/rowena-ravenclaw",
+   "https://rowenagolf.com/"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: https://rowenagolf.com/\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -1043,7 +1383,16 @@
   }
  },
  "Shepherds Home": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Shepherds Home\" FACC Cerritos",
+  "urls": [
+   "https://shepherds.org/",
+   "https://shepherds.edu/",
+   "https://en.wikipedia.org/wiki/Shepherd",
+   "https://shepherds.org/livestream/",
+   "https://www.merriam-webster.com/dictionary/shepherd",
+   "https://www.shepherds360.org/"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: No\nWEBSITE: https://shepherds.org/\nCONTACT: 6051 Tryon Road, Cary, NC 27518; (919) 233-9100",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -1057,7 +1406,16 @@
   }
  },
  "Tanya Linayao": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Tanya Linayao\" FACC Cerritos",
+  "urls": [
+   "https://www.chabad.org/library/tanya/default.htm",
+   "https://en.wikipedia.org/wiki/Tanya_(name)",
+   "https://en.wikipedia.org/wiki/Tanya_(Judaism)",
+   "https://www.sefaria.org/Tanya",
+   "https://www.chabad.org/library/tanya/tanya_cdo/aid/1026027/jewish/Text-of-the-Tanya.htm",
+   "https://youjo-senki.fandom.com/wiki/Tanya_von_Degurechaff"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "FACC Cerritos",
@@ -1071,7 +1429,16 @@
   }
  },
  "Arturo's Tavern": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Arturo's Tavern\" CT",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Arturo",
+   "https://nameberry.com/name/arturo",
+   "https://www.momjunction.com/baby-names/arturo/",
+   "https://www.ancestry.com/first-name-meaning/arturo?msockid=247c1c9eedc866300e0804b4ec8367e2",
+   "https://www.behindthename.com/name/arturo",
+   "https://arturosbistro.com/"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: No\nWEBSITE: https://arturosbistro.com/\nCONTACT: 239-394-7578, 969 N Collier Blvd Marco Island, FL 34145",
   "row": {
    "pick": "",
    "region": "CT",
@@ -1085,7 +1452,16 @@
   }
  },
  "Arturo's Coal Oven Pizza": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Arturo's Coal Oven Pizza\" NYC/NJ",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Arturo",
+   "https://nameberry.com/name/arturo",
+   "https://www.momjunction.com/baby-names/arturo/",
+   "https://www.ancestry.com/first-name-meaning/arturo?msockid=0832d1f95ead6f550cf4c9d35ffb6e62",
+   "https://www.behindthename.com/name/arturo",
+   "https://arturosbistro.com/"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: No\nWEBSITE: https://arturosbistro.com/\nCONTACT: 239-394-7578, 969 N Collier Blvd Marco Island, FL 34145",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1099,7 +1475,16 @@
   }
  },
  "Casa Manila": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Casa Manila\" NYC/NJ",
+  "urls": [
+   "https://texascasa.org/",
+   "https://www.uh.edu/casa/campus-services.php",
+   "https://www.uh.edu/casa/testing-center.php",
+   "https://texascasa.org/who-we-are/local-casa/",
+   "https://casaofhoustoncounty.org/",
+   "https://nationalcasagal.org/advocate-for-children/be-a-casa-gal-volunteer/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1113,7 +1498,16 @@
   }
  },
  "Futuro Deli & Grocery": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Futuro Deli & Grocery\" New York",
+  "urls": [
+   "https://www.futuro-usa.com/3M/en_US/futuro-us/",
+   "https://futurohealth.org/",
+   "https://www.futuro-usa.com/3M/en_US/p/",
+   "https://www.spanishdict.com/translate/futuro",
+   "https://www.amazon.com/futuro/s?k=futuro",
+   "https://futurofuturo.com/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: https://futurofuturo.com/\nCONTACT: (800) 230-3565, address NONE",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1148,7 +1542,16 @@
   }
  },
  "K'glen Deli & Sari Sari Store": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"K'glen Deli & Sari Sari Store\" NYC/NJ",
+  "urls": [
+   "https://kglendelisari-saristore.com/",
+   "https://www.facebook.com/kglenstore/",
+   "https://www.yelp.com/biz/kglen-deli-and-sari-sari-store-queens",
+   "https://www.kislap.com/us/business/kglen-deli-and-sari-sari-store",
+   "https://www.kislap.com/us/listing/kglen-deli-and-sari-sari-store",
+   "https://opengovny.com/food-store/719364"
+  ],
+  "answer": "OPEN: Yes \u2014 Open now (Mon\u2013Sat 10:00\u201320:00, Sun 11:00\u201320:00) https://www.kislap.com/us/business/kglen-deli-and-sari-sari-store\nFILIPINO: Yes \u2014 Filipino deli and sari-sari store run by husband and wife Glen and Nenita Alagasi https://www.kislap.com/us/listing/kglen-deli-and-sari-sari-store\nWEBSITE: Yes \u2014 https://kglendelisari-saristore.com/\nCONTACT: Phone (929) 522-0514; Address 39-16 65 Street, Woodside, NY 11377 https://kglendelisari-saristore.com/",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1162,7 +1565,16 @@
   }
  },
  "Kabayan": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Kabayan\" NYC/NJ",
+  "urls": [
+   "https://www.yelp.com/biz/kabayan-filipino-american-restaurant-fort-washington?msockid=22410e65614a682c333a164f60a669fd",
+   "https://www.restaurantji.com/md/fort-washington/kabayan-restaurant-/",
+   "https://en.m.wikipedia.org/wiki/Kabayan_(fictional_character)",
+   "https://www.yelp.com/biz/kabayan-folsom?msockid=22410e65614a682c333a164f60a669fd",
+   "https://order.toasttab.com/online/kabayankusina",
+   "https://en.m.wiktionary.org/wiki/Kabayan"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: Yes\nWEBSITE: NONE\nCONTACT: 9223 Oxon Hill Road, Fort Washington, MD 20744; (301) 839-7393 https://www.restaurantji.com/md/fort-washington/kabayan-restaurant-/",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1176,7 +1588,16 @@
   }
  },
  "Kabayan Authentic": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Kabayan Authentic\" NYC/NJ",
+  "urls": [
+   "https://www.yelp.com/biz/kabayan-filipino-american-restaurant-fort-washington?msockid=249455dd100f670916154df7113a66ac",
+   "https://www.restaurantji.com/md/fort-washington/kabayan-restaurant-/",
+   "https://en.m.wikipedia.org/wiki/Kabayan_(fictional_character)",
+   "https://www.yelp.com/biz/kabayan-folsom?msockid=249455dd100f670916154df7113a66ac",
+   "https://order.toasttab.com/online/kabayankusina",
+   "https://en.m.wiktionary.org/wiki/Kabayan"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: Yes\nWEBSITE: NONE\nCONTACT: 9223 Oxon Hill Road, Fort Washington, MD 20744; (301) 839-7393 https://www.restaurantji.com/md/fort-washington/kabayan-restaurant-/",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1190,7 +1611,16 @@
   }
  },
  "Kubo": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Kubo\" Brooklyn",
+  "urls": [
+   "https://www.kubosurgical.com/",
+   "https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings",
+   "https://en.wikipedia.org/wiki/Takefusa_Kubo",
+   "https://www.kuboasianstreetfood.com/",
+   "https://www.laika.com/our-films/kubo",
+   "https://www.transfermarkt.com/takefusa-kubo/profil/spieler/405398"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: Yes\nWEBSITE: https://www.kuboasianstreetfood.com/\nCONTACT: 745 SE 17th Fort Lauderdale, FL 33316, (954) 533-9017",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1204,7 +1634,16 @@
   }
  },
  "Lechonera Dominicana": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Lechonera Dominicana\" NYC/NJ",
+  "urls": [
+   "https://lechoneralatina.net/",
+   "https://www.lechoneraaltamonte.com/",
+   "https://www.yelp.com/biz/lechonera-orlando-orlando-2?msockid=3f2e1551bb676df62f320d7bba536c0a",
+   "https://www.yelp.com/search?find_desc=Lechoneras+in+Orlando&find_loc=Orlando%2C+FL&msockid=3f2e1551bb676df62f320d7bba536c0a",
+   "https://www.lechoneraelsazondemiviejoflorida.com/",
+   "https://lechonera-orlando.eniplaces.com/menu"
+  ],
+  "answer": "OPEN: Yes (hours listed 07:00 am \u2013 09:00 pm) https://lechoneralatina.net/\nFILIPINO: No \u2014 Spanish/Latin restaurant https://lechoneralatina.net/\nWEBSITE: Yes https://lechoneralatina.net/\nCONTACT: 407-207-6903, 11229 East Colonial Dr #110, Orlando, FL 32817 https://lechoneralatina.net/",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1218,7 +1657,16 @@
   }
  },
  "Lechonera Pollo Sabroso Del Valle": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Lechonera Pollo Sabroso Del Valle\" NYC/NJ",
+  "urls": [
+   "https://lechoneralatina.net/",
+   "https://www.lechoneraaltamonte.com/",
+   "https://www.yelp.com/biz/lechonera-orlando-orlando-2?msockid=1b6e16a752586187352f0e8d53f860ac",
+   "https://www.yelp.com/search?find_desc=Lechoneras+in+Orlando&find_loc=Orlando%2C+FL&msockid=1b6e16a752586187352f0e8d53f860ac",
+   "https://www.lechoneraelsazondemiviejoflorida.com/",
+   "https://lechonera-orlando.eniplaces.com/menu"
+  ],
+  "answer": "OPEN: Yes \u2014 hours listed as open today 07:00 am \u2013 09:00 pm (SOURCE: https://lechoneralatina.net/)\nFILIPINO: No \u2014 Spanish/Latin restaurant (Dominican, Puerto Rican, Cuban dishes), not Filipino-owned or Filipino cuisine (SOURCE: https://lechoneralatina.net/)\nWEBSITE: Yes \u2014 https://lechoneralatina.net/ (SOURCE: https://lechoneralatina.net/)\nCONTACT: 407-207-6903 \u2014 11229 East Colonial Dr #110, Orlando, FL 32817 (SOURCE: https://lechoneralatina.net/)",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1232,7 +1680,16 @@
   }
  },
  "Lechonera Tropical & Grill": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Lechonera Tropical & Grill\" NYC/NJ",
+  "urls": [
+   "https://lechoneralatina.net/",
+   "https://www.lechoneraaltamonte.com/",
+   "https://www.yelp.com/biz/lechonera-orlando-orlando-2?msockid=04e5c94427e06d453bbed16e26326c1a",
+   "https://www.yelp.com/search?find_desc=Lechoneras+in+Orlando&find_loc=Orlando%2C+FL&msockid=04e5c94427e06d453bbed16e26326c1a",
+   "https://www.lechoneraelsazondemiviejoflorida.com/",
+   "https://lechonera-orlando.eniplaces.com/menu"
+  ],
+  "answer": "OPEN: Yes \u2014 hours listed as open today 07:00 am \u2013 09:00 pm (SOURCE https://lechoneralatina.net/)\nFILIPINO: No \u2014 Spanish/Latin restaurant (Dominican, Puerto Rican, Cuban dishes); not Filipino-owned or Filipino cuisine (SOURCE https://lechoneralatina.net/)\nWEBSITE: Yes \u2014 https://lechoneralatina.net/ (SOURCE https://lechoneralatina.net/)\nCONTACT: 407-207-6903, 11229 East Colonial Dr #110, Orlando, FL 32817 (SOURCE https://lechoneralatina.net/)",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1246,14 +1703,16 @@
   }
  },
  "Little Quiapo": {
-  "query": "Little Quiapo Newark Avenue Jersey City NYC/NJ Filipino",
+  "query": "\"Little Quiapo\" Jersey City",
   "urls": [
-   "https://www.yelp.com/biz/little-quiapo-jersey-city?msockid=24c16f37df9e601f21ce771dde8d61ed",
+   "https://www.yelp.com/biz/little-quiapo-jersey-city",
    "https://www.restaurantji.com/nj/jersey-city/little-quiapo-/",
+   "https://www.kislap.com/us/listing/little-quiapo",
+   "https://www.filipinonetworks.com/directory/new-jersey/little-quiapo-jersey-city",
    "https://www.chamberofcommerce.com/business-directory/new-jersey/jersey-city/filipino-restaurant/43204114-little-quiapo",
-   "https://www.filipinonetworks.com/directory/new-jersey/little-quiapo-jersey-city"
+   "https://local.yahoo.com/info-10755155-little-quiapo-jersey-city/;_ylt=A2RRQTlQ1RlrCwMANd9XNyoA;_ylu=Y29sbwN1cy1lYXN0LTEEcG9zAzYEdnRpZAMEc2VjA3Ny"
   ],
-  "answer": "",
+  "answer": "OPEN: Yes \u2014 hours Mon\u2013Sun 8:00 AM\u20134:00 PM (Yelp, Restaurantji, Kislap, Yahoo)\nFILIPINO: Yes \u2014 Filipino restaurant/cuisine (Yelp, Restaurantji, Kislap, Filipino Networks)\nWEBSITE: little-quiapo.res-menu.com (Yahoo); Kislap notes no official website on file\nCONTACT: (201) 656-0384, 530 Newark Ave (Unit C/Suite C), Jersey City, NJ 07306 (Yelp, Restaurantji, Kislap, Filipino Networks, Yahoo)",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1267,14 +1726,16 @@
   }
  },
  "Meryendang Pinoy": {
-  "query": "Meryendang Pinoy Newark Avenue Jersey City NYC/NJ Filipino",
+  "query": "\"Meryendang Pinoy\" Jersey City",
   "urls": [
    "https://www.restaurantji.com/nj/jersey-city/meryendang-pinoy-/",
+   "https://www.facebook.com/p/Meryendang-Pinoy-100068839763060/",
    "https://meryendang-pinoy.wheree.com/",
-   "https://filipinofoodnearme.org/new-jersey/jersey-city/restaurants/meryendang-pinoy-jersey-city-nj/",
-   "https://www.mapquest.com/us/new-jersey/meryendang-pinoy-697163677"
+   "https://www.facebook.com/100068839763060/",
+   "https://meryendang-pinoy.wheree.com/menu",
+   "https://www.pinoyfoodfinder.com/listing/meryendang-pinoy"
   ],
-  "answer": "",
+  "answer": "OPEN: CLOSED (opens tomorrow at 12:00 PM)\nFILIPINO: Yes \u2014 Filipino restaurant/cuisine\nWEBSITE: https://www.pinoyfoodfinder.com/listing/meryendang-pinoy\nCONTACT: +1 551-229-7172, 283 Newark Ave, Jersey City, NJ 07302",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1288,7 +1749,16 @@
   }
  },
  "Mina's Kitchenette": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Mina's Kitchenette\" Queens Village",
+  "urls": [
+   "https://en.m.wikipedia.org/wiki/Mina_(Italian_singer)",
+   "https://en.m.wikipedia.org/wiki/Mina_(Japanese_singer)",
+   "https://www.merriam-webster.com/dictionary/mina",
+   "https://mina.co/",
+   "https://kprofiles.com/mina-twice-profile/",
+   "https://myheroacademia.fandom.com/wiki/Mina_Ashido"
+  ],
+  "answer": "OPEN: YES\nFILIPINO: NO\nWEBSITE: https://mina.co/\nCONTACT: +1 877 818 0777, hello@mina.co (no physical address listed)",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1302,7 +1772,16 @@
   }
  },
  "Noypi Filipino-Asian Grocery": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Noypi Filipino-Asian Grocery\" Pompton Lakes",
+  "urls": [
+   "https://noypi-filipinoasian-grocery.wheree.com/",
+   "https://www.chamberofcommerce.com/business-directory/new-jersey/pompton-lakes/miscellaneous/2005426037-noypi-filipino-asian-grocery",
+   "https://www.yelp.com/biz/noypi-filipino-asian-grocery-and-merchandise-pompton-lakes",
+   "https://filipinofoodnearme.org/new-jersey/pompton-lakes/restaurants/noypi-filipino-asian-grocery-pompton-lakes-nj/",
+   "https://www.loc8nearme.com/new-jersey/pompton-lakes/noypi-filipino-asian-grocery/2466849/",
+   "https://www.kislap.com/us/business/noypi-filipino-asian-grocery"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: Yes\nWEBSITE: NONE\nCONTACT: (973) 835-3099, 231 Wanaque Ave, Pompton Lakes, NJ 07442 https://www.yelp.com/biz/noypi-filipino-asian-grocery-and-merchandise-pompton-lakes",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1316,14 +1795,16 @@
   }
  },
  "Phil-Am Kusina": {
-  "query": "Phil-Am Kusina Tompkins Avenue Staten Island NYC/NJ Filipino",
+  "query": "\"Phil-Am Kusina\" Staten Island",
   "urls": [
+   "https://menupages.com/phil-am-kusina/556-tompkins-ave-staten-island",
+   "https://philam-kusina.wheree.com/menu",
+   "https://www.restaurantji.com/ny/staten-island/phil-am-kusina-/",
    "https://www.opentable.com/r/philam-kusina-staten-island",
-   "https://www.yelp.com/biz/phil-am-kusina-staten-island?start=20&msockid=1a70892c2b196afa14fb91062af36b54",
-   "https://www.yellowpages.com/staten-island-ny/mip/phil-am-kusina-506513167",
-   "https://www.restaurantji.com/ny/staten-island/phil-am-kusina-/"
+   "http://www.philamkusina.com/",
+   "https://philam-kusina.wheree.com/"
   ],
-  "answer": "",
+  "answer": "OPEN: CLOSED (Restaurantji lists status as CLOSED; Menupages says not accepting orders right now) [https://www.restaurantji.com/ny/staten-island/phil-am-kusina-/]\nFILIPINO: YES \u2014 Filipino cuisine [https://menupages.com/phil-am-kusina/556-tompkins-ave-staten-island]\nWEBSITE: NONE [https://menupages.com/phil-am-kusina/556-tompkins-ave-staten-island]\nCONTACT: (718) 727-3663, 556 Tompkins Ave, Staten Island, NY 10305 [https://menupages.com/phil-am-kusina/556-tompkins-ave-staten-island]",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1337,7 +1818,16 @@
   }
  },
  "Pilipino Grill & BBQ": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Pilipino Grill & BBQ\" Sayreville",
+  "urls": [
+   "https://www.merriam-webster.com/dictionary/Pilipino",
+   "https://www.askdifference.com/pilipino-vs-filipino/",
+   "https://www.tagaloglang.com/filipino-tagalog-pilipino/",
+   "https://asianjournal.com/philippines/metro-manila/filipino-vs-pilipino/",
+   "https://www.britannica.com/topic/Pilipino-language",
+   "https://www.restaurantji.com/nj/sayreville/pilipino-grill-/"
+  ],
+  "answer": "OPEN: Yes\nFILIPINO: Yes\nWEBSITE: NONE\nCONTACT: 4500 Bordentown Avenue, Sayreville, NJ 08872; (732) 651-8556\nSOURCE: https://www.restaurantji.com/nj/sayreville/pilipino-grill/",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1351,7 +1841,16 @@
   }
  },
  "Pinoy Auto Repair": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Pinoy Auto Repair\" NYC/NJ",
+  "urls": [
+   "https://en.wikipedia.org/wiki/Pinoy",
+   "https://pinay.pinoy.com/",
+   "https://www.reddit.com/r/Tagalog/comments/kx0hb1/im_being_told_pinoy_is_a_rascistderogatory_term/",
+   "https://pinoyjuander.org/culture/pinoy-culture/",
+   "https://www.tagaloglang.com/pinoy/",
+   "https://thepinoyofw.com/what-does-pinoy-mean/"
+  ],
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1365,7 +1864,16 @@
   }
  },
  "Tam\u00e1": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"Tam\u00e1\" NYC/NJ",
+  "urls": [
+   "https://www.zmenu.com/tam%C3%A1-brooklyn-2-online-menu/",
+   "https://citimenus.com/Tam/15868",
+   "https://mapy.com/en/?source=osm&id=153564699",
+   "https://www.instagram.com/tammy_nyc/",
+   "https://cititour.com/NYC_Restaurants/Tam/15868",
+   "https://www.chamberofcommerce.com/united-states/new-york/new-york/vegan-restaurant/2012985690-tamam"
+  ],
+  "answer": "OPEN: CLOSED\nFILIPINO: YES\nWEBSITE: https://www.tamarestaurant.com/\nCONTACT: (347) 533-4750, 147 Lewis Ave, Brooklyn, NY 11221\n\nSOURCE: https://citimenus.com/Tam/15868\nSOURCE: https://cititour.com/NYC_Restaurants/Tam/15868",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1379,14 +1887,16 @@
   }
  },
  "Twin Filipino Food Mart": {
-  "query": "Twin Filipino Food Mart  NYC/NJ Filipino",
+  "query": "\"Twin Filipino Food Mart\" NYC/NJ",
   "urls": [
-   "https://www.findglocal.com/US/New-York/461718697575669/Twin-Filipino-Store",
-   "https://cebugle.com/twin-filipino-food-mart-new-york-ny",
-   "https://www.facebook.com/people/Twin-Filipino-Store/100046825556707/",
-   "https://stayrunners.com/en/country/united-states/city/new-york/store/twin-filipino-food-mart-40-7689692--73-9255096"
+   "https://en.wikipedia.org/wiki/Twin",
+   "https://www.merriam-webster.com/dictionary/twin",
+   "https://www.psychologytoday.com/us/basics/twins?msockid=3d684c12b05763fa0ae75438b19162cd",
+   "https://www.britannica.com/science/twin",
+   "https://www.twinspires.com/",
+   "https://twin.so/"
   ],
-  "answer": "",
+  "answer": "OPEN: NONE\nFILIPINO: NONE\nWEBSITE: NONE\nCONTACT: NONE",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1400,14 +1910,16 @@
   }
  },
  "Tyang Gelay's Grill": {
-  "query": "Tyang Gelay's Grill  NYC/NJ Filipino",
+  "query": "\"Tyang Gelay's Grill\" NYC/NJ",
   "urls": [
-   "https://www.yelp.com/biz/tyang-gelay-s-grill-woodside?msockid=25f4aae9689463d72255b2c36958624d",
+   "https://www.yelp.com/biz/tyang-gelay-s-grill-woodside",
    "https://www.restaurantji.com/ny/queens/tyang-gelays-grill-/",
-   "https://www.facebook.com/100091554922438/",
-   "https://www.yelp.com/biz/tyang-gelay-s-grill-woodside?start=30&msockid=25f4aae9689463d72255b2c36958624d"
+   "https://restaurantguru.com/Tyang-Gelays-grill-New-York",
+   "https://www.facebook.com/p/Tyang-Gelays-Grill-100091554922438/",
+   "https://www.facebook.com/100091554922438/posts/time-for-good-food-good-vibes-and-tyang-gelays-grill-6828-roosevelt-ave-woodside/1073549332373554/",
+   "https://www.kislap.com/us/business/tyang-gelays-grill"
   ],
-  "answer": "",
+  "answer": "OPEN: Yes \u2014 open now, Mon 9:00 AM\u20138:00 PM, Tue closed, Wed\u2013Sun 9:00 AM\u20138:00 PM (SOURCE: https://www.yelp.com/biz/tyang-gelay-s-grill-woodside; https://www.kislap.com/us/business/tyang-gelays-grill)\nFILIPINO: Yes \u2014 Filipino restaurant/cuisine (SOURCE: https://www.yelp.com/biz/tyang-gelay-s-grill-woodside; https://www.kislap.com/us/business/tyang-gelays-grill)\nWEBSITE: Yes \u2014 sites.google.com (SOURCE: https://www.kislap.com/us/business/tyang-gelays-grill)\nCONTACT: (347) 242-2792, 68-28 Roosevelt Avenue, Woodside, NY 11377 (SOURCE: https://www.yelp.com/biz/tyang-gelay-s-grill-woodside; https://www.kislap.com/us/business/tyang-gelays-grill)",
   "row": {
    "pick": "",
    "region": "NYC/NJ",
@@ -1421,7 +1933,16 @@
   }
  },
  "El Sarape": {
-  "error": "429 Client Error: Too Many Requests for url: https://integrate.api.nvidia.com/v1/chat/completions",
+  "query": "\"El Sarape\" Philadelphia",
+  "urls": [
+   "https://www.restaurantji.com/pa/philadelphia/el-sarape-/",
+   "https://www.restaurantji.com/pa/philadelphia/el-zarape-taqueria-/",
+   "https://www.allmenus.com/pa/philadelphia/282246-el-sarape-restaurant/menu/",
+   "https://www.sluurpy.us/philadelphia/restaurant/3806801/el-sarape-restaurant",
+   "https://wanderlog.com/place/details/5192516/el-sarape-mexican-cuisine-and-tequila-bar",
+   "https://www.jazznearyou.com/philadelphia/venue/el-sarape"
+  ],
+  "answer": "OPEN: CLOSED\nFILIPINO: No\nWEBSITE: https://www.elsarapebluebell.com/\nCONTACT: +1 610-239-9466, 970 Dekalb Pike, Blue Bell, PA 19422",
   "row": {
    "pick": "",
    "region": "Philadelphia",
