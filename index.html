@@ -43,4 +43,4 @@ function pipe(id){const cur=P[id];const i=cur?ST.indexOf(cur)+1:0;if(i>=ST.lengt
 function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
 fetch('data/rfps.json?'+Date.now()).then(r=>r.json()).then(j=>{D=j.rfps;window.U=new Date(j.updated).toLocaleString();draw()});
 ['#q','#sec','#ctry','#view'].forEach(s=>$(s).addEventListener('input',draw));
-</script></body></html>
+</script><script src="assets/pref.js" defer></script></body></html>
