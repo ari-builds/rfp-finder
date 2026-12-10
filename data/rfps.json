@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:24Z",
+ "updated": "2026-12-10T01:54Z",
  "count": 56,
  "rfps": [
   {
@@ -114,7 +114,7 @@
    "org": null,
    "title": "Website Redesign",
    "location": "California, USA",
-   "due": "2026-12-11",
+   "due": "2026-12-15",
    "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245562409/abstract?purchasingGroupId=88020151&origin=1",
    "source": "BidNet Direct",
    "id": "58b076facae3",
@@ -209,18 +209,6 @@
   },
   {
    "org": null,
-   "title": "Please visit the City of Augusta's website for bid documents.",
-   "location": "Maine, USA",
-   "due": "2026-12-09",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444252381081/abstract?purchasingGroupId=845226451&origin=1",
-   "source": "BidNet Direct",
-   "id": "fdaf4303f77f",
-   "added": "2026-12-09",
-   "fit": 35,
-   "why": "A Maine city bid could suit a small studio but the scope is unknown and local preference may apply."
-  },
-  {
-   "org": null,
    "title": "Website and Intranet Redesign and Deployment",
    "location": "Ohio, USA",
    "due": "2026-12-11",
@@ -268,6 +256,18 @@
    "added": "2026-12-09",
    "fit": 30,
    "why": "Massachusetts website project, though a state agency likely demands certifications and insurance beyond a small studio."
+  },
+  {
+   "org": null,
+   "title": "Institutional Rebranding and Marketing",
+   "location": "Arkansas, USA",
+   "due": "2027-01-08",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444261479507/abstract?purchasingGroupId=388529351&origin=1",
+   "source": "BidNet Direct",
+   "id": "b966ef902838",
+   "added": "2026-12-10",
+   "fit": 30,
+   "why": "The US opportunity could include web work, but its unknown budget and broad institutional marketing scope make it a weak fit."
   },
   {
    "org": null,
@@ -476,18 +476,6 @@
   },
   {
    "org": null,
-   "title": "Social Media Influencer Marketing Services",
-   "location": "Texas, USA",
-   "due": "2026-12-09",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444204191648/abstract?purchasingGroupId=8407551&origin=1",
-   "source": "BidNet Direct",
-   "id": "1a8184ad779b",
-   "added": "2026-12-09",
-   "fit": 10,
-   "why": "Influencer marketing is a non-website specialty a small web studio cannot deliver."
-  },
-  {
-   "org": null,
    "title": "Destination Media and Marketing Strategy",
    "location": "Georgia, USA",
    "due": "2026-12-16",
@@ -593,6 +581,20 @@
    "added": "2026-12-09",
    "fit": 5,
    "why": "Billboard and marketing services are non-website scope."
+  },
+  {
+   "org": "DEPT OF DEFENSE / DEPT OF THE ARMY",
+   "title": "Training and Simulation Marketplace",
+   "location": "Federal, USA",
+   "due": "2030-11-24",
+   "url": "https://sam.gov/opp/830139d0a5ef476daa72746c6f7ad8a7/view",
+   "source": "SAM.gov",
+   "scope": "12/09/2026 UPDATE: We are aware that the drones.mil/stm website is not currently available. There was a technical or cyber issue that closed it to all commercial access so only .mil locatations can access it. Please acontinue to try to access the",
+   "type": "Solicitation",
+   "id": "51a1769c7b1b",
+   "added": "2026-12-10",
+   "fit": 5,
+   "why": "This federal .mil-only marketplace project is enterprise-scale and mismatched to a small studio without government experience."
   },
   {
    "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
