@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:48Z",
+ "updated": "2026-12-11T04:23Z",
  "count": 58,
  "rfps": [
   {
@@ -671,20 +671,6 @@
    "why": "Video control room production is outside web design and build services."
   },
   {
-   "org": "DEPT OF DEFENSE / DEFENSE LOGISTICS AGENCY",
-   "title": "CUTTER/GRINDER MACHINE",
-   "location": "Federal, USA",
-   "due": "2026-12-10",
-   "url": "https://sam.gov/opp/ad4b058ca122417c83de8dfcd609d743/view",
-   "source": "SAM.gov",
-   "scope": "THIS SOLICITATION AND ANY SUBSEQUENT AMENDMENTS WILL BE POSTED TO THE SAM WEBSITE: SAM.GOV ELECTRONIC SUBMISSION OF QUOTES IS AVAILABLE THROUGH THE SAM WEBSITE. To be considered for award, if the contractor (awardee) is required to",
-   "type": "Solicitation",
-   "id": "f98f95fa9b56",
-   "added": "2026-12-09",
-   "fit": 2,
-   "why": "Federal machinery solicitation with SAM.gov registration and no website work."
-  },
-  {
    "org": null,
    "title": "Aiken County Detention Center Inmate Communications Services",
    "location": "South Carolina, USA",
@@ -695,6 +681,20 @@
    "added": "2026-12-09",
    "fit": 2,
    "why": "Specialized inmate communications is out of scope and likely restricted to local vendors."
+  },
+  {
+   "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
+   "title": "Customized Uniforms for Personnel",
+   "location": "Federal, USA",
+   "due": null,
+   "url": "https://sam.gov/opp/8d410eefccdd4b6c88be32d77b408049/view",
+   "source": "SAM.gov",
+   "scope": "Please note this solicitation is not ready to be issued as of this date. The Embassy of the United States in Mexico City will launch the solicitation on SAM.gov website when it is available. U.S. Mission Mexico r",
+   "type": "Presolicitation",
+   "id": "8cd35c031480",
+   "added": "2026-12-11",
+   "fit": 2,
+   "why": "This is a federal uniforms procurement for Mexico City, not a website project, so it falls outside NetClicks' scope, geography, and government experience."
   },
   {
    "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
