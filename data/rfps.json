@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T04:23Z",
- "count": 58,
+ "updated": "2026-12-12T03:40Z",
+ "count": 55,
  "rfps": [
   {
    "org": null,
@@ -232,18 +232,6 @@
    "why": "Small Massachusetts town is a good client type, but the scope is broad marketing and PR rather than web build."
   },
   {
-   "org": null,
-   "title": "Website and Intranet Redesign and Deployment",
-   "location": "Ohio, USA",
-   "due": "2026-12-11",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444197554482/abstract?purchasingGroupId=12555501&origin=1",
-   "source": "BidNet Direct",
-   "id": "21b0a112def6",
-   "added": "2026-12-09",
-   "fit": 32,
-   "why": "Website work fits, but intranet deployment and government procurement are poor fits for a small studio."
-  },
-  {
    "org": "Bridgewater State University",
    "title": "RFP-0052-2027 \u00c3?\u00c2\u00a2\u00c3?\u00c2?\u00c3?\u00c2? Website Hosting",
    "location": "Massachusetts, USA",
@@ -306,19 +294,6 @@
    "why": "Massachusetts location helps but this is university Drupal hosting and technical support rather than a small-business site build."
   },
   {
-   "org": "Department of Transitional Assistance",
-   "title": "Employment and Training Website Hosting, Maintenance, and Operations RFQ",
-   "location": "Massachusetts, USA",
-   "due": "2026-12-11",
-   "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1112-WEL60-60000-135069&external=true&parentUrl=close",
-   "source": "COMMBUYS",
-   "raw": "Bid Solicitation # BD-27-1112-WEL60-60000-135069 | Bid Solicitation # BD-27-1112-WEL60-60000-135069 | Organization Name Department of Transitional Assistance | Blanket # | Blanket # | Buyer Maxence Metayer | Description Employment and Training Website Hosting, Maintenance, and Operations RFQ | Bid Opening Date 12/11/2026 3:00 PM | Awarded Vendor(s) | Status Sent | Alternate Id ITS86 SNAP Employment and Training Website Hosting",
-   "id": "a97c6975b5da",
-   "added": "2026-12-09",
-   "fit": 25,
-   "why": "Website hosting and operations work in Massachusetts, but state agency scale and procurement requirements are a stretch."
-  },
-  {
    "org": null,
    "title": "Marketing and Media Services",
    "location": "Texas, USA",
@@ -346,7 +321,7 @@
    "org": null,
    "title": "Annual Contract for Marketing Services",
    "location": "Texas, USA",
-   "due": "2026-12-14",
+   "due": "2026-12-17",
    "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245689232/abstract?purchasingGroupId=8407551&origin=1",
    "source": "BidNet Direct",
    "id": "37dd014b2d8a",
@@ -633,18 +608,6 @@
    "added": "2026-12-09",
    "fit": 5,
    "why": "Federal embassy telecom solicitation in Guyana with no website work and no realistic remote path for a small US studio."
-  },
-  {
-   "org": null,
-   "title": "Video Production Services",
-   "location": "Ohio, USA",
-   "due": "2026-12-11",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444251823960/abstract?purchasingGroupId=12555501&origin=1",
-   "source": "BidNet Direct",
-   "id": "349dc8f64e2b",
-   "added": "2026-12-09",
-   "fit": 4,
-   "why": "Video production is outside the studio's website focus."
   },
   {
    "org": null,
