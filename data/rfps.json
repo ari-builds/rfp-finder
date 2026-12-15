@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T02:55Z",
- "count": 55,
+ "updated": "2026-12-15T08:40Z",
+ "count": 58,
  "rfps": [
   {
    "org": null,
@@ -13,6 +13,18 @@
    "added": "2026-12-09",
    "fit": 78,
    "why": "Massachusetts nonprofit needing a comprehensive website and communications support is a strong match for a small studio."
+  },
+  {
+   "org": null,
+   "title": "Web Design, Development, and Maintenance Services",
+   "location": "Pennsylvania, USA",
+   "due": "2027-02-16",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444266001996/abstract?purchasingGroupId=88022651&origin=1",
+   "source": "BidNet Direct",
+   "id": "7dbd807aec06",
+   "added": "2026-12-15",
+   "fit": 72,
+   "why": "Direct website design and maintenance work in the US that a small remote studio could deliver, though budget and client details are unknown."
   },
   {
    "org": null,
@@ -366,16 +378,17 @@
    "why": "Communications, creative and marketing work is non-website scope and likely too broad for a two-person studio."
   },
   {
-   "org": null,
-   "title": "Flexible Rental Assistance Pool (Flex Pool) Marketing Services",
-   "location": "California, USA",
-   "due": "2026-12-14",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444241859586/abstract?purchasingGroupId=88020151&origin=1",
-   "source": "BidNet Direct",
-   "id": "a4a0ec0d7406",
-   "added": "2026-12-09",
+   "org": "Westfield State University",
+   "title": "RFP # 2027-010 Strategic Admission Marketing Service",
+   "location": "Massachusetts, USA",
+   "due": "2027-01-13",
+   "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1114-WSUAF-AFPMT-135940&external=true&parentUrl=close",
+   "source": "COMMBUYS",
+   "raw": "Bid Solicitation # BD-27-1114-WSUAF-AFPMT-135940 | Bid Solicitation # BD-27-1114-WSUAF-AFPMT-135940 | Organization Name Westfield State University | Blanket # | Blanket # | Buyer Senga Densmore | Description RFP # 2027-010 Strategic Admission Marketing Service | Bid Opening Date 01/13/2027 2:00 PM | Awarded Vendor(s) | Status Sent | Alternate Id",
+   "id": "4fd03fa9bdb2",
+   "added": "2026-12-15",
    "fit": 15,
-   "why": "California marketing services scope with no website work, budget, or platform details."
+   "why": "Strategic admission marketing for a state university is agency-style non-website scope rather than a small studio web project."
   },
   {
    "org": null,
@@ -559,18 +572,6 @@
   },
   {
    "org": null,
-   "title": "Real Estate Residential and Commercial Brokerage and Marketing Services",
-   "location": "Arkansas, USA",
-   "due": "2026-12-14",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245385149/abstract?purchasingGroupId=388529351&origin=1",
-   "source": "BidNet Direct",
-   "id": "3c9b258d433d",
-   "added": "2026-12-09",
-   "fit": 5,
-   "why": "Real estate brokerage and marketing services do not match a web studio."
-  },
-  {
-   "org": null,
    "title": "Digital Billboard and Marketing Services - Cartersville Athletic Complex",
    "location": "Georgia, USA",
    "due": "2027-01-15",
@@ -634,6 +635,34 @@
    "why": "Video control room production is outside web design and build services."
   },
   {
+   "org": "DEPT OF DEFENSE / DEFENSE LOGISTICS AGENCY",
+   "title": "15K HOSES",
+   "location": "Federal, USA",
+   "due": "2026-12-16",
+   "url": "https://sam.gov/opp/64663627a425458c8e5af12e68e2f5ca/view",
+   "source": "SAM.gov",
+   "scope": "THIS SOLICITATION AND ANY SUBSEQUENT AMENDMENTS WILL BE POSTED TO THE SAM WEBSITE: SAM.GOV ELECTRONIC SUBMISSION OF QUOTES IS AVAILABLE THROUGH THE SAM WEBSITE. To be considered for award, if the contractor (awardee) is required to",
+   "type": "Solicitation",
+   "id": "55daa82caa0c",
+   "added": "2026-12-15",
+   "fit": 2,
+   "why": "Federal procurement for hoses with no website scope and no government past performance."
+  },
+  {
+   "org": "DEPT OF DEFENSE / DEFENSE LOGISTICS AGENCY",
+   "title": "GLOVES, WELDING",
+   "location": "Federal, USA",
+   "due": "2026-12-16",
+   "url": "https://sam.gov/opp/f1c289cde55b4af19c97ef30e4515a0d/view",
+   "source": "SAM.gov",
+   "scope": "THIS SOLICITATION AND ANY SUBSEQUENT AMENDMENTS WILL BE POSTED TO THE SAM WEBSITE: SAM.GOV ELECTRONIC SUBMISSION OF QUOTES IS AVAILABLE THROUGH THE SAM WEBSITE. To be considered for award, if the contractor (awardee) is required to",
+   "type": "Solicitation",
+   "id": "514055e7994d",
+   "added": "2026-12-15",
+   "fit": 2,
+   "why": "Federal procurement for welding gloves is non-website scope with no relevant qualifications."
+  },
+  {
    "org": null,
    "title": "Aiken County Detention Center Inmate Communications Services",
    "location": "South Carolina, USA",
@@ -658,6 +687,20 @@
    "added": "2026-12-11",
    "fit": 2,
    "why": "This is a federal uniforms procurement for Mexico City, not a website project, so it falls outside NetClicks' scope, geography, and government experience."
+  },
+  {
+   "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
+   "title": "Gardening Services for the U.S. Consulate General Matamoros, Mexico",
+   "location": "Federal, USA",
+   "due": "2026-12-28",
+   "url": "https://sam.gov/opp/d5194d0b593545e98bbbfda553cb03fd/view",
+   "source": "SAM.gov",
+   "scope": "Please note this solicitation is not ready to be issued as of this date. The Consulate of the United States in Matamoros, Mexico will launch the solicitation on the SAM.gov website when it is available. The anticipated performance",
+   "type": "Presolicitation",
+   "id": "47f230ce5a3e",
+   "added": "2026-12-15",
+   "fit": 1,
+   "why": "Gardening services for a Mexico consulate is non-website work and not even issued yet."
   },
   {
    "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
