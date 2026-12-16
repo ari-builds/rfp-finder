@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T08:40Z",
- "count": 58,
+ "updated": "2026-12-16T05:45Z",
+ "count": 53,
  "rfps": [
   {
    "org": null,
@@ -100,18 +100,6 @@
   },
   {
    "org": null,
-   "title": "Economic Development and Tourism Website Redesign, Support, and Maintenance",
-   "location": "Arizona, USA",
-   "due": "2026-12-15",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444223157195/abstract?purchasingGroupId=700132901&origin=1",
-   "source": "BidNet Direct",
-   "id": "17037d1006a8",
-   "added": "2026-12-09",
-   "fit": 58,
-   "why": "Website redesign and maintenance fits the studio, though the Arizona buyer may require local vendors."
-  },
-  {
-   "org": null,
    "title": "Twogether in Texas Website Maintenance and Support",
    "location": "Texas, USA",
    "due": "2026-12-22",
@@ -133,18 +121,6 @@
    "added": "2026-12-09",
    "fit": 58,
    "why": "Website work for a small-town economic development group fits the studio's skills, but Texas location and unknown budget add risk."
-  },
-  {
-   "org": null,
-   "title": "Website Redesign",
-   "location": "California, USA",
-   "due": "2026-12-15",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245562409/abstract?purchasingGroupId=88020151&origin=1",
-   "source": "BidNet Direct",
-   "id": "58b076facae3",
-   "added": "2026-12-09",
-   "fit": 48,
-   "why": "A straightforward website redesign matches the studio's core work, though California may impose local-vendor rules."
   },
   {
    "org": null,
@@ -184,18 +160,6 @@
   },
   {
    "org": null,
-   "title": "Athletics Digital Platform and Website Solution",
-   "location": "Kentucky, USA",
-   "due": "2026-12-15",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444221723359/abstract?purchasingGroupId=388535751&origin=1",
-   "source": "BidNet Direct",
-   "id": "340941a966db",
-   "added": "2026-12-09",
-   "fit": 42,
-   "why": "Website and platform work for an athletic organization is plausible, but the platform scope and unknown budget add risk."
-  },
-  {
-   "org": null,
    "title": "Redesign and Implementation of the Delaware County Economic Development Website",
    "location": "Ohio, USA",
    "due": "2027-01-08",
@@ -205,18 +169,6 @@
    "added": "2026-12-10",
    "fit": 42,
    "why": "Website redesign fits, but an Ohio county government project likely brings procurement hurdles and no budget is stated."
-  },
-  {
-   "org": null,
-   "title": "ADA External Website Compliance",
-   "location": "Nebraska, USA",
-   "due": "2026-12-15",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444223548633/abstract?purchasingGroupId=388538251&origin=1",
-   "source": "BidNet Direct",
-   "id": "defb7dc08df5",
-   "added": "2026-12-09",
-   "fit": 38,
-   "why": "Website compliance work is relevant, but accessibility remediation may require specialist credentials."
   },
   {
    "org": null,
@@ -307,27 +259,15 @@
   },
   {
    "org": null,
-   "title": "Marketing and Media Services",
-   "location": "Texas, USA",
-   "due": "2026-12-15",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444246224535/abstract?purchasingGroupId=8407551&origin=1",
+   "title": "Strategic Admission Marketing Service",
+   "location": "Massachusetts, USA",
+   "due": "2027-01-13",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444267434120/abstract?purchasingGroupId=12556701&origin=1",
    "source": "BidNet Direct",
-   "id": "69b3989ddde1",
-   "added": "2026-12-09",
-   "fit": 20,
-   "why": "Broad marketing and media services are outside a small web studio's core website focus."
-  },
-  {
-   "org": null,
-   "title": "TOURISM MARKETING SERVICES",
-   "location": "Virginia, USA",
-   "due": "2026-12-15",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444240483582/abstract?purchasingGroupId=182878751&origin=1",
-   "source": "BidNet Direct",
-   "id": "95f05cd734c0",
-   "added": "2026-12-09",
-   "fit": 20,
-   "why": "Tourism marketing is non-website scope and Virginia-based work may require local vendors."
+   "id": "440cd349b0d5",
+   "added": "2026-12-16",
+   "fit": 28,
+   "why": "Massachusetts location helps, but strategic admission marketing is institutional and not clearly a website build."
   },
   {
    "org": null,
@@ -367,6 +307,18 @@
   },
   {
    "org": null,
+   "title": "Marketing and Communications Services - Equine Sports Medicine and Rehabilitation",
+   "location": "Texas, USA",
+   "due": "2027-01-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444266980613/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "23e595a60bc6",
+   "added": "2026-12-16",
+   "fit": 18,
+   "why": "Texas-based marketing and communications work is outside the core region and not clearly a website project."
+  },
+  {
+   "org": null,
    "title": "Communications, Creative and Marketing Services",
    "location": "Texas, USA",
    "due": "2027-11-30",
@@ -401,18 +353,6 @@
    "added": "2026-12-09",
    "fit": 14,
    "why": "Out-of-state marketing services RFP with no stated website component or budget."
-  },
-  {
-   "org": null,
-   "title": "Outreach, education and marketing services as a program Energy Advocate",
-   "location": "Massachusetts, USA",
-   "due": "2026-12-15",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444252636968/abstract?purchasingGroupId=12556701&origin=1",
-   "source": "BidNet Direct",
-   "id": "7c6c87d63ae0",
-   "added": "2026-12-09",
-   "fit": 12,
-   "why": "This is an outreach, education and marketing program role rather than website services."
   },
   {
    "org": null,
