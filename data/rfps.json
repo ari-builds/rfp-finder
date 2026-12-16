@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-16T05:45Z",
- "count": 53,
+ "updated": "2026-12-16T20:27Z",
+ "count": 60,
  "rfps": [
+  {
+   "org": "Town of Concord",
+   "title": "RFP #27-2035 - Library Website Redesign",
+   "location": "Massachusetts, USA",
+   "due": "2027-01-14",
+   "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1255-LB610-LB-136285&external=true&parentUrl=close",
+   "source": "COMMBUYS",
+   "raw": "Bid Solicitation # BD-27-1255-LB610-LB-136285 | Bid Solicitation # BD-27-1255-LB610-LB-136285 | Organization Name Town of Concord | Blanket # | Blanket # | Buyer Amanda Moore | Description RFP #27-2035 - Library Website Redesign | Bid Opening Date 01/14/2027 2:00 PM | Awarded Vendor(s) | Status Sent | Alternate Id",
+   "id": "2d74d28353ef",
+   "added": "2026-12-16",
+   "fit": 90,
+   "why": "A Massachusetts small town library website redesign is squarely in the studio's sweet spot."
+  },
   {
    "org": null,
    "title": "Children\u2019s Trust Comprehensive Website and Communications Services",
@@ -49,6 +62,18 @@
    "added": "2026-12-09",
    "fit": 68,
    "why": "ADA website accessibility remediation for a health association fits the studio's skill set."
+  },
+  {
+   "org": null,
+   "title": "WEBSITE HOST AND REDESIGN SERVICES",
+   "location": "Utah, USA",
+   "due": "2027-02-01",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444267225630/abstract?purchasingGroupId=700137701&origin=1",
+   "source": "BidNet Direct",
+   "id": "de98af95f9d8",
+   "added": "2026-12-16",
+   "fit": 68,
+   "why": "Website hosting and redesign matches the studio's core skills, though the Utah buyer and unknown budget add uncertainty."
   },
   {
    "org": null,
@@ -271,6 +296,18 @@
   },
   {
    "org": null,
+   "title": "KLM - 1265 International Student Recruitment & Marketing Services",
+   "location": "Virginia, USA",
+   "due": "2027-01-28",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444268206454/abstract?purchasingGroupId=182878751&origin=1",
+   "source": "BidNet Direct",
+   "id": "cdd4fa0dd4ac",
+   "added": "2026-12-16",
+   "fit": 25,
+   "why": "International student recruitment marketing is broader than web work and likely needs a larger agency team."
+  },
+  {
+   "org": null,
    "title": "Annual Contract for Marketing Services",
    "location": "Texas, USA",
    "due": "2026-12-17",
@@ -425,6 +462,18 @@
    "added": "2026-12-09",
    "fit": 12,
    "why": "General marketing services are outside a website-focused studio's core scope."
+  },
+  {
+   "org": null,
+   "title": "Agency of Record (AOR) for Integrated Marketing and Communications",
+   "location": "Wisconsin, USA",
+   "due": "2027-01-22",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444268243079/abstract?purchasingGroupId=700140101&origin=1",
+   "source": "BidNet Direct",
+   "id": "bb5a11ad072d",
+   "added": "2026-12-16",
+   "fit": 12,
+   "why": "Agency-of-record integrated marketing is enterprise scope rather than a small studio website project."
   },
   {
    "org": null,
@@ -601,6 +650,48 @@
    "added": "2026-12-15",
    "fit": 2,
    "why": "Federal procurement for welding gloves is non-website scope with no relevant qualifications."
+  },
+  {
+   "org": "DEPT OF DEFENSE / DEFENSE LOGISTICS AGENCY",
+   "title": "POLYCARBONATE, SHEET",
+   "location": "Federal, USA",
+   "due": "2026-12-18",
+   "url": "https://sam.gov/opp/1f1078f9aa7447469690bf5267d20f26/view",
+   "source": "SAM.gov",
+   "scope": "THIS SOLICITATION AND ANY SUBSEQUENT AMENDMENTS WILL BE POSTED TO THE SAM WEBSITE: SAM.GOV ELECTRONIC SUBMISSION OF QUOTES IS AVAILABLE THROUGH THE SAM WEBSITE. To be considered for award, if the contractor (awardee) is required to",
+   "type": "Solicitation",
+   "id": "874c699db21b",
+   "added": "2026-12-16",
+   "fit": 2,
+   "why": "Federal procurement of polycarbonate sheet is not website work and carries government contracting requirements."
+  },
+  {
+   "org": "JUSTICE, DEPARTMENT OF / FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
+   "title": "Residential Reentry Center to include Home Confinement placements for male and female offenders located within Pierce County, Washington. The Home Confinement radius is 200 miles of the facility.",
+   "location": "Federal, USA",
+   "due": "2027-01-20",
+   "url": "https://sam.gov/opp/c8f04a7515bb4acf828f2bf0770cd0c4/view",
+   "source": "SAM.gov",
+   "scope": "This announcement is posted as a Request For Information (RFI) only for an intended upcoming solicitation that will be posted on the SAM.gov website. This RFI is being issued to determine whether or not there are qualified sources that will be abl",
+   "type": "Sources Sought",
+   "id": "571ea58ca3c5",
+   "added": "2026-12-16",
+   "fit": 2,
+   "why": "Federal reentry housing services is outside web design scope and would require government past performance."
+  },
+  {
+   "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF / CENTERS FOR DISEASE CONTROL AND PREVENTION",
+   "title": "Safety, Prevention, Epidemiology, and Education Development for Health Care and Antimicrobial Resistance - SPEED 2027-2032",
+   "location": "Federal, USA",
+   "due": "2027-01-22",
+   "url": "https://sam.gov/opp/a26d1e7d031e4e7da7fdd02419afc2bb/view",
+   "source": "SAM.gov",
+   "scope": "12/16/2026 Update: See link to the SPEED website that includes the 12/9/2026 Presolicitation Webinar slides and video. The website also has other information including FAQs. http://www.cdc.gov/healthcare-associated-infections/php/fun",
+   "type": "Presolicitation",
+   "id": "0cea30658a59",
+   "added": "2026-12-16",
+   "fit": 2,
+   "why": "CDC research and education program is enterprise-scale and not a website project."
   },
   {
    "org": null,
