@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T20:27Z",
- "count": 60,
+ "updated": "2026-12-17T17:35Z",
+ "count": 59,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -14,6 +14,18 @@
    "added": "2026-12-16",
    "fit": 90,
    "why": "A Massachusetts small town library website redesign is squarely in the studio's sweet spot."
+  },
+  {
+   "org": null,
+   "title": "Library Website Redesign",
+   "location": "Massachusetts, USA",
+   "due": "2027-01-14",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444269108336/abstract?purchasingGroupId=12556701&origin=1",
+   "source": "BidNet Direct",
+   "id": "9b6ea63459fa",
+   "added": "2026-12-17",
+   "fit": 85,
+   "why": "A Massachusetts library website redesign is squarely in the small-town web work sweet spot, though budget is unstated."
   },
   {
    "org": null,
@@ -74,18 +86,6 @@
    "added": "2026-12-16",
    "fit": 68,
    "why": "Website hosting and redesign matches the studio's core skills, though the Utah buyer and unknown budget add uncertainty."
-  },
-  {
-   "org": null,
-   "title": "Living Healthy Website Refresh",
-   "location": "Hawaii, USA",
-   "due": "2026-12-16",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444260552811/abstract?purchasingGroupId=845225251&origin=1",
-   "source": "BidNet Direct",
-   "id": "8650d42ae666",
-   "added": "2026-12-09",
-   "fit": 65,
-   "why": "A nonprofit-style website refresh is a strong match if remote work is accepted from Hawaii."
   },
   {
    "org": null,
@@ -453,6 +453,18 @@
   },
   {
    "org": null,
+   "title": "Social Media and Social Marketing Services",
+   "location": "Pennsylvania, USA",
+   "due": "2027-01-18",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444269195513/abstract?purchasingGroupId=88022651&origin=1",
+   "source": "BidNet Direct",
+   "id": "68e02db415e4",
+   "added": "2026-12-17",
+   "fit": 12,
+   "why": "Social media marketing in Pennsylvania is non-website scope outside the MA/NH core region."
+  },
+  {
+   "org": null,
    "title": "Marketing Services",
    "location": "Ohio, USA",
    "due": "2027-01-20",
@@ -474,18 +486,6 @@
    "added": "2026-12-16",
    "fit": 12,
    "why": "Agency-of-record integrated marketing is enterprise scope rather than a small studio website project."
-  },
-  {
-   "org": null,
-   "title": "Destination Media and Marketing Strategy",
-   "location": "Georgia, USA",
-   "due": "2026-12-16",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245356085/abstract?purchasingGroupId=58111501&origin=1",
-   "source": "BidNet Direct",
-   "id": "f426404b0e36",
-   "added": "2026-12-09",
-   "fit": 10,
-   "why": "Media and marketing strategy work is outside the studio's website focus."
   },
   {
    "org": null,
@@ -601,18 +601,6 @@
   },
   {
    "org": null,
-   "title": "Health Department Promotions Campaigns, Graphic Design, PSA/Commercial filming, script development",
-   "location": "Oregon, USA",
-   "due": "2026-12-16",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444210869519/abstract?purchasingGroupId=700131701&origin=1",
-   "source": "BidNet Direct",
-   "id": "ac273c5ed01c",
-   "added": "2026-12-09",
-   "fit": 4,
-   "why": "Campaigns, graphic design, and filming are outside web design scope."
-  },
-  {
-   "org": null,
    "title": "Family Arena Video Production Control Room",
    "location": "Missouri, USA",
    "due": "2027-01-08",
@@ -624,32 +612,32 @@
    "why": "Video control room production is outside web design and build services."
   },
   {
-   "org": "DEPT OF DEFENSE / DEFENSE LOGISTICS AGENCY",
-   "title": "15K HOSES",
+   "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF / CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+   "title": "Limited Source Justification for Medicare Coverage Tools 2.0 (MCT 2.0)",
    "location": "Federal, USA",
-   "due": "2026-12-16",
-   "url": "https://sam.gov/opp/64663627a425458c8e5af12e68e2f5ca/view",
+   "due": null,
+   "url": "https://sam.gov/opp/18e3cbd0ff5f4a679d50f7d75baaad9e/view",
    "source": "SAM.gov",
-   "scope": "THIS SOLICITATION AND ANY SUBSEQUENT AMENDMENTS WILL BE POSTED TO THE SAM WEBSITE: SAM.GOV ELECTRONIC SUBMISSION OF QUOTES IS AVAILABLE THROUGH THE SAM WEBSITE. To be considered for award, if the contractor (awardee) is required to",
-   "type": "Solicitation",
-   "id": "55daa82caa0c",
-   "added": "2026-12-15",
-   "fit": 2,
-   "why": "Federal procurement for hoses with no website scope and no government past performance."
+   "scope": "CMS uses Medicare Coverage Tools 2.0 (MCT 2.0), a suite of digital services that streamline the process of understanding, shopping, and enrolling in Medicare coverage, including Plan Finder, Medigap, Coverage Wizard, PACE, PAP, and SPAP. MCT 2.0 w",
+   "type": "Justification",
+   "id": "58d18a01a906",
+   "added": "2026-12-17",
+   "fit": 4,
+   "why": "Enterprise-scale federal Medicare tools limited-source justification is far beyond a 1-2 person web studio."
   },
   {
-   "org": "DEPT OF DEFENSE / DEFENSE LOGISTICS AGENCY",
-   "title": "GLOVES, WELDING",
+   "org": "JUSTICE, DEPARTMENT OF / FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
+   "title": "Request For Information Re:  Residential Reentry Services within Tarrant County, Texas. Home Confinement within Radius 100 Miles of the Facility",
    "location": "Federal, USA",
-   "due": "2026-12-16",
-   "url": "https://sam.gov/opp/f1c289cde55b4af19c97ef30e4515a0d/view",
+   "due": "2027-01-18",
+   "url": "https://sam.gov/opp/bf05b6a5041542878d1d7a23fe90feb2/view",
    "source": "SAM.gov",
-   "scope": "THIS SOLICITATION AND ANY SUBSEQUENT AMENDMENTS WILL BE POSTED TO THE SAM WEBSITE: SAM.GOV ELECTRONIC SUBMISSION OF QUOTES IS AVAILABLE THROUGH THE SAM WEBSITE. To be considered for award, if the contractor (awardee) is required to",
-   "type": "Solicitation",
-   "id": "514055e7994d",
-   "added": "2026-12-15",
-   "fit": 2,
-   "why": "Federal procurement for welding gloves is non-website scope with no relevant qualifications."
+   "scope": "This announcement is posted as a Request For Information (RFI) only for an intended upcoming solicitation that will be posted on the SAM.gov website. This RFI is being issued to determine whether or not there are qualifie",
+   "type": "Sources Sought",
+   "id": "86c46565c3bf",
+   "added": "2026-12-17",
+   "fit": 3,
+   "why": "Federal RFI for residential reentry services is a non-website social-services scope with no government past performance."
   },
   {
    "org": "DEPT OF DEFENSE / DEFENSE LOGISTICS AGENCY",
