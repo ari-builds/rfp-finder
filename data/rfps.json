@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T17:35Z",
- "count": 59,
+ "updated": "2026-12-18T16:40Z",
+ "count": 57,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -41,6 +41,18 @@
   },
   {
    "org": null,
+   "title": "Cedar City Website Redesign and Hosting",
+   "location": "Utah, USA",
+   "due": "2027-02-01",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444269588859/abstract?purchasingGroupId=700137701&origin=1",
+   "source": "BidNet Direct",
+   "id": "c30714517eea",
+   "added": "2026-12-18",
+   "fit": 75,
+   "why": "Small-city website redesign and hosting fits the studio's core skills, though the Utah location and unknown budget add some risk."
+  },
+  {
+   "org": null,
    "title": "Web Design, Development, and Maintenance Services",
    "location": "Pennsylvania, USA",
    "due": "2027-02-16",
@@ -62,18 +74,6 @@
    "added": "2026-12-09",
    "fit": 70,
    "why": "Website and digital marketing management in nearby Connecticut fits the studio's capabilities and target client size."
-  },
-  {
-   "org": null,
-   "title": "HPHA ADA Website Accessibility",
-   "location": "Hawaii, USA",
-   "due": "2026-12-17",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444259335266/abstract?purchasingGroupId=845225251&origin=1",
-   "source": "BidNet Direct",
-   "id": "395132a09362",
-   "added": "2026-12-09",
-   "fit": 68,
-   "why": "ADA website accessibility remediation for a health association fits the studio's skill set."
   },
   {
    "org": null,
@@ -308,18 +308,6 @@
   },
   {
    "org": null,
-   "title": "Annual Contract for Marketing Services",
-   "location": "Texas, USA",
-   "due": "2026-12-17",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444245689232/abstract?purchasingGroupId=8407551&origin=1",
-   "source": "BidNet Direct",
-   "id": "37dd014b2d8a",
-   "added": "2026-12-09",
-   "fit": 18,
-   "why": "Ongoing marketing services are not the studio's website specialty and may require local presence."
-  },
-  {
-   "org": null,
    "title": "Virginia Seafood Integrated Marketing and Communications Services",
    "location": "Virginia, USA",
    "due": "2026-12-18",
@@ -378,30 +366,6 @@
    "added": "2026-12-15",
    "fit": 15,
    "why": "Strategic admission marketing for a state university is agency-style non-website scope rather than a small studio web project."
-  },
-  {
-   "org": null,
-   "title": "Fire Marketing Services",
-   "location": "California, USA",
-   "due": "2026-12-17",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444238701674/abstract?purchasingGroupId=88020151&origin=1",
-   "source": "BidNet Direct",
-   "id": "1f9c3fdf3736",
-   "added": "2026-12-09",
-   "fit": 14,
-   "why": "Out-of-state marketing services RFP with no stated website component or budget."
-  },
-  {
-   "org": null,
-   "title": "Marketing and Daily Events Calendar Software",
-   "location": "Virginia, USA",
-   "due": "2026-12-17",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444231075557/abstract?purchasingGroupId=182878751&origin=1",
-   "source": "BidNet Direct",
-   "id": "d36931829f71",
-   "added": "2026-12-09",
-   "fit": 12,
-   "why": "Calendar software and marketing is a product build rather than a small-business website project."
   },
   {
    "org": null,
@@ -489,18 +453,6 @@
   },
   {
    "org": null,
-   "title": "Digital Advertising & Marketing Services",
-   "location": "South Carolina, USA",
-   "due": "2026-12-17",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444238961274/abstract?purchasingGroupId=182877551&origin=1",
-   "source": "BidNet Direct",
-   "id": "eccbeb9ad93b",
-   "added": "2026-12-09",
-   "fit": 10,
-   "why": "Digital advertising and marketing services are not website build work."
-  },
-  {
-   "org": null,
    "title": "Strategic Marketing & Graphic Design Services for the Water Conservation Division",
    "location": "Montana, USA",
    "due": "2026-12-21",
@@ -522,18 +474,6 @@
    "added": "2026-12-09",
    "fit": 10,
    "why": "Printing, graphic design, and mailing services are largely non-website scope."
-  },
-  {
-   "org": null,
-   "title": "On-Call Cultural Artists, Event Production & Marketing Services",
-   "location": "Connecticut, USA",
-   "due": "2026-12-17",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444251863591/abstract?purchasingGroupId=700142501&origin=1",
-   "source": "BidNet Direct",
-   "id": "d7317ac3000d",
-   "added": "2026-12-09",
-   "fit": 8,
-   "why": "On-call artists, event production and marketing is outside the studio's website-focused scope."
   },
   {
    "org": null,
@@ -626,6 +566,20 @@
    "why": "Enterprise-scale federal Medicare tools limited-source justification is far beyond a 1-2 person web studio."
   },
   {
+   "org": "TRANSPORTATION, DEPARTMENT OF / FEDERAL AVIATION ADMINISTRATION",
+   "title": "Market Survey-Asbestos Abatement Services-Mike Monroney Aeronautical Center",
+   "location": "Federal, USA",
+   "due": "2027-01-12",
+   "url": "https://sam.gov/opp/4ad8ac86f72b42f6ae623a08b500df16/view",
+   "source": "SAM.gov",
+   "scope": "This is a market survey for a follow-on requirement to perform Asbestos Abatement Services for the Federal Aviation Administration. Vendors are encouraged to review this announcement on the System for Award Management (SAM) Website at https://sam.",
+   "type": "Sources Sought",
+   "id": "a22bd42d65be",
+   "added": "2026-12-18",
+   "fit": 3,
+   "why": "Federal asbestos abatement work is outside web design and would require certifications and insurance."
+  },
+  {
    "org": "JUSTICE, DEPARTMENT OF / FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
    "title": "Request For Information Re:  Residential Reentry Services within Tarrant County, Texas. Home Confinement within Radius 100 Miles of the Facility",
    "location": "Federal, USA",
@@ -652,6 +606,34 @@
    "added": "2026-12-16",
    "fit": 2,
    "why": "Federal procurement of polycarbonate sheet is not website work and carries government contracting requirements."
+  },
+  {
+   "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF / CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+   "title": "Prescription Drug Ecosystem Model Monitoring Contract",
+   "location": "Federal, USA",
+   "due": "2027-01-15",
+   "url": "https://sam.gov/opp/38a4b06439a64360a68682129782111b/view",
+   "source": "SAM.gov",
+   "scope": "Prescription Drug Ecosystem Model Monitoring Contract THIS IS NOT A FORMAL REQUEST FOR PROPOSAL (RFP) AND DOES NOT COMMIT THE CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS) TO AWARD A TASK ORDER NOW OR IN THE",
+   "type": "Sources Sought",
+   "id": "f48eb77e9e93",
+   "added": "2026-12-18",
+   "fit": 2,
+   "why": "Enterprise federal drug-monitoring contract with no website scope and no formal RFP."
+  },
+  {
+   "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF / CENTERS FOR MEDICARE AND MEDICAID SERVICES",
+   "title": "Prescription Drug Ecosystem Model Payment Methodology and Operations Services",
+   "location": "Federal, USA",
+   "due": "2027-01-15",
+   "url": "https://sam.gov/opp/70e7c0749951420ab67fb1e26e7a951f/view",
+   "source": "SAM.gov",
+   "scope": "Prescription Drug Ecosystem Model Payment Methodology and Operations Services THIS IS NOT A FORMAL REQUEST FOR PROPOSAL (RFP) AND DOES NOT COMMIT THE CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS) TO AWARD A TASK ORDER",
+   "type": "Sources Sought",
+   "id": "d1f620938b4f",
+   "added": "2026-12-18",
+   "fit": 2,
+   "why": "Enterprise federal payment-operations contract with no website scope and no formal RFP."
   },
   {
    "org": "JUSTICE, DEPARTMENT OF / FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
