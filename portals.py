@@ -128,9 +128,27 @@ def sam():
             out[x['_id']]={'org':org,'title':t,'location':'Federal, USA','due':d,'url':f"https://sam.gov/opp/{x['_id']}/view",'source':'SAM.gov','type':(x.get('type') or {}).get('value')}
         time.sleep(1)
     print('sam',len(out));return list(out.values())
+def alberta_apc():
+    """Alberta Purchasing Connection JSON API (see module docstring). Plain requests, no browser."""
+    out={}
+    for q in ['web site','web design','website redesign','website development','graphic design','communications','marketing','branding']:
+        body={'filter':{'postDateRange':'withinPast30Days','closeDateRange':'withinNext30Days','deliveryRegion':'','status':[],'categories':[],'opportunityTypes':[],'solicitationTypes':[],'unspsc':[],'organizations':[]},'query':q}
+        j=_post('https://purchasing.alberta.ca/api/opportunity/search',body)
+        if not j: continue
+        try: vals=j.json().get('values') or []
+        except Exception: continue
+        for x in vals:
+            ref=x.get('referenceNumber') or x.get('id')
+            if not ref: continue
+            close=(x.get('closeDateTime') or '')[:10] or None
+            out[ref]={'org':x.get('contractingOrganization'),'title':x.get('title') or x.get('shortTitle'),'sector':'government',
+              'location':'Alberta, Canada','due':close,'url':'https://purchasing.alberta.ca/posting/'+ref,
+              'scope':' '.join((x.get('projectDescription') or '').split())[:400],'source':'Alberta APC'}
+        print('apc',q,len(vals),flush=True);time.sleep(1)
+    print('alberta_apc',len(out));return list(out.values())
 def all_portals():
     items=[]
-    for f in (sam,bidnet,commbuys):
+    for f in (sam,alberta_apc,bidnet,commbuys):
         try: items+=f()
         except Exception as e: print(f.__name__,'fail',e)
     rel=[i for i in items if i.get('title') and KW.search((i.get('title') or '')+' '+(i.get('scope') or '')+' '+(i.get('raw') or ''))]
