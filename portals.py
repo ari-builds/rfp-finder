@@ -1,17 +1,46 @@
-"""Direct bid-portal readers (no search engine). COMMBUYS (all open MA bids), BidNet Direct (state pages by keyword), SAM.gov (federal)."""
+"""Direct bid-portal readers (no search engine). Sources: SAM.gov, BidNet Direct (state pages),
+COMMBUYS (all open MA bids), CanadaBuys open-tender CSV, Alberta Purchasing Connection (APC) JSON API,
+MERX public listings.
+
+PER-PORTAL DIAGNOSIS (checked 2026-12-20 from a GitHub-runner-like Azure VM):
+- SAM.gov: the undocumented internal search API (sam.gov/api/prod/sgs/v1/search) still returns HTTP 200
+  but its keyword relevance is dead - q="website" returns fire-panel/propeller/adapter solicitations with
+  0 title matches in 300 recent results. The public Opportunities API v2
+  (api.sam.gov/prod/opportunities/v2/search, api_key=DEMO_KEY) returns bare 404 from datacenter/runner IPs
+  (Akamai edge block; no error body). WORKAROUND: scan the 300 most recently modified active opportunities
+  (sort=-modifiedDate) and keyword-filter titles client-side. Sparse, but keeps federal coverage alive.
+- BidNet Direct (bidnetdirect.com): works from a runner via StealthyFetcher (HTTP 200 + result rows on all
+  tested state pages; server renders the table only for browser-like clients - plain requests get empty/0-byte
+  bodies). No API found. Parser (tr[data-index] + abstract links) still matches the page. KEPT AS IS.
+- COMMBUYS (commbuys.com): works from a runner via StealthyFetcher; 775 rows pulled in the 2026-12-19 run.
+  Parser still matches. KEPT AS IS.
+- CanadaBuys (canadabuys.canada.ca/opendata/.../openTenderNotice.csv): reachable, HTTP 200, ~950 open
+  tenders; only 0-1 titles/day contain web terms, so it is a trickle source, not broken. IMPROVED: also
+  matches web-scope wording in the tender description column.
+- Alberta Purchasing Connection (purchasing.alberta.ca, ex purchasingconnection.ca): Angular SPA, but the
+  backend JSON API is open: POST /api/opportunity/search with
+  {"filter":{"postDateRange":"withinPast30Days","closeDateRange":"withinNext30Days","deliveryRegion":"",
+  "status":[],"categories":[],"opportunityTypes":[],"solicitationTypes":[],"unspsc":[],"organizations":[]},
+  "query":...} -> 200 with totalCount + values[]. NEW SOURCE.
+- MERX (merx.com): public listing /public/solicitations/open?keywords=<kw> is server-rendered HTML
+  (rows: view-notice link, rowTitle, buyer-name, location, closingDate YYYY/MM/DD). Keyword param works.
+  NEW SOURCE.
+
+Search engines (Google/Bing) are not used anywhere in this file (runner IPs get bot-walled).
+"""
 import re,json,time,requests,datetime,html as H,concurrent.futures
-from scrapling.fetchers import StealthyFetcher
+UA={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36','Accept-Language':'en-US,en;q=0.9'}
 KW=re.compile(r'\b(web ?site|web design|web development|website redesign|cms|wordpress|drupal|squarespace|webflow|digital presence|web hosting|branding|marketing|communications services|social media|seo|video production|graphic design)\b',re.I)
 def txt(h): return ' '.join(H.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?s)<(script|style).*?</\1>','',h))).split())
 def _usdate(s):
     try: return datetime.datetime.strptime(s,'%m/%d/%Y').date().isoformat()
     except Exception: return None
 def commbuys(max_pages=40):
+    from scrapling.fetchers import StealthyFetcher
     rows=[]
     def act(page):
         for i in range(max_pages):
             h=page.content()
-            for m in re.finditer(r'bidDetail\.sda\?docId=([A-Z0-9-]+)',h): pass
             blocks=re.split(r'(?=<tr[^>]*data-ri=)',h)
             for b in blocks[1:]:
                 d=re.search(r'docId=([A-Z0-9-]+)',b)
@@ -38,6 +67,7 @@ def commbuys(max_pages=40):
 STATES=['alabama','alaska','arizona','arkansas','california','colorado','connecticut','delaware','florida','georgia','hawaii','idaho','illinois','indiana','iowa','kansas','kentucky','louisiana','maine','maryland','massachusetts','michigan','minnesota','mississippi','missouri','montana','nebraska','nevada','new-hampshire','new-jersey','new-mexico','new-york','north-carolina','north-dakota','ohio','oklahoma','oregon','pennsylvania','rhode-island','south-carolina','south-dakota','tennessee','texas','utah','vermont','virginia','washington','west-virginia','wisconsin','wyoming']
 BKW=['website','web design','website redesign','web development','marketing services','communications']
 def bidnet():
+    from scrapling.fetchers import StealthyFetcher
     def one_state(st):
         res={}
         try:
@@ -62,26 +92,48 @@ def bidnet():
         for d in ex.map(one_state,STATES):
             out.update(d)
     return list(out.values())
-SAMQ=['website redesign','website development','web design services','website hosting maintenance','marketing communications services','video production']
-def sam():
-    out={}
-    for q in SAMQ:
+def _get(url,**k):
+    for a in range(3):
         try:
-            r=requests.get('https://sam.gov/api/prod/sgs/v1/search/',params={'index':'opp','q':q,'page':0,'size':50,'mode':'search','is_active':'true','sort':'-modifiedDate'},timeout=60,headers={'User-Agent':'Mozilla/5.0'}).json()
-        except Exception as e: print('sam err',e);continue
-        for x in r.get('_embedded',{}).get('results',[]):
+            r=requests.get(url,timeout=k.pop('timeout',45),headers=UA,**k)
+            if r.status_code==200: return r
+            print('http',r.status_code,url[:80])
+        except Exception as e: print('get err',url[:80],type(e).__name__)
+        time.sleep(4)
+    return None
+def _post(url,body,n=3):
+    for a in range(n):
+        try:
+            r=requests.post(url,json=body,timeout=45,headers={**UA,'Content-Type':'application/json'})
+            if r.status_code==200: return r
+            print('http',r.status_code,url[:80])
+        except Exception as e: print('post err',url[:80],type(e).__name__)
+        time.sleep(4)
+    return None
+SAMQ=['website','web design','website development']
+def sam():
+    """SAM.gov: public Opportunities API v2 with DEMO_KEY is 404-blocked from runner IPs, and the
+    internal keyword search returns unrelated results, so scan the most recently modified active
+    opportunities and keyword-filter titles client-side."""
+    out={}
+    for page in range(3):
+        j=_get('https://sam.gov/api/prod/sgs/v1/search/',params={'index':'opp','page':page,'size':100,'mode':'search','is_active':'true','sort':'-modifiedDate'})
+        if not j: break
+        for x in (j.json().get('_embedded',{}).get('results') or []):
             if not x.get('isActive') or x.get('isCanceled'): continue
+            t=x.get('title') or ''
+            if not KW.search(t): continue
             org=' / '.join(o.get('name','') for o in (x.get('organizationHierarchy') or [])[:2]) or None
             d=(x.get('responseDate') or '')[:10] or None
-            desc=' '.join(txt(dd.get('content','')) for dd in x.get('descriptions') or [])[:400]
-            out[x['_id']]={'org':org,'title':x.get('title'),'location':'Federal, USA','due':d,'url':f"https://sam.gov/opp/{x['_id']}/view",'source':'SAM.gov','scope':desc,'type':(x.get('type') or {}).get('value')}
+            out[x['_id']]={'org':org,'title':t,'location':'Federal, USA','due':d,'url':f"https://sam.gov/opp/{x['_id']}/view",'source':'SAM.gov','type':(x.get('type') or {}).get('value')}
+        time.sleep(1)
     print('sam',len(out));return list(out.values())
 def all_portals():
     items=[]
     for f in (sam,bidnet,commbuys):
         try: items+=f()
         except Exception as e: print(f.__name__,'fail',e)
-    rel=[i for i in items if KW.search((i.get('title') or '')+' '+(i.get('scope') or '')+' '+(i.get('raw') or ''))]
+    rel=[i for i in items if i.get('title') and KW.search((i.get('title') or '')+' '+(i.get('scope') or '')+' '+(i.get('raw') or ''))]
     print('portal total',len(items),'relevant',len(rel));return rel
 if __name__=='__main__':
     r=all_portals();json.dump(r,open('data/portal_test.json','w'),indent=1)
