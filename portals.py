@@ -110,7 +110,6 @@ def _post(url,body,n=3):
         except Exception as e: print('post err',url[:80],type(e).__name__)
         time.sleep(4)
     return None
-SAMQ=['website','web design','website development']
 def sam():
     """SAM.gov: public Opportunities API v2 with DEMO_KEY is 404-blocked from runner IPs, and the
     internal keyword search returns unrelated results, so scan the most recently modified active
