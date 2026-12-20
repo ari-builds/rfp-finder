@@ -146,9 +146,36 @@ def alberta_apc():
               'scope':' '.join((x.get('projectDescription') or '').split())[:400],'source':'Alberta APC'}
         print('apc',q,len(vals),flush=True);time.sleep(1)
     print('alberta_apc',len(out));return list(out.values())
+def merx(max_pages_per_kw=2):
+    """MERX public open-solicitations listing, server-rendered (see module docstring)."""
+    out={}
+    for kw in ['website','web site','web design','website redesign','marketing','graphic design']:
+        for pg in range(1,max_pages_per_kw+1):
+            r=_get('https://www.merx.com/public/solicitations/open',params={'pageNumber':pg,'keywords':kw})
+            if not r: break
+            h=r.text
+            rows=re.split(r'(?i)<tr[^>]*>',h)[1:]
+            got=0
+            for row in rows:
+                a=re.search(r'href="(/public/supplier/interception/view-notice/\d+[^"]*)"',row)
+                if not a: continue
+                got+=1
+                nid=re.search(r'view-notice/(\d+)',a.group(1)).group(1)
+                title=re.search(r'(?s)<span class="rowTitle">\s*(.*?)</span>',row)
+                org=re.search(r'(?s)<span class="buyer-name">\s*(.*?)</span>',row)
+                loc=re.search(r'(?s)<span class="location">\s*(.*?)</span>',row)
+                close=re.search(r'(?s)<span class="closingDate[^"]*">.*?<span class="dateValue">\s*(\d{4}/\d{2}/\d{2})',row)
+                loc=(txt(loc.group(1)) if loc else '').replace(', CAN','').strip()
+                out[nid]={'org':txt(org.group(1)) if org else None,'title':txt(title.group(1)) if title else None,
+                  'sector':'government','location':loc+', Canada','due':close.group(1).replace('/','-') if close else None,
+                  'url':'https://www.merx.com'+H.unescape(a.group(1)),'source':'MERX'}
+            print('merx',kw,pg,got,flush=True)
+            if got<20: break  # last page
+            time.sleep(1)
+    print('merx total',len(out));return list(out.values())
 def all_portals():
     items=[]
-    for f in (sam,alberta_apc,bidnet,commbuys):
+    for f in (sam,alberta_apc,merx,bidnet,commbuys):
         try: items+=f()
         except Exception as e: print(f.__name__,'fail',e)
     rel=[i for i in items if i.get('title') and KW.search((i.get('title') or '')+' '+(i.get('scope') or '')+' '+(i.get('raw') or ''))]
