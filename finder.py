@@ -72,9 +72,12 @@ def canadabuys():
     out=[]
     try:
         r=requests.get('https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv',timeout=120)
+        # DIAG 2026-12-20: CSV reachable (HTTP 200, ~950 open tenders) but only 0-1 titles/day carry web
+        # terms, so also catch website-scope wording in the tender description column.
+        CBDESC=re.compile(r'(website|web site).{0,120}(redesign|design|development|refresh|rebuild|migration|upgrade|remediation|hosting)|(redesign|development|refresh|rebuild|migration|upgrade|remediation|hosting).{0,120}(website|web site)|new (web ?site)|(cms|drupal|wordpress).{0,60}web ?site',re.I)
         for x in csv.DictReader(io.StringIO(r.content.decode('utf-8-sig','ignore'))):
             t=x.get('title-titre-eng','')
-            if not WEB.search(t):continue
+            if not (WEB.search(t) or CBDESC.search((x.get('tenderDescription-descriptionAppelOffres-eng') or '')[:900])):continue
             d=(x.get('tenderClosingDate-appelOffresDateCloture') or '')[:10]
             out.append({'org':x.get('contractingEntityName-nomEntitContractante-eng'),'title':t,'sector':'government','location':(x.get('contractingEntityAddressCity-entiteContractanteAdresseVille-eng') or '')+', '+(x.get('contractingEntityAddressProvince-entiteContractanteAdresseProvince-eng') or '')+', Canada','budget':None,'budget_est':None,'due':d or None,'scope':(x.get('tenderDescription-descriptionAppelOffres-eng') or '')[:300],'platform':None,'requirements':x.get('tradeAgreements-accordsCommerciaux-eng'),'contact':x.get('contactInfoEmail-informationsContactCourriel'),'url':x.get('noticeURL-URLavis-eng') or 'https://canadabuys.canada.ca','source':'CanadaBuys'})
     except Exception as e: print('canadabuys err',e)
