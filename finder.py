@@ -4,16 +4,20 @@ Sources: US state/town/nonprofit portals + CanadaBuys open tender CSV + Bing (vi
 NVIDIA reads each page and extracts website RFPs. Output: data/rfps.json"""
 import os,re,json,csv,io,datetime,hashlib,subprocess,tempfile,urllib.parse,requests,time
 from scrapling.fetchers import Fetcher, StealthyFetcher
-NV=os.environ['NVIDIA_API_KEY'];MODEL=os.environ.get('NV_MODEL','minimaxai/minimax-m3.1-flash')
+NV=os.environ['NVIDIA_API_KEY']
+# DIAG 2026-12-19: minimaxai/minimax-m3.1-flash backend hangs -> read timeout every call (3x240s wasted, no fit scores).
+# qwen/qwen4-35b-a3b answers in ~7s with clean JSON (tested 2026-12-20). Override with NV_MODEL env var.
+MODELS=[os.environ.get('NV_MODEL') or 'qwen/qwen4-35b-a3b','z-ai/glm-5.3-flash','nvidia/nemotron-3.5-lightning-30b-a3b']
 TODAY=datetime.date.today()
 WEB=re.compile(r'\b(web ?site|web design|web development|website redesign|cms|wordpress|drupal|squarespace|webflow|digital presence|site web)\b',re.I)
 def nv(prompt,maxtok=3000):
-    for a in range(3):
-        try:
-            r=requests.post('https://integrate.api.nvidia.com/v1/chat/completions',headers={'Authorization':'Bearer '+NV},json={'model':MODEL,'messages':[{'role':'user','content':prompt}],'temperature':0.1,'max_tokens':maxtok},timeout=240)
-            r.raise_for_status();c=r.json()['choices'][0]['message']['content'] or ''
-            return re.sub(r'(?s)<think>.*?</think>','',c).strip()
-        except Exception as e: print('nv err',e);time.sleep(5)
+    for mdl in MODELS:
+        for a in range(2):
+            try:
+                r=requests.post('https://integrate.api.nvidia.com/v1/chat/completions',headers={'Authorization':'Bearer '+NV},json={'model':mdl,'messages':[{'role':'user','content':prompt}],'temperature':0.1,'max_tokens':maxtok},timeout=120)
+                r.raise_for_status();c=r.json()['choices'][0]['message']['content'] or ''
+                return re.sub(r'(?s)<think>.*?</think>','',c).strip()
+            except Exception as e: print('nv err',mdl,a,e);time.sleep(3)
     return ''
 def jparse(t):
     m=re.search(r'(?s)\[.*\]',t)
