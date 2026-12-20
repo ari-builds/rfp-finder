@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T15:58Z",
- "count": 57,
+ "updated": "2026-12-20T04:50Z",
+ "count": 76,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -148,6 +148,45 @@
    "why": "Website work for a small-town economic development group fits the studio's skills, but Texas location and unknown budget add risk."
   },
   {
+   "org": "City of Regina",
+   "title": "Tourism Regina Website Services",
+   "sector": "government",
+   "location": "Saskatchewan, Canada",
+   "due": "2027-01-12",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444246993108?origin=0",
+   "source": "MERX",
+   "id": "a98433fc710b",
+   "added": "2026-12-20",
+   "fit": 58,
+   "why": "Municipal tourism website work is a good scope fit, though no government past performance may hurt."
+  },
+  {
+   "org": "Regina School Division No. 4",
+   "title": "Expand competition details Website Design, Development and Hosting Services",
+   "sector": "government",
+   "location": "Saskatchewan, Canada",
+   "due": "2026-12-21",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444252100632?origin=0",
+   "source": "MERX",
+   "id": "c83f0536872a",
+   "added": "2026-12-20",
+   "fit": 57,
+   "why": "School division website design, development and hosting is squarely in their wheelhouse."
+  },
+  {
+   "org": "Government of New Brunswick",
+   "title": "WordPress Website Hosting and Support Services - NB",
+   "sector": "government",
+   "location": "New Brunswick, Canada",
+   "due": "2027-01-05",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444256421263?origin=0",
+   "source": "MERX",
+   "id": "8d4331c9c43f",
+   "added": "2026-12-20",
+   "fit": 55,
+   "why": "WordPress hosting and support matches their stack, but provincial procurement rules may favor established vendors."
+  },
+  {
    "org": null,
    "title": "Weidner Center Marketing Services",
    "location": "Wisconsin, USA",
@@ -208,6 +247,19 @@
    "why": "Website redesign is relevant but integrated platform work in California suggests larger scale and possible local bidding."
   },
   {
+   "org": "BC Financial Services Authority",
+   "title": "ON-0002495 - BCFSA Website and AI-Enabled Services Design",
+   "sector": "government",
+   "location": "British Columbia, Canada",
+   "due": "2027-01-04",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444269258115?origin=0",
+   "source": "MERX",
+   "id": "149b730bca95",
+   "added": "2026-12-20",
+   "fit": 38,
+   "why": "Website design plus AI services for a provincial regulator suggests larger scale and heavier requirements."
+  },
+  {
    "org": "City of Taunton",
    "title": "Marketing & PR Consulting Services",
    "location": "Massachusetts, USA",
@@ -219,6 +271,18 @@
    "added": "2026-12-09",
    "fit": 38,
    "why": "Small Massachusetts town is a good client type, but the scope is broad marketing and PR rather than web build."
+  },
+  {
+   "org": null,
+   "title": "DNN Website Maintenance & Support",
+   "location": "Pennsylvania, USA",
+   "due": "2027-01-14",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444270556053/abstract?purchasingGroupId=88022651&origin=1",
+   "source": "BidNet Direct",
+   "id": "c3f817e32824",
+   "added": "2026-12-19",
+   "fit": 38,
+   "why": "Website maintenance fits the studio, but DNN is not a platform they specialize in."
   },
   {
    "org": "Bridgewater State University",
@@ -295,6 +359,19 @@
    "why": "Massachusetts location helps, but strategic admission marketing is institutional and not clearly a website build."
   },
   {
+   "org": "City of Prince Rupert",
+   "title": "RFP 26-0801 City of Prince Rupert Resident Attraction Marketing Campaign",
+   "sector": "government",
+   "location": "British Columbia, Canada",
+   "due": "2027-01-26",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444268090334?origin=0",
+   "source": "MERX",
+   "id": "2367efefcc14",
+   "added": "2026-12-20",
+   "fit": 25,
+   "why": "Small-town attraction campaign is a good client type but the scope is marketing, not websites."
+  },
+  {
    "org": null,
    "title": "KLM - 1265 International Student Recruitment & Marketing Services",
    "location": "Virginia, USA",
@@ -305,6 +382,32 @@
    "added": "2026-12-16",
    "fit": 25,
    "why": "International student recruitment marketing is broader than web work and likely needs a larger agency team."
+  },
+  {
+   "org": "Town of Smithers",
+   "title": "RFP#AIR2026-01 Marketing Services for The Smithers Regional Airport",
+   "sector": "government",
+   "location": "British Columbia, Canada",
+   "due": "2027-01-19",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444268140669?origin=0",
+   "source": "MERX",
+   "id": "991f4c68a17c",
+   "added": "2026-12-20",
+   "fit": 22,
+   "why": "Small town client fits, but airport marketing services skew to promotion rather than the WordPress sites we build."
+  },
+  {
+   "org": "City of Prince George",
+   "title": "P26-112 Economic Development Marketing and Advertising Services",
+   "sector": "government",
+   "location": "British Columbia, Canada",
+   "due": "2027-01-08",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444254251746?origin=0",
+   "source": "MERX",
+   "id": "333425584dc1",
+   "added": "2026-12-20",
+   "fit": 20,
+   "why": "Small city economic development campaign is a modest budget but advertising-led rather than website work."
   },
   {
    "org": null,
@@ -343,6 +446,19 @@
    "why": "Communications, creative and marketing work is non-website scope and likely too broad for a two-person studio."
   },
   {
+   "org": "Regional District of Nanaimo",
+   "title": "26-044 Behaviour Change and Social Marketing Campaign for Solid Waste",
+   "sector": "government",
+   "location": "British Columbia, Canada",
+   "due": "2027-01-08",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444255715985?origin=0",
+   "source": "MERX",
+   "id": "ef9ccfca07d0",
+   "added": "2026-12-20",
+   "fit": 15,
+   "why": "Behaviour change social marketing campaign is non-website scope for a Canadian public sector client."
+  },
+  {
    "org": "Westfield State University",
    "title": "RFP # 2027-010 Strategic Admission Marketing Service",
    "location": "Massachusetts, USA",
@@ -354,6 +470,31 @@
    "added": "2026-12-15",
    "fit": 15,
    "why": "Strategic admission marketing for a state university is agency-style non-website scope rather than a small studio web project."
+  },
+  {
+   "org": null,
+   "title": "On-Call Cultural Artists, Event Production & Marketing Services",
+   "location": "Connecticut, USA",
+   "due": "2027-01-14",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444251863591/abstract?purchasingGroupId=700142501&origin=1",
+   "source": "BidNet Direct",
+   "id": "d7317ac3000d",
+   "added": "2026-12-19",
+   "fit": 15,
+   "why": "Arts and event production services, not website work, and likely favors local Connecticut vendors."
+  },
+  {
+   "org": "Canada Lands Company Limited (CLC)",
+   "title": "Creative and Graphic Design Services",
+   "sector": "government",
+   "location": "Ontario, Canada",
+   "due": "2026-12-22",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/22785019260?origin=0",
+   "source": "MERX",
+   "id": "cce158326ea3",
+   "added": "2026-12-20",
+   "fit": 12,
+   "why": "Crown corporation graphic design retainer is non-website scope and unlikely to favour a small US shop."
   },
   {
    "org": null,
@@ -440,6 +581,19 @@
    "why": "Agency-of-record integrated marketing is enterprise scope rather than a small studio website project."
   },
   {
+   "org": "SkilledTradesBC",
+   "title": "Various Communications, Marketing and Engagement Services",
+   "sector": "government",
+   "location": "British Columbia, Canada",
+   "due": "2028-03-23",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/443457384210?origin=0",
+   "source": "MERX",
+   "id": "fee1a357296a",
+   "added": "2026-12-20",
+   "fit": 12,
+   "why": "Broad Canadian government communications agency scope with no website focus and no past performance to draw on."
+  },
+  {
    "org": null,
    "title": "Strategic Marketing & Graphic Design Services for the Water Conservation Division",
    "location": "Montana, USA",
@@ -450,6 +604,19 @@
    "added": "2026-12-09",
    "fit": 10,
    "why": "Marketing and graphic design for a state water division is not website work."
+  },
+  {
+   "org": "Invest Alberta Corporation",
+   "title": "Marketing and Communication Strategic Development Services",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2026-12-23",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444228918023?origin=0",
+   "source": "MERX",
+   "id": "198b95878669",
+   "added": "2026-12-20",
+   "fit": 10,
+   "why": "Provincial crown corporation seeking strategic marketing development, far outside a small web studio's scope."
   },
   {
    "org": null,
@@ -476,6 +643,19 @@
    "why": "Media relations and marketing representation is not website work."
   },
   {
+   "org": "Department of National Defence (DND)",
+   "title": "NPP \u2013 S6223909 - THS SA \u2013 One (1) Computer Website Support. Temporary Help Services against the Supply Arrangement for the National Capital Region (NCR).",
+   "sector": "government",
+   "location": "Ontario, Canada",
+   "due": "2026-12-21",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/22785021005?origin=0",
+   "source": "MERX",
+   "id": "cbbbf502aa4e",
+   "added": "2026-12-20",
+   "fit": 8,
+   "why": "Defence temporary help supply arrangement requires staffing credentials and clearances they lack."
+  },
+  {
    "org": null,
    "title": "Social Media Customer Service and After-Hours Coverage",
    "location": "Texas, USA",
@@ -500,6 +680,20 @@
    "why": "Billboard and marketing services are non-website scope."
   },
   {
+   "org": "Health Shared Services Provincial Health Corporation",
+   "title": "Health Shared Services Provincial Health Corporation - Negotiated Request for Proposal - RFQ Social Media management solution",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2027-01-15",
+   "url": "https://purchasing.alberta.ca/posting/AB-2026-07988",
+   "scope": "HSS manages a large landscape of social media accounts across multiple areas of the province\u2019s health ecosystem. To coordinate these activities, HSS uses an enterprise level social media management tool that integrates all aspects of social media operations. Social media and Story hub team manages more than 50 social media accounts. Its use spans the full scope of social media management, includin",
+   "source": "Alberta APC",
+   "id": "e6f39edbe385",
+   "added": "2026-12-20",
+   "fit": 5,
+   "why": "Enterprise-scale social media tooling for a provincial health authority, far beyond a two-person studio."
+  },
+  {
    "org": "DEPT OF DEFENSE / DEPT OF THE ARMY",
    "title": "Training and Simulation Marketplace",
    "location": "Federal, USA",
@@ -512,6 +706,19 @@
    "added": "2026-12-10",
    "fit": 5,
    "why": "This federal .mil-only marketplace project is enterprise-scale and mismatched to a small studio without government experience."
+  },
+  {
+   "org": "Alberta Securities Commission",
+   "title": "Communication, Education, Marketing and Engagement Services Pre-Qualification Request",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2031-10-07",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444191225044?origin=0",
+   "source": "MERX",
+   "id": "4f70ee24d5f6",
+   "added": "2026-12-20",
+   "fit": 5,
+   "why": "Regulator pre-qualification for enterprise communications work that a two-person studio cannot qualify for."
   },
   {
    "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
@@ -568,6 +775,19 @@
    "why": "Federal asbestos abatement work is outside web design and would require certifications and insurance."
   },
   {
+   "org": "City of Toronto",
+   "title": "RFP- Agency of Record, Communications and Marketing Services",
+   "sector": "government",
+   "location": "Ontario, Canada",
+   "due": "2027-01-12",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444259074915?origin=0",
+   "source": "MERX",
+   "id": "ddf7f9c9e907",
+   "added": "2026-12-20",
+   "fit": 3,
+   "why": "City of Toronto agency-of-record is enterprise scale and would require large agency capacity and insurance."
+  },
+  {
    "org": "JUSTICE, DEPARTMENT OF / FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
    "title": "Request For Information Re:  Residential Reentry Services within Tarrant County, Texas. Home Confinement within Radius 100 Miles of the Facility",
    "location": "Federal, USA",
@@ -580,6 +800,20 @@
    "added": "2026-12-17",
    "fit": 3,
    "why": "Federal RFI for residential reentry services is a non-website social-services scope with no government past performance."
+  },
+  {
+   "org": "Town of Whitecourt",
+   "title": "Town of Whitecourt - Request for Proposal - RFP 2026-11-24 - Whitecourt Realtor Services",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2026-12-22",
+   "url": "https://purchasing.alberta.ca/posting/AB-2026-07727",
+   "scope": "The Town of Whitecourt is seeking a qualified real estate agent (hereinafter referred to as \u201cService Provider\u201d) to provide marketing and listing services for the sale of specific municipally owned lands. The selected Service Provider will be responsible for assisting the Town with the following endeavors as it relates to the identified lands: 1. Providing a Letter of Opinion of Market Value for ea",
+   "source": "Alberta APC",
+   "id": "dd2308001d13",
+   "added": "2026-12-20",
+   "fit": 2,
+   "why": "Real estate brokerage services for a town, entirely outside website scope."
   },
   {
    "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF / CENTERS FOR MEDICARE AND MEDICAID SERVICES",
@@ -650,6 +884,19 @@
    "why": "Specialized inmate communications is out of scope and likely restricted to local vendors."
   },
   {
+   "org": "Metrolinx",
+   "title": "RFI-2020-CMBD-069: PRESTO PAYMENT & RELATED MARKETING PARTNERSHIPS",
+   "sector": "government",
+   "location": "Southern Ontario, Canada",
+   "due": "2028-10-31",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/1101953738?origin=0",
+   "source": "MERX",
+   "id": "1ddc161b1f82",
+   "added": "2026-12-20",
+   "fit": 2,
+   "why": "Transit payments and marketing partnership RFI is enterprise scale with heavy technical and insurance demands."
+  },
+  {
    "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
    "title": "Customized Uniforms for Personnel",
    "location": "Federal, USA",
@@ -678,6 +925,34 @@
    "why": "Gardening services for a Mexico consulate is non-website work and not even issued yet."
   },
   {
+   "org": "Covenant Health",
+   "title": "Covenant Health - Request for Proposal - Commercial Real Estate Brokerage - Airdrie Covenant Health Centre",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2027-01-05",
+   "url": "https://purchasing.alberta.ca/posting/AB-2026-07903",
+   "scope": "This Request for Proposal (\u201cRFP\u201d) invites qualified commercial real estate brokerages (the \u201cProponents\u201d) to submit Proposals to provide strategic pre-leasing, leasing, marketing, tenant recruitment, negotiation, and commercial advisory services for approximately 9,290 m\u00b2 (100,000 ft\u00b2) of medical retail and diagnostics space within the Airdrie Covenant Health Centre (\u201cACHC\u201d), part of the Airdrie Co",
+   "source": "Alberta APC",
+   "id": "792df78674f1",
+   "added": "2026-12-20",
+   "fit": 1,
+   "why": "Commercial real estate leasing brokerage, not a website project."
+  },
+  {
+   "org": "Brazeau County",
+   "title": "Brazeau County - Invitation to Bid - EQP-0116 Grader replacement",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2027-01-18",
+   "url": "https://purchasing.alberta.ca/posting/AB-2026-08243",
+   "scope": "Brazeau County wishes to replace a motor grader. Tender specifications may be found by downloading the specifications and submission acknowledgement forms from the Bid&Tenders website (brazeau.bidsandtenders.ca Submissions will only be accepted through the Bids&Tenders online bidding system website.",
+   "source": "Alberta APC",
+   "id": "e468038abd01",
+   "added": "2026-12-20",
+   "fit": 1,
+   "why": "Motor grader equipment purchase has nothing to do with web services."
+  },
+  {
    "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
    "title": "Health Insurance Services for Locally Employed Staff",
    "location": "Federal, USA",
@@ -690,26 +965,6 @@
    "added": "2026-12-09",
    "fit": 1,
    "why": "Overseas embassy health insurance services are outside web studio scope."
-  },
-  {
-   "org": null,
-   "title": "On-Call Cultural Artists, Event Production & Marketing Services",
-   "location": "Connecticut, USA",
-   "due": "2027-01-14",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444251863591/abstract?purchasingGroupId=700142501&origin=1",
-   "source": "BidNet Direct",
-   "id": "d7317ac3000d",
-   "added": "2026-12-19"
-  },
-  {
-   "org": null,
-   "title": "DNN Website Maintenance & Support",
-   "location": "Pennsylvania, USA",
-   "due": "2027-01-14",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444270556053/abstract?purchasingGroupId=88022651&origin=1",
-   "source": "BidNet Direct",
-   "id": "c3f817e32824",
-   "added": "2026-12-19"
   }
  ]
 }
