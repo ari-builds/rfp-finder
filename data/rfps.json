@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T16:35Z",
- "count": 76,
+ "updated": "2026-12-21T21:02Z",
+ "count": 77,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -395,6 +395,18 @@
    "added": "2026-12-20",
    "fit": 22,
    "why": "Small town client fits, but airport marketing services skew to promotion rather than the WordPress sites we build."
+  },
+  {
+   "org": null,
+   "title": "College of Marin Website Redesign",
+   "location": "California, USA",
+   "due": "2027-01-20",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444272369703/abstract?purchasingGroupId=88020151&origin=1",
+   "source": "BidNet Direct",
+   "id": "1c9d165ad49b",
+   "added": "2026-12-21",
+   "fit": 22,
+   "why": "Public California community college procurement likely demands insurance, prequalification and education-sector past performance a small out-of-state studio lacks."
   },
   {
    "org": "City of Prince George",
