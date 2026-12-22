@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T21:02Z",
- "count": 77,
+ "updated": "2026-12-22T18:46Z",
+ "count": 73,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -113,18 +113,6 @@
   },
   {
    "org": null,
-   "title": "WEBSITE DEVELOPMENT AND SUPPORT",
-   "location": "Texas, USA",
-   "due": "2026-12-21",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444243028557/abstract?purchasingGroupId=8407551&origin=1",
-   "source": "BidNet Direct",
-   "id": "5441b209bfb5",
-   "added": "2026-12-09",
-   "fit": 60,
-   "why": "Website development and support matches the studio's core strengths, though the Texas location may favour local vendors."
-  },
-  {
-   "org": null,
    "title": "Twogether in Texas Website Maintenance and Support",
    "location": "Texas, USA",
    "due": "2026-12-22",
@@ -159,19 +147,6 @@
    "added": "2026-12-20",
    "fit": 58,
    "why": "Municipal tourism website work is a good scope fit, though no government past performance may hurt."
-  },
-  {
-   "org": "Regina School Division No. 4",
-   "title": "Expand competition details Website Design, Development and Hosting Services",
-   "sector": "government",
-   "location": "Saskatchewan, Canada",
-   "due": "2026-12-21",
-   "url": "https://www.merx.com/public/supplier/interception/view-notice/444252100632?origin=0",
-   "source": "MERX",
-   "id": "c83f0536872a",
-   "added": "2026-12-20",
-   "fit": 57,
-   "why": "School division website design, development and hosting is squarely in their wheelhouse."
   },
   {
    "org": "Government of New Brunswick",
@@ -496,6 +471,19 @@
    "why": "Arts and event production services, not website work, and likely favors local Connecticut vendors."
   },
   {
+   "org": "University of Regina",
+   "title": "Consultant- Marketing- Environmental Intelligence Hub",
+   "sector": "government",
+   "location": "Saskatchewan, Canada",
+   "due": "2027-01-13",
+   "url": "https://www.merx.com/public/supplier/interception/view-notice/444273192022?origin=0",
+   "source": "MERX",
+   "id": "1b5049d097d2",
+   "added": "2026-12-22",
+   "fit": 14,
+   "why": "A Canadian university marketing-consultant role rather than a website build, and the government/enterprise procurement profile clashes with the studio's lack of public-sector past performance."
+  },
+  {
    "org": "Canada Lands Company Limited (CLC)",
    "title": "Creative and Graphic Design Services",
    "sector": "government",
@@ -606,18 +594,6 @@
    "why": "Broad Canadian government communications agency scope with no website focus and no past performance to draw on."
   },
   {
-   "org": null,
-   "title": "Strategic Marketing & Graphic Design Services for the Water Conservation Division",
-   "location": "Montana, USA",
-   "due": "2026-12-21",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444256934263/abstract?purchasingGroupId=845227701&origin=1",
-   "source": "BidNet Direct",
-   "id": "46ad894686d8",
-   "added": "2026-12-09",
-   "fit": 10,
-   "why": "Marketing and graphic design for a state water division is not website work."
-  },
-  {
    "org": "Invest Alberta Corporation",
    "title": "Marketing and Communication Strategic Development Services",
    "sector": "government",
@@ -641,31 +617,6 @@
    "added": "2026-12-09",
    "fit": 10,
    "why": "Printing, graphic design, and mailing services are largely non-website scope."
-  },
-  {
-   "org": null,
-   "title": "France Travel Industry Marketing and Media Relations Representation Services",
-   "location": "Arizona, USA",
-   "due": "2026-12-21",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444257090590/abstract?purchasingGroupId=700132901&origin=1",
-   "source": "BidNet Direct",
-   "id": "b35861f69d79",
-   "added": "2026-12-09",
-   "fit": 8,
-   "why": "Media relations and marketing representation is not website work."
-  },
-  {
-   "org": "Department of National Defence (DND)",
-   "title": "NPP \u2013 S6223909 - THS SA \u2013 One (1) Computer Website Support. Temporary Help Services against the Supply Arrangement for the National Capital Region (NCR).",
-   "sector": "government",
-   "location": "Ontario, Canada",
-   "due": "2026-12-21",
-   "url": "https://www.merx.com/public/supplier/interception/view-notice/22785021005?origin=0",
-   "source": "MERX",
-   "id": "cbbbf502aa4e",
-   "added": "2026-12-20",
-   "fit": 8,
-   "why": "Defence temporary help supply arrangement requires staffing credentials and clearances they lack."
   },
   {
    "org": null,
