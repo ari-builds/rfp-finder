@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T18:46Z",
- "count": 73,
+ "updated": "2026-12-23T18:15Z",
+ "count": 72,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -77,6 +77,18 @@
   },
   {
    "org": null,
+   "title": "Tourism Website Design and Development",
+   "location": "California, USA",
+   "due": "2027-01-29",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444273454796/abstract?purchasingGroupId=88020151&origin=1",
+   "source": "BidNet Direct",
+   "id": "c059f13b99b1",
+   "added": "2026-12-23",
+   "fit": 70,
+   "why": "Pure tourism website build, likely a small town or CVB-type buyer that fits our nonprofit and small-business sweet spot, though the California location may favor local vendors."
+  },
+  {
+   "org": null,
    "title": "WEBSITE HOST AND REDESIGN SERVICES",
    "location": "Utah, USA",
    "due": "2027-02-01",
@@ -110,18 +122,6 @@
    "added": "2026-12-09",
    "fit": 62,
    "why": "Website design, development, and hosting is core scope, with only out-of-state vendor preference a risk."
-  },
-  {
-   "org": null,
-   "title": "Twogether in Texas Website Maintenance and Support",
-   "location": "Texas, USA",
-   "due": "2026-12-22",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444261527648/abstract?purchasingGroupId=8407551&origin=1",
-   "source": "BidNet Direct",
-   "id": "9a08a92c9c67",
-   "added": "2026-12-10",
-   "fit": 58,
-   "why": "Nonprofit website maintenance suits a small studio, though the Texas location and unknown budget limit the fit."
   },
   {
    "org": null,
@@ -184,6 +184,18 @@
    "added": "2026-12-09",
    "fit": 45,
    "why": "Website design and hosting is on-target work but the California location risks local-vendor-only requirements."
+  },
+  {
+   "org": null,
+   "title": "Website Design, Redesign, Migration, Hosting, ADA Accessibility Compliance, and Support Services",
+   "location": "Texas, USA",
+   "due": "2027-02-01",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444273483943/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "652dcfe94f89",
+   "added": "2026-12-23",
+   "fit": 45,
+   "why": "Website scope is right but ADA compliance, hosting, and ongoing support push it toward a larger multi-service contract, and a Texas buyer probably wants a nearby vendor."
   },
   {
    "org": null,
@@ -484,19 +496,6 @@
    "why": "A Canadian university marketing-consultant role rather than a website build, and the government/enterprise procurement profile clashes with the studio's lack of public-sector past performance."
   },
   {
-   "org": "Canada Lands Company Limited (CLC)",
-   "title": "Creative and Graphic Design Services",
-   "sector": "government",
-   "location": "Ontario, Canada",
-   "due": "2026-12-22",
-   "url": "https://www.merx.com/public/supplier/interception/view-notice/22785019260?origin=0",
-   "source": "MERX",
-   "id": "cce158326ea3",
-   "added": "2026-12-20",
-   "fit": 12,
-   "why": "Crown corporation graphic design retainer is non-website scope and unlikely to favour a small US shop."
-  },
-  {
    "org": null,
    "title": "Outsourced Comprehensive Marketing and Communication Services",
    "location": "Kansas, USA",
@@ -763,20 +762,6 @@
    "added": "2026-12-17",
    "fit": 3,
    "why": "Federal RFI for residential reentry services is a non-website social-services scope with no government past performance."
-  },
-  {
-   "org": "Town of Whitecourt",
-   "title": "Town of Whitecourt - Request for Proposal - RFP 2026-11-24 - Whitecourt Realtor Services",
-   "sector": "government",
-   "location": "Alberta, Canada",
-   "due": "2026-12-22",
-   "url": "https://purchasing.alberta.ca/posting/AB-2026-07727",
-   "scope": "The Town of Whitecourt is seeking a qualified real estate agent (hereinafter referred to as \u201cService Provider\u201d) to provide marketing and listing services for the sale of specific municipally owned lands. The selected Service Provider will be responsible for assisting the Town with the following endeavors as it relates to the identified lands: 1. Providing a Letter of Opinion of Market Value for ea",
-   "source": "Alberta APC",
-   "id": "dd2308001d13",
-   "added": "2026-12-20",
-   "fit": 2,
-   "why": "Real estate brokerage services for a town, entirely outside website scope."
   },
   {
    "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF / CENTERS FOR MEDICARE AND MEDICAID SERVICES",
