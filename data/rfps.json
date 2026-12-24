@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:15Z",
+ "updated": "2026-12-24T17:09Z",
  "count": 72,
  "rfps": [
   {
@@ -196,18 +196,6 @@
    "added": "2026-12-23",
    "fit": 45,
    "why": "Website scope is right but ADA compliance, hosting, and ongoing support push it toward a larger multi-service contract, and a Texas buyer probably wants a nearby vendor."
-  },
-  {
-   "org": null,
-   "title": "WEBSITE UPDATE SERVICES",
-   "location": "California, USA",
-   "due": "2026-12-23",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444248603076/abstract?purchasingGroupId=88020151&origin=1",
-   "source": "BidNet Direct",
-   "id": "c641f5d43dc0",
-   "added": "2026-12-09",
-   "fit": 44,
-   "why": "Website update services fit the studio's skills but the California location may restrict remote bidding."
   },
   {
    "org": null,
@@ -593,19 +581,6 @@
    "why": "Broad Canadian government communications agency scope with no website focus and no past performance to draw on."
   },
   {
-   "org": "Invest Alberta Corporation",
-   "title": "Marketing and Communication Strategic Development Services",
-   "sector": "government",
-   "location": "Alberta, Canada",
-   "due": "2026-12-23",
-   "url": "https://www.merx.com/public/supplier/interception/view-notice/444228918023?origin=0",
-   "source": "MERX",
-   "id": "198b95878669",
-   "added": "2026-12-20",
-   "fit": 10,
-   "why": "Provincial crown corporation seeking strategic marketing development, far outside a small web studio's scope."
-  },
-  {
    "org": null,
    "title": "City-Wide Printing, Graphic Design, and Mailing Services",
    "location": "Arizona, USA",
@@ -764,6 +739,20 @@
    "why": "Federal RFI for residential reentry services is a non-website social-services scope with no government past performance."
   },
   {
+   "org": "Aspen View School Division",
+   "title": "Aspen View School Division - Expression of Interest- Real Estate Brokerage Services-Sale of Surplus School Property (Rochester School)",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2027-01-20",
+   "url": "https://purchasing.alberta.ca/posting/AB-2026-07277",
+   "scope": "Aspen View Public Schools invites qualified realtors and real estate brokerages to submit proposals to provide real estate brokerage, listing and marketing services for the potential sale of a surplus, decommissioned school property located in Rochester, AB. See revised document dated December 18, 2026",
+   "source": "Alberta APC",
+   "id": "573f09e8bf37",
+   "added": "2026-12-24",
+   "fit": 3,
+   "why": "Real estate brokerage to sell a surplus school building in Alberta, not a website project, and it is a government solicitation with no web scope."
+  },
+  {
    "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF / CENTERS FOR MEDICARE AND MEDICAID SERVICES",
    "title": "Prescription Drug Ecosystem Model Monitoring Contract",
    "location": "Federal, USA",
@@ -804,6 +793,20 @@
    "added": "2026-12-16",
    "fit": 2,
    "why": "Federal reentry housing services is outside web design scope and would require government past performance."
+  },
+  {
+   "org": "Aspen View School Division",
+   "title": "Aspen View School Division - RFQ 2026-06 Auction Services- Sale of Commercial building/Institution and Property",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2027-01-20",
+   "url": "https://purchasing.alberta.ca/posting/AB-2026-08285",
+   "scope": "Aspen View Public Schools invites qualified and experienced auction companies to submit a Request for Quotation for the marketing and sale of a decommissioned school building and associated land located in Alberta. The property is intended to be sold through a publicly advertised auction process with a seller-approved reserve bid. We are seeking a full-service auction company to act as our authori",
+   "source": "Alberta APC",
+   "id": "4cc662aeaddd",
+   "added": "2026-12-24",
+   "fit": 2,
+   "why": "Auction services for selling a decommissioned school property, entirely outside web design and aimed at established auction firms."
   },
   {
    "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF / CENTERS FOR DISEASE CONTROL AND PREVENTION",
