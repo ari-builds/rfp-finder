@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T16:57Z",
- "count": 71,
+ "updated": "2026-12-28T20:46Z",
+ "count": 73,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -160,6 +160,18 @@
    "added": "2026-12-20",
    "fit": 55,
    "why": "WordPress hosting and support matches their stack, but provincial procurement rules may favor established vendors."
+  },
+  {
+   "org": null,
+   "title": "Website Design, Development and Accessibility Launch",
+   "location": "Georgia, USA",
+   "due": "2027-01-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444274675723/abstract?purchasingGroupId=58111501&origin=1",
+   "source": "BidNet Direct",
+   "id": "86299f8dc91e",
+   "added": "2026-12-28",
+   "fit": 52,
+   "why": "Pure website design and build work that fits the studio's core skills, but the Georgia location and accessibility compliance demands are unverified against budget and remote acceptance."
   },
   {
    "org": null,
@@ -407,6 +419,18 @@
    "added": "2026-12-09",
    "fit": 18,
    "why": "Comprehensive marketing and products is a non-website scope beyond a two-person studio."
+  },
+  {
+   "org": null,
+   "title": "GRASS Program Marketing Initiative",
+   "location": "West Virginia, USA",
+   "due": "2027-01-14",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444276984864/abstract?purchasingGroupId=388531901&origin=1",
+   "source": "BidNet Direct",
+   "id": "95a8ad1e1b3b",
+   "added": "2026-12-28",
+   "fit": 18,
+   "why": "A program marketing initiative rather than a website project, and the government-style GRASS program likely requires past performance and credentials the studio lacks."
   },
   {
    "org": null,
