@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T20:46Z",
- "count": 73,
+ "updated": "2026-12-29T17:51Z",
+ "count": 76,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -50,6 +50,18 @@
    "added": "2026-12-18",
    "fit": 75,
    "why": "Small-city website redesign and hosting fits the studio's core skills, though the Utah location and unknown budget add some risk."
+  },
+  {
+   "org": null,
+   "title": "Economic Development website design project bids",
+   "location": "Ohio, USA",
+   "due": "2027-01-08",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444278336953/abstract?purchasingGroupId=12555501&origin=1",
+   "source": "BidNet Direct",
+   "id": "c84155e9fafa",
+   "added": "2026-12-29",
+   "fit": 72,
+   "why": "A website design project for an economic development group matches our WordPress/small-org sweet spot and can be done remotely."
   },
   {
    "org": null,
@@ -272,6 +284,18 @@
    "why": "Website maintenance fits the studio, but DNN is not a platform they specialize in."
   },
   {
+   "org": null,
+   "title": "Crystal Lake Marketing Services",
+   "location": "Illinois, USA",
+   "due": "2027-01-15",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444277876235/abstract?purchasingGroupId=88021351&origin=1",
+   "source": "BidNet Direct",
+   "id": "96065cc7974f",
+   "added": "2026-12-29",
+   "fit": 35,
+   "why": "Broad city marketing services likely favor an established Illinois vendor and go well beyond website scope."
+  },
+  {
    "org": "Bridgewater State University",
    "title": "RFP-0052-2027 \u00c3?\u00c2\u00a2\u00c3?\u00c2?\u00c3?\u00c2? Website Hosting",
    "location": "Massachusetts, USA",
@@ -344,6 +368,18 @@
    "added": "2026-12-16",
    "fit": 28,
    "why": "Massachusetts location helps, but strategic admission marketing is institutional and not clearly a website build."
+  },
+  {
+   "org": null,
+   "title": "Visit Southlake Marketing and Advertising Services",
+   "location": "Texas, USA",
+   "due": "2027-01-29",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444276962547/abstract?purchasingGroupId=8407551&origin=1",
+   "source": "BidNet Direct",
+   "id": "2e0504027551",
+   "added": "2026-12-29",
+   "fit": 28,
+   "why": "Destination marketing and advertising is mostly non-website scope and typically steered to a local Texas agency."
   },
   {
    "org": "City of Prince Rupert",
@@ -436,7 +472,7 @@
    "org": null,
    "title": "Marketing and Communications Services - Equine Sports Medicine and Rehabilitation",
    "location": "Texas, USA",
-   "due": "2027-01-15",
+   "due": "2027-01-22",
    "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444266980613/abstract?purchasingGroupId=8407551&origin=1",
    "source": "BidNet Direct",
    "id": "23e595a60bc6",
@@ -596,7 +632,7 @@
    "org": null,
    "title": "City-Wide Printing, Graphic Design, and Mailing Services",
    "location": "Arizona, USA",
-   "due": "2027-01-08",
+   "due": "2027-01-15",
    "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444255597604/abstract?purchasingGroupId=700132901&origin=1",
    "source": "BidNet Direct",
    "id": "ef0ca8094a4a",
@@ -615,6 +651,20 @@
    "added": "2026-12-09",
    "fit": 8,
    "why": "After-hours social media coverage needs staffing and scale a two-person studio lacks."
+  },
+  {
+   "org": "Town of Whitecourt",
+   "title": "Town of Whitecourt - Request for Proposal - RFP 2026-11-24 - Whitecourt Realtor Services",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2027-01-11",
+   "url": "https://purchasing.alberta.ca/posting/AB-2026-07727",
+   "scope": "The Town of Whitecourt is seeking a qualified real estate agent (hereinafter referred to as \u201cService Provider\u201d) to provide marketing and listing services for the sale of specific municipally owned lands. The selected Service Provider will be responsible for assisting the Town with the following endeavors as it relates to the identified lands: 1. Providing a Letter of Opinion of Market Value for ea",
+   "source": "Alberta APC",
+   "id": "dd2308001d13",
+   "added": "2026-12-29",
+   "fit": 5,
+   "why": "It is a realtor/listing services contract for municipal land sales, not a website project, and it is Canadian municipal work."
   },
   {
    "org": null,
@@ -872,20 +922,6 @@
    "added": "2026-12-11",
    "fit": 2,
    "why": "This is a federal uniforms procurement for Mexico City, not a website project, so it falls outside NetClicks' scope, geography, and government experience."
-  },
-  {
-   "org": "STATE, DEPARTMENT OF / STATE, DEPARTMENT OF",
-   "title": "Gardening Services for the U.S. Consulate General Matamoros, Mexico",
-   "location": "Federal, USA",
-   "due": "2026-12-28",
-   "url": "https://sam.gov/opp/d5194d0b593545e98bbbfda553cb03fd/view",
-   "source": "SAM.gov",
-   "scope": "Please note this solicitation is not ready to be issued as of this date. The Consulate of the United States in Matamoros, Mexico will launch the solicitation on the SAM.gov website when it is available. The anticipated performance",
-   "type": "Presolicitation",
-   "id": "47f230ce5a3e",
-   "added": "2026-12-15",
-   "fit": 1,
-   "why": "Gardening services for a Mexico consulate is non-website work and not even issued yet."
   },
   {
    "org": "Covenant Health",
