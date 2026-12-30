@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T17:51Z",
- "count": 76,
+ "updated": "2026-12-30T18:51Z",
+ "count": 79,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -113,6 +113,18 @@
   },
   {
    "org": null,
+   "title": "City Website Design And Replacement",
+   "location": "Delaware, USA",
+   "due": "2027-01-27",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444277876211/abstract?purchasingGroupId=845224001&origin=1",
+   "source": "BidNet Direct",
+   "id": "0b62e0cb5463",
+   "added": "2026-12-30",
+   "fit": 62,
+   "why": "Small-city website replacement is right in their wheelhouse, but it is a government bid out of state with no past performance or insurance on file."
+  },
+  {
+   "org": null,
    "title": "Website RFP 2026",
    "location": "Virginia, USA",
    "due": "2027-02-03",
@@ -161,6 +173,18 @@
    "why": "Municipal tourism website work is a good scope fit, though no government past performance may hurt."
   },
   {
+   "org": null,
+   "title": "Website Redesign and Webmaster Services",
+   "location": "Virginia, USA",
+   "due": "2027-01-22",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444279202388/abstract?purchasingGroupId=182878751&origin=1",
+   "source": "BidNet Direct",
+   "id": "a44b8b65a152",
+   "added": "2026-12-30",
+   "fit": 58,
+   "why": "Redesign plus ongoing webmaster support suits a small studio well, minus the out-of-state public buyer and missing credentials."
+  },
+  {
    "org": "Government of New Brunswick",
    "title": "WordPress Website Hosting and Support Services - NB",
    "sector": "government",
@@ -196,6 +220,18 @@
    "added": "2026-12-09",
    "fit": 48,
    "why": "Wisconsin-based marketing work may suit a small web project, but the budget, scope, and remote-vendor eligibility are unknown."
+  },
+  {
+   "org": null,
+   "title": "ADA Website Redesign and Redevelopment",
+   "location": "Illinois, USA",
+   "due": "2027-01-27",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444278168941/abstract?purchasingGroupId=88021351&origin=1",
+   "source": "BidNet Direct",
+   "id": "965b09efc3bd",
+   "added": "2026-12-30",
+   "fit": 48,
+   "why": "Website redesign fits their skills, though ADA compliance work and an out-of-state public buyer raise the bar they are not yet set up for."
   },
   {
    "org": null,
@@ -531,6 +567,18 @@
    "why": "Arts and event production services, not website work, and likely favors local Connecticut vendors."
   },
   {
+   "org": null,
+   "title": "Social Media Management Platform",
+   "location": "Oregon, USA",
+   "due": "2027-02-01",
+   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444278286260/abstract?purchasingGroupId=700131701&origin=1",
+   "source": "BidNet Direct",
+   "id": "326fb8cc3abe",
+   "added": "2026-12-30",
+   "fit": 15,
+   "why": "A social media management platform is a software product, not the website work this studio does."
+  },
+  {
    "org": "University of Regina",
    "title": "Consultant- Marketing- Environmental Intelligence Hub",
    "sector": "government",
@@ -542,18 +590,6 @@
    "added": "2026-12-22",
    "fit": 14,
    "why": "A Canadian university marketing-consultant role rather than a website build, and the government/enterprise procurement profile clashes with the studio's lack of public-sector past performance."
-  },
-  {
-   "org": null,
-   "title": "Strategic Communications and Marketing",
-   "location": "California, USA",
-   "due": "2026-12-29",
-   "url": "https://www.bidnetdirect.com/public/supplier/solicitations/statewide/444260534452/abstract?purchasingGroupId=88020151&origin=1",
-   "source": "BidNet Direct",
-   "id": "75c4eff17a73",
-   "added": "2026-12-09",
-   "fit": 12,
-   "why": "Strategic communications and marketing is non-website scope and likely local-vendor-only in California."
   },
   {
    "org": null,
