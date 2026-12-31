@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T18:51Z",
- "count": 79,
+ "updated": "2026-12-31T17:56Z",
+ "count": 80,
  "rfps": [
   {
    "org": "Town of Concord",
@@ -877,6 +877,20 @@
    "added": "2026-12-18",
    "fit": 2,
    "why": "Enterprise federal payment-operations contract with no website scope and no formal RFP."
+  },
+  {
+   "org": "Brazeau County",
+   "title": "Brazeau County - Request for Proposal - Tri-axle water tank replacement",
+   "sector": "government",
+   "location": "Alberta, Canada",
+   "due": "2027-01-19",
+   "url": "https://purchasing.alberta.ca/posting/AB-2026-08362",
+   "scope": "Brazeau County requests proposals from Vendors for the replacement of a water tank mounted on a tri-axle water truck. All specifications are available only by downloading the opportunity on the Bids&Tenders online website.",
+   "source": "Alberta APC",
+   "id": "ac177c7c9bcb",
+   "added": "2026-12-31",
+   "fit": 2,
+   "why": "It is a water truck tank procurement, not a website project, and government equipment bids are outside this studio's scope."
   },
   {
    "org": "JUSTICE, DEPARTMENT OF / FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
